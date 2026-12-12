@@ -1,0 +1,9 @@
+{
+  "schema": "tkg-news-index/1",
+  "issues": [
+    {
+      "date": "2026-12-12",
+      "sha256": "7a0d2df8cf1d8ca3827a89be4d3af3eedbd279d55a463926b637039948f3802d"
+    }
+  ]
+}
