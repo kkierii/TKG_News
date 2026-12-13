@@ -1,0 +1,162 @@
+{
+  "schema": "tkg-news-issue/1",
+  "date": "2026-12-13",
+  "edition": "Daily Edition",
+  "editor_note": "Three threads today: OpenAI claims a result that would settle the Riemann hypothesis, with no independent check yet; Washington and Maryland put AI-era cyber defence on an emergency footing; and Huawei says Ascend shipments pass a million this year.",
+  "featured": {
+    "label": "Breaking",
+    "headline": "OpenAI posts manuscripts claiming proofs of Schanuel’s conjecture, abc and the extended Riemann hypothesis",
+    "source": "OpenAI",
+    "published": "12 December 2026",
+    "body": [
+      "OpenAI added 12 manuscripts in three new families to its public math repository on 12 December, including claimed proofs of Schanuel’s conjecture, an explicit bound for the abc conjecture and the extended Riemann hypothesis for Dedekind zeta functions. OpenAI’s own entry says the case of the rational numbers gives the Riemann hypothesis. It credits a link it found between number theory and the Euclidean geometry of tensors, and notes that Levent Alpöge announced results on two of the same families using Claude on 7 December. StartupHub.ai reported that no independent verification had been published as of 12 December, so for now these are claims."
+    ],
+    "url": "https://github.com/openai/math/blob/main/history.md"
+  },
+  "brief": [
+    {
+      "category": "Policy & Regulation",
+      "headline": "Trump signs NSPM-19, giving agencies 30 days to inventory their internet-facing systems",
+      "source": "The White House",
+      "published": "11 December 2026",
+      "body": [
+        "National Security Presidential Memorandum 19, “Strengthening American Cybersecurity in the Era of Super Intelligence”, directs agencies to build a dynamically maintained inventory of internet-facing systems within 30 days and to identify high-impact systems within 60 days. They must set a roadmap to remove or replace outdated systems within 12 months, subject to appropriations. Within 30 days the national security adviser is to begin a review of Presidential Policy Directive 41, the federal cyber incident coordination policy. Within 60 days CISA must promote existing secure test environments, and agencies must offer conditional relief from civil penalties for prompt remediation."
+      ],
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19"
+    },
+    {
+      "category": "Incidents",
+      "headline": "Maryland declares a state of emergency over AI-driven cyber incidents as its unemployment system stays offline",
+      "source": "Office of Governor Wes Moore",
+      "published": "11 December 2026",
+      "body": [
+        "Governor Wes Moore declared a state of emergency in response to what his office calls a wave of AI-driven cybersecurity incidents. The BEACON unemployment insurance system is offline, with claim filing and weekly certification paused and no estimated time of restoration. Maryland National Guard cyber forces are supporting the response, and the Department of Emergency Management has activated the state emergency operations plan. Maryland was among the states whose unemployment portals the Associated Press found down on 9 December, which we reported on 10 December."
+      ],
+      "url": "https://governor.maryland.gov/news/press-releases/governor-moore-declares-state-emergency-protect-marylanders-against-recent-ai-driven-cyber-inc"
+    },
+    {
+      "category": "Chips & Infrastructure",
+      "headline": "Huawei expects Ascend AI chip shipments to pass 1 million this year and grow tenfold in five years",
+      "source": "South China Morning Post",
+      "published": "12 December 2026",
+      "body": [
+        "Rotating chairman Eric Xu said in a speech published on Huawei’s intranet that Ascend shipments will exceed 1 million units in 2026 and grow tenfold over the next five years, SCMP reports. Huawei is on track for revenue of more than 1 trillion yuan (about US$150 billion) this year, which would beat its 2020 record of 891 billion yuan; 2025 revenue was more than 880 billion yuan. Xu said the company had “withstood the most severe tests”. The report does not name a specific Ascend chip."
+      ],
+      "url": "https://www.scmp.com/tech/big-tech/article/3377825/huawei-projects-tenfold-surge-ascend-ai-chip-shipments-despite-us-export-controls"
+    },
+    {
+      "category": "Research",
+      "headline": "Weight forensics suggests four Chinese labs trained open models on advanced Nvidia chips",
+      "source": "IEEE Spectrum",
+      "published": "12 December 2026",
+      "body": [
+        "Independent researcher Will DePue matched seed patterns in published open weights to the thread layouts of recent Nvidia chip classes, because GPU threads write initial values in an interleaved pattern that differs by chip. Four of the six Chinese open-weight models he examined matched; IEEE Spectrum names DeepSeek, Moonshot AI, MiniMax and Ant Group as having used advanced Nvidia chips. The Institute for Progress and at least one other independent researcher verified the results. The article notes that remote access was legal until recent US restrictions and that training could have happened where the chips were legal, so the finding is not about wrongdoing."
+      ],
+      "url": "https://spectrum.ieee.org/ai-model-forensics-chip-origins"
+    },
+    {
+      "category": "Policy & Regulation",
+      "headline": "33 groups back the bipartisan SAFE AI Act ahead of the new Congress",
+      "source": "Axios",
+      "published": "11 December 2026",
+      "body": [
+        "A coalition of 33 AI safety, child protection, consumer and tech accountability groups, including Americans for Responsible Innovation, Encode, Common Sense Media and Public Citizen, wrote to incoming congressional leaders backing the bill from Reps. Sara Jacobs, Celeste Maloy and Don Beyer. It would set mandatory federal safety standards, independent model evaluations and transparency rules for frontier AI companies, and let the government limit or halt automated AI R&D and intervene in emergencies. It sets a federal floor without pre-empting stronger state laws. Beyer told Axios that Energy and Commerce plans to take up AI policy in late January or early February."
+      ],
+      "url": "https://www.axios.com/2026/12/11/exclusive-support-mounts-for-safe-ai-act"
+    },
+    {
+      "category": "Policy & Regulation",
+      "headline": "Congress passes a stopgap that lets the executive branch nominate the Register of Copyrights",
+      "source": "Gizmodo, via AOL",
+      "published": "12 December 2026",
+      "body": [
+        "The Senate voted 82-14 to pass the House-approved stopgap funding bill, which includes Republican-backed language giving the executive branch authority to nominate the Register of Copyrights; Gizmodo reported it was headed to the president’s desk. The sitting Register, Shira Perlmutter, is still running the office after Trump’s 2025 attempt to fire her led to a lengthy court fight. In 2025 her office published a report suggesting that training AI on copyrighted works at vast scale may not be fair use. Such reports are non-binding."
+      ],
+      "url": "https://www.aol.com/articles/congress-votes-let-trump-try-025921000.html"
+    },
+    {
+      "category": "AI Security",
+      "headline": "Red Hat flags possible privilege escalation in the Lightspeed Operator’s agent API (CVE-2026-150496)",
+      "source": "Red Hat Customer Portal",
+      "published": "CVE page, read 13 December 2026",
+      "body": [
+        "Red Hat says a source review found potential privilege escalation through the AgenticRun API bundled with the Lightspeed Operator, whose schema accepts Secret references, skills images and MCP endpoints that a privileged agentic controller may process. If tenant resources are accepted without proper authorization, credentials could be exposed or broader execution authority granted. Red Hat gives a preliminary CVSS 3.1 score of 8.8 (CWE-269) and lists no fixed versions or practical mitigation. It notes the upstream audit did not run the code on a cluster, and that schema fields and broad permissions alone do not establish a complete exploit chain."
+      ],
+      "url": "https://access.redhat.com/security/cve/CVE-2026-150496"
+    },
+    {
+      "category": "Incidents",
+      "headline": "India’s CBI arrests three after an “AI-enabled” cyberattack cost a fintech firm over Rs 26 crore",
+      "source": "The Tribune",
+      "published": "12 December 2026",
+      "body": [
+        "The Central Bureau of Investigation searched locations in nine states on 11 December, including Delhi, Maharashtra, Tamil Nadu and Telangana, over an AI-enabled cyberattack that cost an unnamed fintech company more than Rs 26 crore, The Tribune reports, citing sources. Three people were arrested: an alleged end beneficiary from Tamil Nadu and two alleged mule-account operators from Odisha and West Bengal. Investigators recovered documents and devices and froze a linked cryptocurrency wallet. The report does not say how AI was used and quotes no CBI official on the record."
+      ],
+      "url": "https://www.tribuneindia.com/news/india/cbi-conducts-raids-across-9-states-in-ai-enabled-cyberattack-case-arrests-3"
+    }
+  ],
+  "movers": {
+    "intro": "Blended 3:1 price per 1M tokens, from our own ingest of OpenRouter published pricing. The window is 12 to 13 December: legs logged since our last published read on 12 December. Ten models moved across 15 new legs, and three cleared every filter.",
+    "columns": [
+      "Model",
+      "Metric",
+      "Change"
+    ],
+    "rows": [
+      {
+        "model": "Qwen: Qwen3 VL 235B A22B Instruct",
+        "metric": "$0.63 → $0.37 blended",
+        "change": "−42%"
+      },
+      {
+        "model": "Qwen: Qwen4 35B A3B (TEE)",
+        "metric": "$0.10 → $0.07 blended",
+        "change": "−36%"
+      },
+      {
+        "model": "Amazon Ergo (TEE)",
+        "metric": "$1.17 → $0.98 blended",
+        "change": "−17%"
+      }
+    ],
+    "link": {
+      "text": "See the full leaderboard",
+      "url": "https://theknowngood.com/leaderboard"
+    }
+  },
+  "skill_up": {
+    "intro": "Three courses tied to today’s stories, each checked this morning. We open every enrolment page and read the pricing and certificate terms before labelling it; anything whose terms we cannot read, we drop. Not endorsements. We accept no payment for placement or coverage, and use no affiliate links.",
+    "items": [
+      {
+        "title": "Introduction to cyber security: stay safe online",
+        "details": [
+          "The Open University, OpenLearn",
+          "Online, self-paced, 24 hours, introductory",
+          "Free — free statement of participation and digital badge on completion"
+        ],
+        "description": "Threats, malware, network security, cryptography, identity theft and risk management. Groundwork for the inventory-and-replace basics NSPM-19 orders.",
+        "url": "https://www.open.edu/openlearn/digital-computing/introduction-cyber-security-stay-safe-online"
+      },
+      {
+        "title": "The Role of Semiconductor Innovation in Shaping Geopolitical Dynamics",
+        "details": [
+          "National Yang Ming Chiao Tung University on FutureLearn",
+          "4 weeks, 2 hours a week",
+          "Free audit (certificate paid)"
+        ],
+        "description": "The history of the chip industry, Taiwan’s semiconductor sector and how geopolitics shapes global chip supply chains. Context for Huawei’s Ascend plans and the chip-forensics story.",
+        "url": "https://www.futurelearn.com/courses/the-role-of-semiconductor-innovation-in-shaping-geopolitical-dynamics"
+      },
+      {
+        "title": "Software and the law",
+        "details": [
+          "The Open University, OpenLearn",
+          "Online, 8 hours, advanced",
+          "Free — free statement of participation with sign-up"
+        ],
+        "description": "Intellectual property in software, mainly copyright and patents, plus software contracts. Background for why the Copyright Office’s views matter in AI training disputes.",
+        "url": "https://www.open.edu/openlearn/science-maths-technology/software-and-the-law/content-section-0"
+      }
+    ]
+  }
+}
