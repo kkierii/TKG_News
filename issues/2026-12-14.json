@@ -1,0 +1,142 @@
+{
+  "schema": "tkg-news-issue/1",
+  "date": "2026-12-14",
+  "edition": "Daily Edition",
+  "editor_note": "Three threads today: a leaked hacker log puts AI tools behind a wave of break-ins at NASA, Energy and about 80 other US agencies; outside checks pass OpenAI’s Riemann proof code without settling what it proves; and Baidu’s deleted posts land the same day Hawley files a bill to cut China off from US AI.",
+  "featured": {
+    "label": "Breaking",
+    "headline": "NASA, Energy and the Patent Office among about 80 US agencies hit by AI-assisted hackers",
+    "source": "Reuters, via Yahoo News",
+    "published": "14 December 2026",
+    "body": [
+      "Reuters reports that two hackers using AI tools broke into about 80 US federal, state and local bodies, including NASA, the Department of Energy and the Patent Office, after Microsoft disclosed a weakness in its IIS web server software. Security firms SocRadar, Hudson Rock and Infrawatch found the intrusions because the pair exposed their own data, including logs and a step-by-step account of their AI tool use; in NASA’s case it indicates stolen credentials and mailbox files. Hudson Rock and SocRadar put the pair’s potential victims above 300. Reuters could not immediately determine how severe the intrusions were, and most victims did not respond."
+    ],
+    "url": "https://www.yahoo.com/news/us/articles/exclusive-us-space-energy-patent-110625895.html"
+  },
+  "brief": [
+    {
+      "category": "Research",
+      "headline": "MIT mathematician’s checks pass OpenAI’s Lean proof code for the extended Riemann hypothesis",
+      "source": "Andrew Sutherland, MIT",
+      "published": "updated 12 December 2026",
+      "body": [
+        "Andrew Sutherland ran independent checks on the Lean proof code behind the extended Riemann hypothesis claim OpenAI posted on 12 December, which we reported yesterday. Lean’s kernel replay accepted 2,008 of 2,008 modules, all five theorems rest only on Lean’s three standard axioms, and OpenAI’s comparator tool accepted both challenge files; the solution alone is 1,081 modules and 199,784 lines. He ran the checks with Claude Code on a sandboxed 192-core machine. Whether the formal statements “say what the papers claim is a separate question, not settled by these checks,” he writes."
+      ],
+      "url": "https://math.mit.edu/~drew/erh/"
+    },
+    {
+      "category": "Chips & Infrastructure",
+      "headline": "Deleted posts suggest Baidu trained an ERNIE model on about 6,144 restricted Nvidia B300 GPUs",
+      "source": "Tom’s Hardware",
+      "published": "13 December 2026",
+      "body": [
+        "Lines briefly posted to Baidu’s PaddlePaddle GitHub repository referred to training ERNIE-5.5-Omni-Flash on 768 nodes of “B30Z”, which at eight GPUs a node is about 6,144 chips. B30Z is not an Nvidia name, but a deleted line tagged the hardware SM 10.3, a compute version the article says only B300 and GB300 report, and Baidu’s documentation lists 275GB per chip against the B300’s 288GB. That would be three times the 2,048 H800s DeepSeek used for V3. The article notes renting B300s abroad is a legal route, the chips’ location is unknown, and it reports no comment from Baidu or Nvidia."
+      ],
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deleted-github-bug-report-posts-suggest-baidu-trained-ai-models-on-6-144-banned-nvidia-b300-gpus-disguised-b30z-cluster-packs-3x-the-chips-deepseek-used-for-v3"
+    },
+    {
+      "category": "Policy & Regulation",
+      "headline": "Hawley introduces the No AI Chips to China Act",
+      "source": "CBS News",
+      "published": "14 December 2026",
+      "body": [
+        "Sen. Josh Hawley (R-Mo.) is introducing a bill on Monday that would ban the export or diversion of AI intellectual property and technology to China, bar US companies from conducting AI research there and ban US investment in Chinese AI development. CBS gives no bill number or cosponsors. It follows Nvidia chief executive Jensen Huang telling a classified House Intelligence Committee hearing last week that Nvidia chips “have been diverted to China”. CBS says the Senate Banking Committee is expected to question Commerce Secretary Howard Lutnick on export control enforcement this week."
+      ],
+      "url": "https://www.cbsnews.com/news/artificial-intelligence-china-ai-chips-technology-exports-diversion-new-bill/"
+    },
+    {
+      "category": "AI Security",
+      "headline": "Silent Push maps the infrastructure behind an AI agent that hunted Perplexity’s cloud credentials",
+      "source": "Silent Push",
+      "published": "14 December 2026",
+      "body": [
+        "An LLM-driven agent built on the open-source Cairn framework targeted Perplexity from 24 October to 8 November, seeking credentials to run frontier models through Amazon Bedrock at the victim’s expense; Perplexity disclosed it on 2 December and says nothing internal was reached. The agent used more than 40 disposable accounts and about 290 proxies, peaking at about 48,000 requests in 13 minutes on 2 November. Silent Push says it found more than 240 lookalike domains across five actor IPs, some still active on 11 December. Those infrastructure figures are the vendor’s own, and some indicators carry only medium confidence."
+      ],
+      "url": "https://www.silentpush.com/blog/cairn-ai-agent-campaign-cloud-credentials/"
+    },
+    {
+      "category": "Policy & Regulation",
+      "headline": "Trump signs the stopgap that makes the Register of Copyrights a presidential appointment",
+      "source": "TIME",
+      "published": "12 December 2026",
+      "body": [
+        "Trump signed the stopgap funding bill on Saturday after the Senate passed it 82-14 and the House 344-74; it funds most federal agencies through 19 March 2027. It gives the President authority to appoint the Register of Copyrights, with Senate confirmation, a post previously filled by the Librarian of Congress. TIME notes the Copyright Office has said AI companies’ use of copyrighted material may not always be legal, while the administration has backed AI companies in copyright disputes. We reported the Senate vote yesterday."
+      ],
+      "url": "https://time.com/article/2026/12/12/trump-signs-stopgap-funding-bill-to-fund-government-through-march/"
+    },
+    {
+      "category": "Policy & Regulation",
+      "headline": "UK prime minister Burnham takes a push for AI human-control talks to the G20 in Miami",
+      "source": "LBC",
+      "published": "13 December 2026",
+      "body": [
+        "Andy Burnham arrived for the two-day G20 summit seeking talks on keeping AI under human control, with developer transparency and independent verification. He is bringing the UK AI Security Institute’s draft standards, which cover spotting when systems go wrong so humans can intervene and documenting risks. The UK takes over the G20 presidency from the US at the end of the summit and is aiming for an agreement at a Manchester summit in November 2027. Burnham called bringing China in “crucial”; LBC notes Trump has opposed rules that could restrict US AI companies’ growth."
+      ],
+      "url": "https://www.lbc.co.uk/article/burnham-arrives-in-miami-to-push-for-global-ai-agreement-5HjdpMq_2/"
+    },
+    {
+      "category": "Models & Releases",
+      "headline": "Aleph Alpha releases Bienenelfe-Mini, an 11.9B English-German model with 0.65B active parameters",
+      "source": "Aleph Alpha",
+      "published": "12 December 2026",
+      "body": [
+        "The mixture-of-experts reasoning model uses 384 experts with six active, was pre-trained on 10 trillion tokens and handles 262,144 tokens of context, or about 1 million by extrapolation. Weights are on Hugging Face under Apache 2.0, with checkpoints for each training stage; the FP8 build needs about 12GB of memory. Aleph Alpha reports an overall score of 65.5 after post-training and says that is the highest among compared open models of similar size. It reasons in German when asked in German."
+      ],
+      "url": "https://aleph-alpha.com/en/blog/bienenelfe-mini/"
+    }
+  ],
+  "movers": {
+    "intro": "Blended 3:1 price per 1M tokens, from our own ingest of OpenRouter published pricing. The window is 13 to 14 December: legs logged since our last published read on 13 December. Fifteen models moved across 24 new legs, and one cleared every filter.",
+    "columns": [
+      "Model",
+      "Metric",
+      "Change"
+    ],
+    "rows": [
+      {
+        "model": "Meta: Muse Glimmer 30B",
+        "metric": "$0.52 → $0.32 blended",
+        "change": "−39%"
+      }
+    ],
+    "link": {
+      "text": "See the full leaderboard",
+      "url": "https://theknowngood.com/leaderboard"
+    }
+  },
+  "skill_up": {
+    "intro": "Three courses tied to today’s stories, each checked this morning. We open every enrolment page and read the pricing and certificate terms before labelling it; anything whose terms we cannot read, we drop. Not endorsements. We accept no payment for placement or coverage, and use no affiliate links.",
+    "items": [
+      {
+        "title": "Network security",
+        "details": [
+          "The Open University, OpenLearn",
+          "Online, self-paced, 25 hours, advanced",
+          "Free — free statement of participation on completion"
+        ],
+        "description": "Threats and attacks on networks, encryption, integrity, authentication, access control and firewalls. Background for the IIS break-ins at US agencies.",
+        "url": "https://www.open.edu/openlearn/digital-computing/network-security"
+      },
+      {
+        "title": "Introduction to number theory",
+        "details": [
+          "The Open University, OpenLearn",
+          "Online, self-paced, 18 hours, introductory",
+          "Free — no certificate issued"
+        ],
+        "description": "Integer division, Euclid’s algorithm, congruences and modular arithmetic. A first step toward the territory OpenAI’s proof claims sit in.",
+        "url": "https://www.open.edu/openlearn/science-maths-technology/introduction-number-theory"
+      },
+      {
+        "title": "An introduction to artificial intelligence",
+        "details": [
+          "The Open University, OpenLearn",
+          "Online, self-paced, 6 hours, introductory",
+          "Free — free statement of participation on completion"
+        ],
+        "description": "The history, ethics and social questions around AI, including its risks and possible responses. Context for the human-control talks the UK is taking to the G20.",
+        "url": "https://www.open.edu/openlearn/education-development/ai-matters"
+      }
+    ]
+  }
+}
