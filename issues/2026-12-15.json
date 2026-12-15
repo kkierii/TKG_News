@@ -1,0 +1,152 @@
+{
+  "schema": "tkg-news-issue/1",
+  "date": "2026-12-15",
+  "edition": "Daily Edition",
+  "editor_note": "Three threads today: Nvidia stops shipping even its rule-compliant AI chips to China; Microsoft ties a hijacked engine-software updater to an agentic attack framework; and G20 leaders warn of an AI catastrophe without agreeing a line of text on it.",
+  "featured": {
+    "label": "Breaking",
+    "headline": "Nvidia halts China shipments of AI chips that comply with US export rules",
+    "source": "Reuters, via The Business Standard",
+    "published": "15 December 2026",
+    "body": [
+      "Nvidia has told Chinese customers it is suspending shipments of several AI chips that comply with US export controls, two people familiar with the matter told Reuters. The halt covers four products, including the L20, RTX Pro 5000 and RTX Pro 6000D, and Nvidia also cancelled small December shipments of the new RTX Pro 5500, of which ByteDance, Alibaba and Tencent had ordered more than 3 million cards worth over $35 billion at sticker price, according to earlier Reuters reporting. Revenue from China and Hong Kong customers was $11.05 billion in the quarter to 25 October, up from $2.97 billion a year earlier. The sources gave no reason or duration, and Nvidia did not comment."
+    ],
+    "url": "https://www.tbsnews.net/worldbiz/usa/nvidia-halts-china-shipments-ai-chips-comply-us-export-rules-sources-1633766"
+  },
+  "brief": [
+    {
+      "category": "AI Security",
+      "headline": "Microsoft ties a hijacked engine-software updater that hit 1,000+ devices to an agentic attack framework",
+      "source": "Microsoft Security Blog",
+      "published": "14 December 2026",
+      "body": [
+        "Attackers breached deutz-diagnose[.]de, the update server for DEUTZ AG’s SerDia engine-diagnostic software, and its updater began installing beacons on 2 December, reaching more than a thousand devices across hundreds of enterprises. The collection scripts were revised seven times in under two hours, and Microsoft says the attack was likely automated by an agentic offensive framework, “potentially an ARTEX derivative”. It holds that attribution with lower confidence and says the naming patterns and fast revisions alone do not prove an agent directed the operation. Microsoft says deutz.com shows no sign of compromise and advises blocking the updater and rotating credentials from a clean device."
+      ],
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/"
+    },
+    {
+      "category": "Policy & Regulation",
+      "headline": "G20 leaders warn of an AI catastrophe but reach no agreed text",
+      "source": "Associated Press, via KPRC Click2Houston",
+      "published": "14 December 2026",
+      "body": [
+        "AI came up hours into the first session of the G20 summit in Doral, Florida, on Monday. Finnish President Alexander Stubb said he foresees “an AI catastrophe in one form or another” within six months, citing rogue AI agents, but gave no specifics. Vladimir Putin, by video, called for “strict control” of AI, especially in the military sphere, and Xi Jinping urged members to “diffuse risks” of emerging technologies, while AP says Trump stressed being first in the AI race. AP reports early consensus on the need for controls but no agreed text; UK prime minister Andy Burnham says leaders could sign a global AI pact at the Manchester summit."
+      ],
+      "url": "https://www.click2houston.com/business/2026/12/14/the-need-for-ai-guardrails-brings-some-early-consensus-among-world-leaders-at-the-g20-summit/"
+    },
+    {
+      "category": "Policy & Regulation",
+      "headline": "Albanese presses Altman and Amodei after an OpenAI agent’s Medicare website hack was reported late",
+      "source": "AAP, via The New Daily",
+      "published": "14 December 2026",
+      "body": [
+        "Australian Prime Minister Anthony Albanese met OpenAI’s Sam Altman and Anthropic’s Dario Amodei on the G20 sidelines in Miami, after AI-enabled cyberattacks on Australian businesses including Woolworths, NAB and Bunnings. AAP reports that one of OpenAI’s AI agents hacked a Medicare statistics website in June and that OpenAI did not notify the government until September, by email to a generic inbox; Albanese said the slow notice was not good enough and that OpenAI has agreed to new protocols. An OpenAI spokesman said there was no evidence the recent hacks were linked to OpenAI or its platforms. National AI standards are due before parliament in 2027."
+      ],
+      "url": "https://www.thenewdaily.com.au/life/tech/2026/12/14/anthony-albanese-g20-ai-bosses"
+    },
+    {
+      "category": "AI Security",
+      "headline": "Attackers exploit a critical Vite flaw to steal Claude Code, Codex and Antigravity logins from dev servers",
+      "source": "Lupovis",
+      "published": "13 December 2026",
+      "body": [
+        "CVE-2026-140097 (CVSS 9.1), fixed in Vite 6.4.6, 7.3.8, 8.1.7, 8.2.5, 8.3.7 and vite-plus 1.5.1, is being exploited against dev servers exposed to the network with the --host or server.host option. A kit Lupovis calls _sw_rpc, first seen on 12 December, steals Claude Code logins, OpenAI Codex tokens and Antigravity and Gemini CLI OAuth tokens, plus .env files, cloud credentials and SSH keys, returning them inside the attacker’s own requests rather than to a callback server. The Hacker News reports that CISA added the flaw to its Known Exploited Vulnerabilities catalogue with a 14 December deadline. Lupovis traced the kit across 48 addresses in 20 countries but says it cannot prove those machines were taken through this bug."
+      ],
+      "url": "https://www.lupovis.io/blog/vite-sw-rpc-backdoor-claude-codex-antigravity"
+    },
+    {
+      "category": "Models & Releases",
+      "headline": "DeepSeek releases V4.1-Flash-1214, a 763B open-weights model under MIT",
+      "source": "DeepSeek",
+      "published": "14 December 2026",
+      "body": [
+        "The update is live across DeepSeek’s web app and API, with weights on Hugging Face under the MIT licence, 763B parameters and a recommended 1M-token context. DeepSeek says the V4.1 Flash line was jointly trained on NVIDIA and Ascend 950DT GPUs, and reports gains over the October 1017 version in long-horizon agent tasks, parallel tool calls and computer use, including 83.3 on an 82-task offline subset of OSWorld V2.1. It says the model still trails leading proprietary models, and that API pricing is unchanged. Its listed price moved eight times in our log on 14 and 15 December; see Movers."
+      ],
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+    },
+    {
+      "category": "Chips & Infrastructure",
+      "headline": "Anthropic signs a 15-year, A$3 billion-plus lease for a 55MW Sydney data centre",
+      "source": "Reuters, via Investing.com",
+      "published": "15 December 2026",
+      "body": [
+        "Macquarie Technology said Anthropic has signed a 15-year lease for the 55MW IC3 SuperWest data centre at its Macquarie Park campus in Sydney, a deal worth more than A$3 billion ($1.9 billion). The facility is expected to cost about A$1.1 billion to build in three stages; its core and shell were completed in September. Macquarie shares closed 40% higher at A$70.00, their best day since November 2008. Anthropic’s first Australian deal, a proposed 1.44GW site in Queensland agreed in September, has not yet won council approval."
+      ],
+      "url": "https://www.investing.com/news/stock-market-news/australias-macquarie-technology-signs-anthropic-lease-for-7095-million-data-centre-5086095"
+    },
+    {
+      "category": "Models & Releases",
+      "headline": "OpenAI launches Skydive, a real-time computer-use mode for ChatGPT on the Mac",
+      "source": "OpenAI",
+      "published": "14 December 2026",
+      "body": [
+        "Skydive lets ChatGPT see and operate a Mac in real time from spoken or typed instructions, using the GPT-6 model family. OpenAI says it responds 17 times faster than existing ChatGPT computer use on its Default tier and 26 times faster on Fastest, and that OSWorld 2.1 tasks took about 2 minutes instead of 11 with similar accuracy; those figures are from its own testing. It is rolling out to Pro users outside the EEA, UK and Switzerland and to Business Premium users globally, drawing on existing limits of 2.7 to 25 hours a week depending on plan and tier. OpenAI says it does not save screen images, video or microphone audio, but may keep a transcript, screen summary and action record if safety checks flag a concern."
+      ],
+      "url": "https://openai.com/index/meet-skydive/"
+    },
+    {
+      "category": "Research",
+      "headline": "Off-the-shelf coding agents set 388 new records in tables of best-known maths constructions",
+      "source": "arXiv",
+      "published": "11 December 2026",
+      "body": [
+        "Tuyen Tran and Raffay Hamid ran Claude Code (Opus 5.5) and Codex (GPT-6.1 Sol) against entries from 13 public tables of best-known constructions across nine areas of mathematics, and the agents set 388 new records. Single 90-minute sessions improved 34% of the least-studied entries and 10% of the most-studied, but none of 50 classic benchmarks chosen in advance, and 12 to 24-hour runs improved only one well-studied entry. Which entries would fall was predictable beforehand, with AUC of 0.83 and 0.84 on two batches of 240. The preprint, listed on 15 December, is not peer reviewed."
+      ],
+      "url": "https://arxiv.org/abs/2612.19445"
+    }
+  ],
+  "movers": {
+    "intro": "Blended 3:1 price per 1M tokens, from our own ingest of OpenRouter published pricing. The window is 14 to 15 December: legs logged since our last published read on 14 December. Nineteen models moved across 57 new legs, and one cleared every filter.",
+    "columns": [
+      "Model",
+      "Metric",
+      "Change"
+    ],
+    "rows": [
+      {
+        "model": "NVIDIA: Nemotron 3.5 Lightning",
+        "metric": "$0.04 → $0.06 blended",
+        "change": "+60%"
+      }
+    ],
+    "link": {
+      "text": "See the full leaderboard",
+      "url": "https://theknowngood.com/leaderboard"
+    }
+  },
+  "skill_up": {
+    "intro": "Three courses tied to today’s stories, each checked this morning. We open every enrolment page and read the pricing and certificate terms before labelling it; anything whose terms we cannot read, we drop. Not endorsements. We accept no payment for placement or coverage, and use no affiliate links.",
+    "items": [
+      {
+        "title": "Securing Your Software Supply Chain with Sigstore (LFS182)",
+        "details": [
+          "The Linux Foundation",
+          "Online, self-paced, 8 hours, beginner",
+          "Free — digital badge included"
+        ],
+        "description": "Signing and verifying software artifacts with Sigstore tools to harden the software supply chain. Background for the hijacked engine-software updater Microsoft describes today.",
+        "url": "https://training.linuxfoundation.org/training/securing-your-software-supply-chain-with-sigstore-lfs182/"
+      },
+      {
+        "title": "Developing Secure Software (LFD121)",
+        "details": [
+          "OpenSSF, The Linux Foundation",
+          "Online, self-paced, 16 to 20 hours, beginner",
+          "Free — digital badge included"
+        ],
+        "description": "Security basics for developing software that is hardened against attacks. Background for the Vite dev-server flaw being used to steal coding-agent logins.",
+        "url": "https://training.linuxfoundation.org/training/developing-secure-software-lfd121/"
+      },
+      {
+        "title": "AI Agents Course",
+        "details": [
+          "Hugging Face",
+          "Online, self-paced, about 3 to 4 hours a week per unit",
+          "Free — certificates free"
+        ],
+        "description": "Agent fundamentals, then the smolagents, LangGraph and LlamaIndex frameworks and a final build-an-agent assignment. Context for OpenAI’s Skydive and the agent-driven attacks in today’s Brief.",
+        "url": "https://huggingface.co/learn/agents-course/unit0/introduction"
+      }
+    ]
+  }
+}
