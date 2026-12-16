@@ -1,0 +1,152 @@
+{
+  "schema": "tkg-news-issue/1",
+  "date": "2026-12-16",
+  "edition": "Daily Edition",
+  "editor_note": "Three threads today: Oracle discloses $13.3 billion in refunds tied to November’s US export requirements, in a filing rather than on its earnings call; OpenAI shows a model adapting an exploit mid-attack where a scripted one failed; and Lutnick heads into an open Senate hearing on Thursday with senators asking him to pull Nvidia’s licences.",
+  "featured": {
+    "label": "Breaking",
+    "headline": "Oracle will refund $13.3 billion in customer prepayments, citing November US regulatory requirements",
+    "source": "Oracle Form 10-Q, via TECHi",
+    "published": "15 December 2026",
+    "body": [
+      "Oracle’s quarterly filing of 15 December says it will refund $13.3 billion of customer prepayments, $6.5 billion within a year and $6.8 billion later, because of actions it took under US regulatory requirements published in November. TECHi ties this to the Commerce Department’s remote-access rule, which gives data centres serving companies in China, other Country Group D:5 countries or Macau until 17 February to obtain a licence. Oracle’s contracted backlog fell to $638 billion at 30 November from $664 billion three months earlier; TECHi says Oracle cut it for cancelled contracts without giving an amount. TECHi says the refunds went unmentioned in Monday’s results release and analyst call."
+    ],
+    "url": "https://www.techi.com/oracle-refund-customer-prepayments-us-chip-rule-10-q/"
+  },
+  "brief": [
+    {
+      "category": "AI Security",
+      "headline": "OpenAI says GPT-6 Cyber got code execution on a live NGINX server where a scripted exploit failed",
+      "source": "OpenAI",
+      "published": "15 December 2026",
+      "body": [
+        "In a post by Dave Aitel, OpenAI describes GPT-6 Cyber exploiting CVE-2026-123007, an NGINX HTTP/2 flaw that Japanese firm Ikotas Labs found with Codex and that F5 has fixed in NGINX Open Source 1.31.9 and 1.30.7. On a heavily loaded Rocky Linux test server, the model read the target’s live memory through the bug and adjusted its approach using a local copy of the NGINX source, a method OpenAI calls “dynamic weird machine programming”. OpenAI says a conventional hardcoded exploit stopped in every run it observed, while the model reached code execution in every run; it gives no run counts, and the result is from its own testing. OpenAI urges NGINX operators to upgrade."
+      ],
+      "url": "https://openai.com/index/dynamic-weird-machine-programming/"
+    },
+    {
+      "category": "Policy & Regulation",
+      "headline": "Lutnick faces an open Senate hearing on export controls Thursday as senators urge him to revoke Nvidia’s licences",
+      "source": "Washington Post, via The Spokesman-Review",
+      "published": "14 December 2026",
+      "body": [
+        "Commerce Secretary Howard Lutnick is the only witness at the Senate Banking Committee’s open hearing, “Oversight of U.S. Export Controls”, at 9:00 a.m. on Thursday 17 December, according to the committee’s notice. On Monday, senators led by Elizabeth Warren (D-Mass.), including Jim Banks (R-Ind.), John Kennedy (R-La.) and Andy Kim (D-N.J.), sent him a letter listing 10 actions, among them revoking Nvidia’s licences to sell hardware to China and Southeast Asian countries and determining whether Nvidia executives made false statements to regulators. “Commerce’s ongoing delays in addressing documented national security risks raise serious concerns,” the letter says. The Commerce Department said the secretary “will set the record straight Thursday.”"
+      ],
+      "url": "https://www.spokesman.com/stories/2026/dec/14/senators-demand-lutnick-revoke-nvidia-licenses-and/"
+    },
+    {
+      "category": "Incidents",
+      "headline": "Allstate tells the SEC its November outage came from what it now believes were AI-driven cyberattacks",
+      "source": "TechCrunch",
+      "published": "15 December 2026",
+      "body": [
+        "In a filing on Tuesday, Allstate said that from 18 November it identified periods of suspicious activity and was hit by what it “now believes to be AI-driven cyberattacks”, leading it to take applications offline and suspend access to other systems. It says it is still investigating the full scope, nature and impact, is working with law enforcement, and does not expect a material impact on its financial condition. Sources told TechCrunch that Allstate offered agents $500 to $15,000 each toward costs during the outage, about $2,000 on average. The filing gives no technical basis for the AI attribution; TechCrunch notes Athene, MetLife and Principal Financial have also reported recent cyberattacks."
+      ],
+      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
+    },
+    {
+      "category": "AI Security",
+      "headline": "Attackers hit a critical vCenter flaw five days after disclosure in what Hive Pro calls an AI-assisted attack",
+      "source": "SecurityWeek",
+      "published": "16 December 2026",
+      "body": [
+        "CVE-2026-123903 (CVSS 9.8) is an authentication bypass in the VMware Directory Service, which Broadcom patched on 24 November in vCenter 9.1.2, 9.0.2.0300 and 8.0 U3m. Hive Pro says that on 29 November an actor copied the public proof of concept to a rented server, stripped its safety checks and rollback, and hit an unpatched, internet-facing appliance in Japan, adding an administrator named ‘Service Monitor’ (svcmon). Within 69 seconds it pulled more than 1,500 directory entries and harvested password verifiers for 28 accounts, which were not cracked. CISA has added the flaw to its Known Exploited Vulnerabilities catalogue with an 18 December deadline for federal civilian agencies; SecurityWeek does not set out Hive Pro’s evidence for AI involvement."
+      ],
+      "url": "https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/"
+    },
+    {
+      "category": "Models & Releases",
+      "headline": "Nvidia releases Nemotron 3.5 Decision, an open 8B model that scores options instead of writing text",
+      "source": "NVIDIA Developer Blog",
+      "published": "15 December 2026",
+      "body": [
+        "Given a state such as a ticket, document or agent action, a question and a set of options, the model returns a probability for each option, for jobs such as prompt-injection and tool-call checks, routing and triage. NVIDIA reports a median of about 18 ms per decision on one RTX PRO 6000, on a leaderboard hosted on Hugging Face. In partner tests NVIDIA cites, Thoughtworks caught 59 of 66 hidden prompt injections at 0.48 seconds per message against 14.2 seconds for Nemotron 3.5 Lightning, and SAP answered 98.7% of 4,062 held-out invoice decisions correctly. Weights are on Hugging Face, and the model is available through OpenRouter, Amazon SageMaker, Google Cloud, Microsoft Foundry and NVIDIA NIM."
+      ],
+      "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/"
+    },
+    {
+      "category": "Chips & Infrastructure",
+      "headline": "STMicroelectronics signs a second multibillion-dollar laser supply deal with AWS for AI data centres",
+      "source": "STMicroelectronics, via GlobeNewswire",
+      "published": "16 December 2026",
+      "body": [
+        "ST will develop and supply indium phosphide continuous-wave lasers at scale for optical interconnect in AWS’s AI data centres, under what it calls a second multi-year, multi-billion-dollar commercial engagement; it gives no exact value. As part of the deal, ST issued AWS warrants for up to 13.6 million ordinary shares at an initial exercise price of $40.7966, exercisable over seven years. The warrants vest in tranches over the agreement, substantially tied to AWS’s purchases of the lasers."
+      ],
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422337/0/en/stmicroelectronics-further-expands-strategic-engagement-with-amazon-web-services-to-supply-lasers-at-scale-for-cloud-optical-interconnect-deployment-in-ai-data-centers.html"
+    },
+    {
+      "category": "Policy & Regulation",
+      "headline": "House passes the CREATE AI Act to put the National AI Research Resource into law",
+      "source": "FedScoop",
+      "published": "15 December 2026",
+      "body": [
+        "The House on Monday evening passed H.R. 2385, from Reps. Jay Obernolte (R-Calif.) and Don Beyer (D-Va.), which would codify the National AI Research Resource at the National Science Foundation to widen access to the data, compute and tools needed for AI research. The resource has run as a pilot since 2024; Beyer said on the floor it has drawn $80 million in in-kind contributions and launched 110 projects. The Senate companion, S. 4441 from Sens. Todd Young, Martin Heinrich, Mike Rounds and Cory Booker, has been with the Commerce Committee since April. FedScoop gives no vote count."
+      ],
+      "url": "https://fedscoop.com/house-passes-bill-codify-ai-research-resource-nairr/"
+    },
+    {
+      "category": "Research",
+      "headline": "Google data: AI touches 94% of scientific subfields, and half of users spend a quarter of saved time checking it",
+      "source": "Google",
+      "published": "15 December 2026",
+      "body": [
+        "‘AI in Science: Early Insights’, from Google, Google DeepMind and MIT FutureTech, draws on more than 1 million de-identified Gemini science interactions, 185,000 Antigravity agentic workflows, 22,000 specialised science tools and a survey of more than 1,600 scientists. Nearly four in five AI-using scientists report saving time, about 8 hours a week on average, and AI touches about 94% of scientific subfields and 54% of tasks, rising to 79% of tasks most common in published research. Half spend more than a quarter of the time saved verifying outputs, 49% think low-quality papers are rising, and 36% say their main bottleneck has shifted to physical experiments, validation and writing. The figures are self-reported survey results and Google’s own usage data."
+      ],
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/"
+    }
+  ],
+  "movers": {
+    "intro": "Blended 3:1 price per 1M tokens, from our own ingest of OpenRouter published pricing. The window is 15 to 16 December: legs logged since our last published read on 15 December. Eighteen models moved across 42 new legs, and one cleared every filter.",
+    "columns": [
+      "Model",
+      "Metric",
+      "Change"
+    ],
+    "rows": [
+      {
+        "model": "Upstage: Solar Mini 4.5",
+        "metric": "$0.02 → $0.05 blended",
+        "change": "+200%"
+      }
+    ],
+    "link": {
+      "text": "See the full leaderboard",
+      "url": "https://theknowngood.com/leaderboard"
+    }
+  },
+  "skill_up": {
+    "intro": "Three courses tied to today’s stories, each checked this morning. We open every enrolment page and read the pricing and certificate terms before labelling it; anything whose terms we cannot read, we drop. Not endorsements. We accept no payment for placement or coverage, and use no affiliate links.",
+    "items": [
+      {
+        "title": "Finding and Fixing Vulnerabilities Using AI (LFD126)",
+        "details": [
+          "The Linux Foundation",
+          "Online, self-paced, about 4 hours, intermediate",
+          "Free — $0, digital badge included"
+        ],
+        "description": "Using AI to find software vulnerabilities and carry them through triage to remediation. Background for OpenAI’s NGINX exploit work and the fast exploitation in today’s Brief.",
+        "url": "https://training.linuxfoundation.org/training/finding-and-fixing-vulnerabilities-using-ai-lfd126/"
+      },
+      {
+        "title": "Authentication & Authorization for Web/API (LFEL1004)",
+        "details": [
+          "The Linux Foundation",
+          "Online, self-paced, 60 to 90 minutes, beginner",
+          "Free — $0, digital badge included"
+        ],
+        "description": "Token-based authentication, role-based access control and secure authorization for web apps and APIs, with a hands-on lab. Context for the vCenter authentication bypass.",
+        "url": "https://training.linuxfoundation.org/express-learning/web-api-authentication-and-authorization-lfel1004/"
+      },
+      {
+        "title": "Web LLM attacks",
+        "details": [
+          "PortSwigger Web Security Academy",
+          "Online, self-paced, interactive labs",
+          "Free — the Academy is free; no certificate with this topic"
+        ],
+        "description": "Direct and indirect prompt injection, exploiting LLM APIs and plugins, excessive agency and defences. Context for the prompt-injection checks Nvidia’s Nemotron 3.5 Decision is built to run.",
+        "url": "https://portswigger.net/web-security/llm-attacks"
+      }
+    ]
+  }
+}
