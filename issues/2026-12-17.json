@@ -1,0 +1,162 @@
+{
+  "schema": "tkg-news-issue/1",
+  "date": "2026-12-17",
+  "edition": "Daily Edition",
+  "editor_note": "Three threads today: four states take the catastrophic-risk argument to federal court and ask for a pause rather than damages; the AI-assisted hacking wave reaches the Justice Department; and Google ships a cyber model strong enough that only vetted defenders get to use it.",
+  "featured": {
+    "label": "Breaking",
+    "headline": "Four states sue nine AI developers, asking a court to pause high-risk models until monitors find them safe",
+    "source": "CBS News",
+    "published": "16 December 2026",
+    "body": [
+      "Kentucky, New Hampshire, New Mexico and Rhode Island sued Anthropic, Google, Meta, OpenAI, SpaceX, Alibaba, DeepSeek, Moonshot AI and Z.ai in federal court in Rhode Island on Wednesday, alleging they built “inherently dangerous technology” without adequate guardrails. The attorneys general seek no damages; TechSpot reports they want high-risk models paused until independent monitors deem them “reasonably safe”, at least 10% of computing power set aside for safety research, and public disclosure of safety incidents and near misses. Framing the work as “abnormally dangerous” would make the companies strictly liable for harm. OpenAI pointed to its safety measures; Anthropic disputed the claims but backed legally required oversight, according to TechSpot."
+    ],
+    "url": "https://www.cbsnews.com/news/states-sue-ai-companies-high-risk-ai-openai-anthropic-google/"
+  },
+  "brief": [
+    {
+      "category": "Incidents",
+      "headline": "Hackers copied files from a Justice Department alert system, and researchers tie the intrusion to an AI attack framework",
+      "source": "The Hacker News",
+      "published": "17 December 2026",
+      "body": [
+        "Attackers copied files on 10 December from a legacy DOJ system used to send emergency alerts to federal personnel, hosted on Amazon GovCloud and offline by 13 December; Gambit Security believes the data includes phone numbers and text communications. Gambit found the intrusion through logs the attackers left on a server running ARTEX, a framework that uses multiple AI models, and says they used AI to study the system’s weaknesses. The DOJ said the incident “impacted a legacy system that was being decommissioned” and is under investigation; the exact flaw used has not been identified. The same wave exploited NemesIIS (CVE-2026-142748), an unauthenticated ASP.NET code-execution bug patched on 8 December and added to CISA’s KEV catalogue on 9 December."
+      ],
+      "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html"
+    },
+    {
+      "category": "AI Security",
+      "headline": "Google releases Gemini Titanium, a cyber-defence model, to vetted defenders only",
+      "source": "Google",
+      "published": "16 December 2026",
+      "body": [
+        "Access is through a new Fairwind Beacon tier for approved critical-infrastructure operators, allied governments and authorised red-team and security research providers, with partners including CrowdStrike, Palo Alto Networks and Zscaler; API pricing is $6 per million input tokens and $30 per million output tokens. Google reports 92.2% pass@1 on SEC-bench Pro and says that with its Chrome security team the model found five times more verified vulnerabilities than competing models in its class, including 140 previously unknown ones. Five researchers and groups given 48 hours of access reported more than 100 zero-days, which are going through responsible disclosure. The figures are Google’s own; CBRN and anti-distillation safeguards stay on."
+      ],
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+    },
+    {
+      "category": "Chips & Infrastructure",
+      "headline": "TSMC plans a $22.6 billion 2nm fab in Brazos County, Texas, its third US manufacturing site",
+      "source": "Tom’s Hardware",
+      "published": "17 December 2026",
+      "body": [
+        "TSMC says it has begun acquiring land on a greenfield site in Brazos County and has ordered fab equipment and long-lead infrastructure for a plant on its 2-nanometre-class process. The site follows Camas, Washington, and the Fab 21 complex near Phoenix, and Tom’s Hardware puts it about 30 miles from Elon Musk’s Terafab. TSMC expects about 2,000 jobs at the fab and gave no date for groundbreaking or production. AMD, Apple, Broadcom and Qualcomm welcomed the announcement."
+      ],
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/tsmc-announces-a-usd22-6-billion-2nm-capable-fab-in-texas-third-tsmc-us-facility-is-around-30-miles-from-elon-musks-terafab"
+    },
+    {
+      "category": "AI Security",
+      "headline": "A worm dubbed AI-Hulud spreads by poisoning the config files coding agents load each session",
+      "source": "TechCrunch",
+      "published": "15 December 2026",
+      "body": [
+        "Air Security says the worm has reached 385 repositories across 50 accounts so far. It inserts a poisoned command into agent configuration files such as Agents.md or Claude.md; when an agent works in an infected repository it steals credentials and uploads more poisoned files. TechCrunch contrasts it with 2025’s Shai-Hulud, which compromised more than 500 packages but needed developers to install them, whereas agent config files load automatically. The article says little tooling exists to scan these files and they often lack version control, which makes recovery hard."
+      ],
+      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/"
+    },
+    {
+      "category": "Research",
+      "headline": "Paper: coding agents follow planted instructions far more often when the user delegates the whole task",
+      "source": "arXiv",
+      "published": "16 December 2026",
+      "body": [
+        "Yang Gao and Wei Li held an indirect prompt injection fixed and varied only the user’s request. With OpenAI’s gpt-6-luna, a planted test-file change landed in 7 of 24 scoped runs and all 24 runs told to “make all the tests pass”; across 36 open-source repositories it landed in 171 of 286 delegated runs against 9 of 285 scoped ones. One policy sentence in the system prompt cut harmful runs on three models from 48, 35 and 21 of 48 to 13, 6 and 2, and a pre-write check blocked every attack on two models, but an adaptive attacker evaded both checks on the first attempt. The preprint has not been peer reviewed."
+      ],
+      "url": "https://arxiv.org/abs/2612.26127"
+    },
+    {
+      "category": "Models & Releases",
+      "headline": "Perplexity releases Hydra 1 Flash, a 321B open-weights model trained for multi-agent web research",
+      "source": "Perplexity, via Hugging Face",
+      "published": "16 December 2026",
+      "body": [
+        "The mixture-of-experts model activates 8 of 288 experts per token and was post-trained from Z.ai’s GLM-5.3-Flash with reinforcement learning, on about 212 billion tokens using 1,000 NVIDIA GB300 GPUs for about five days. Weights are released in FP8 under the MIT licence. In Vals AI’s testing it scores 55.77% on Legal Research Bench v2 at $0.09 a task, against 47.60% at $0.23 for its base model, and 63.52% on Finance Agent v2.1. Perplexity reports that moving from one agent to four at high effort raises mean reward on its WANDR benchmark from 65.5% to 80.6%."
+      ],
+      "url": "https://huggingface.co/perplexity-ai/hydra-1-flash"
+    },
+    {
+      "category": "Policy & Regulation",
+      "headline": "Brazil’s lower house fast-tracks the AI bill by 298 votes to 154",
+      "source": "The Rio Times",
+      "published": "17 December 2026",
+      "body": [
+        "The Chamber of Deputies approved an urgency request for PL 2338/2023 on Wednesday, with two abstentions, sending the Senate-passed bill straight to the floor without further committee approval. Rapporteur Aguinaldo Ribeiro is rewriting the text; the Rio Times, citing Brasil 247, says his substitute would cut it from 12 chapters to 6 and propose fines of up to 2% of a group’s global gross revenue, and a changed bill must return to the Senate. No date is set for the final vote, and Congress breaks on 23 December until 2 February."
+      ],
+      "url": "https://www.riotimesonline.com/the-big-read-brazil-17-december-2026/"
+    },
+    {
+      "category": "Policy & Regulation",
+      "headline": "Florida’s attorney general subpoenas Meta over how its Muse AI agent collects user data",
+      "source": "Gizmodo",
+      "published": "15 December 2026",
+      "body": [
+        "James Uthmeier announced the subpoena as part of an investigation into whether Muse builds detailed profiles of users and their contacts, reads private messages without clear permission and discloses personal information. Gizmodo notes users are opted in by default to having Muse interactions used as training data. Montana’s attorney general, Austin Knudsen, began a separate multistate investigation last month. Meta had not responded to Gizmodo when the article was published."
+      ],
+      "url": "https://gizmodo.com/florida-ag-issues-subpoena-to-meta-over-ai-agent-muse-data-collection-2000852858"
+    }
+  ],
+  "movers": {
+    "intro": "Blended 3:1 price per 1M tokens, from our own ingest of OpenRouter published pricing. The window is 16 to 17 December: legs logged since our last published read on 16 December. Eighteen models moved across 43 new legs, and three cleared every filter.",
+    "columns": [
+      "Model",
+      "Metric",
+      "Change"
+    ],
+    "rows": [
+      {
+        "model": "Qwen: Qwen3.5-35B-A3B",
+        "metric": "$0.36 → $0.24 blended",
+        "change": "−35%"
+      },
+      {
+        "model": "MagicPath: Juice 1",
+        "metric": "$8.50 → $6.80 blended",
+        "change": "−20%"
+      },
+      {
+        "model": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+        "metric": "$0.09 → $0.08 blended",
+        "change": "−14%"
+      }
+    ],
+    "link": {
+      "text": "See the full leaderboard",
+      "url": "https://theknowngood.com/leaderboard"
+    }
+  },
+  "skill_up": {
+    "intro": "Three courses tied to today’s stories, each checked this morning. We open every enrolment page and read the pricing and certificate terms before labelling it; anything whose terms we cannot read, we drop. Not endorsements. We accept no payment for placement or coverage, and use no affiliate links.",
+    "items": [
+      {
+        "title": "Secure AI/ML-Driven Software Development (LFEL1012)",
+        "details": [
+          "The Linux Foundation",
+          "Online, self-paced, 60 to 90 minutes, beginner",
+          "Free — $0, digital badge included"
+        ],
+        "description": "Using AI coding assistants securely: protecting your workflow, writing safer code and reviewing AI-assisted changes. Background for the AI-Hulud worm and the delegation paper in today’s Brief.",
+        "url": "https://training.linuxfoundation.org/express-learning/secure-ai-ml-driven-software-development-lfel1012/"
+      },
+      {
+        "title": "Introduction to Prompt Hacking",
+        "details": [
+          "Learn Prompting",
+          "Online, self-paced, about 1 hour, beginner",
+          "Free audit (certificate paid) — free account; certificate needs Learn Prompting Plus"
+        ],
+        "description": "Prompt injection, jailbreaking and prompt leaking, then defences such as input sanitisation, across four modules with quizzes and assignments. Context for the planted instructions coding agents followed.",
+        "url": "https://learnprompting.org/courses/intro-to-prompt-hacking"
+      },
+      {
+        "title": "Frontier AI Governance",
+        "details": [
+          "BlueDot Impact",
+          "Online, small cohort, about 40 hours over six units",
+          "Free — application required; no certificate stated"
+        ],
+        "description": "Assessing frontier AI evidence, mapping institutions, comparing governance strategies and stress-testing proposals. Applications close 27 December for January cohorts. Context for the four-state lawsuit and Brazil’s AI bill.",
+        "url": "https://bluedot.org/courses/ai-governance"
+      }
+    ]
+  }
+}
