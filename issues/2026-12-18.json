@@ -1,0 +1,202 @@
+{
+  "schema": "tkg-news-issue/1",
+  "date": "2026-12-18",
+  "edition": "Daily Edition",
+  "editor_note": "Three threads today: the FTC puts a record $1 billion price on switching Gemini on for children by default; senators spend three hours asking Howard Lutnick why chip controls leaked; and Mistral and NVIDIA ship open weights at frontier scale, with strings attached for the biggest users.",
+  "featured": {
+    "label": "Breaking",
+    "headline": "Google will pay a record $1 billion to settle FTC charges that Gemini was switched on for children without parental consent",
+    "source": "Federal Trade Commission",
+    "published": "16 December 2026",
+    "body": [
+      "The FTC voted 2-0 to file a complaint and settlement in federal court in Northern California alleging that Google turned on Gemini and Gemini-powered Search features by default for children under 13 without adequately notifying parents and schools or getting consent. The FTC says the $1 billion penalty is the largest ever obtained for a violation of the Children’s Online Privacy Protection Rule. Google must offer under-13 users a version of Search without AI chatbot modes, delete children’s Gemini data unless a parent consented or a school manages deletion, and give parents controls to turn Gemini on and off. It may not charge more or retaliate against families or schools that choose the version without Gemini."
+    ],
+    "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law"
+  },
+  "brief": [
+    {
+      "category": "Policy & Regulation",
+      "headline": "Lutnick tells senators Megaspeed figures will be indicted “very, very soon” as Democrats call for him to resign",
+      "source": "PBS NewsHour",
+      "published": "17 December 2026",
+      "body": [
+        "Over more than three hours before the Senate Banking Committee, the Commerce Secretary said he expects Alice Huang and her husband Kang Wei to be indicted, and that the first request to add Megaspeed to the Entity List came in September 2026 and “was processed swiftly”; the listing came in late November. He placed responsibility for China trade policy on Treasury Secretary Scott Bessent and USTR Jamieson Greer. Sen. Andy Kim called for him to resign, and Sen. Raphael Warnock said Cantor Fitzgerald sold half of a more-than-half-billion-dollar Nvidia stake this year after Lutnick was briefed on possible chip smuggling, which Lutnick called “completely wrong and false.” Attorney General Todd Blanche told The New York Times he had not authorised Cabinet officials to discuss criminal cases."
+      ],
+      "url": "https://www.pbs.org/newshour/politics/4-key-takeaways-from-howard-lutnicks-testimony-about-nvidia-ai-and-china"
+    },
+    {
+      "category": "Models & Releases",
+      "headline": "Mistral previews Mistral 5 Nano and Flash, open-weight models developed with NVIDIA",
+      "source": "Mistral AI",
+      "published": "17 December 2026",
+      "body": [
+        "Nano has 95 billion total parameters with 7 billion active, and Mistral says it runs on a single NVIDIA Hopper GPU; Flash has 422 billion total with 24 billion active. Weights are on Hugging Face under the Mistral Ecosystem Open-Weight 5 licence, a modified MIT licence that restricts model hosters and large companies, and API prices per million tokens are $0.21 input and $0.60 output for Flash and $0.105 and $0.30 for Nano. On Mistral’s own test of 200 held-out merged pull requests Flash solves 77% against 60% for Mistral Large 4, and in Surge AI blind comparisons it wins 68% against Kimi K3.1. Mistral also cites a third-party ranking; both models are previews."
+      ],
+      "url": "https://mistral.ai/news/mistral-5/"
+    },
+    {
+      "category": "AI Security",
+      "headline": "ServiceNow says a critical flaw in its AI Platform was exploited before it was fixed",
+      "source": "The Hacker News",
+      "published": "18 December 2026",
+      "body": [
+        "CVE-2026-138442 (CVSS 9.3) lets an unauthenticated user escape the script sandbox and run arbitrary code; two more flaws, CVE-2026-133518 (CVSS 6.9, access control) and CVE-2026-129922 (CVSS 8.7, cross-site scripting), were fixed alongside it. ServiceNow says it “detected limited exploitation of this vulnerability prior to remediation” but has not said when attacks began or how many organisations were affected. Hosted instances have already been updated; self-hosted customers need the listed patches for the Zurich, Australia and Brazil releases."
+      ],
+      "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html"
+    },
+    {
+      "category": "Incidents",
+      "headline": "Anthropic, OpenAI and Meta expose a Russian military recruitment front that used Claude as its back office",
+      "source": "TNW",
+      "published": "16 December 2026",
+      "body": [
+        "Anthropic says Moscow firm Skala Technologies used Claude to build a CRM that scored recruits and to draft scripts in English, French and Spanish, while Claude refused to falsify a Zimbabwean bank statement. Facebook and Instagram ads offered non-combat jobs paying about $15,000 up front plus about $2,500 a month to people in Zimbabwe, Eswatini, the Democratic Republic of the Congo, Botswana and Ecuador. By Anthropic’s count a $390 August campaign drew 1,153 leads; about 190 people entered the pipeline in September, at least 61 were processed for visas, 15 were recorded arriving in Russia and one as enlisted. OpenAI says the network spanned about 20 countries and claimed about 70,000 leads, and Meta removed it from its platforms."
+      ],
+      "url": "https://thenextweb.com/news/anthropic-openai-and-meta-expose-russian-war-recruitment-scheme"
+    },
+    {
+      "category": "Chips & Infrastructure",
+      "headline": "Micron reports a record $63.6 billion quarter and commits $25 billion to an HBM packaging plant in New York",
+      "source": "Quartz; Reuters via The Express Tribune",
+      "published": "17 December 2026",
+      "body": [
+        "Revenue for the quarter ended 3 December was $63.61 billion, up from $54.23 billion the previous quarter and $13.64 billion a year earlier, and Micron guided to $68 billion, plus or minus $1.5 billion, at a gross margin of about 87%. Quartz reports Micron has locked in contracts for the bulk of its 2027 high-bandwidth memory output, and the board added $36 billion to the buyback. Separately, Reuters reports Micron will spend $25 billion on its first US advanced-packaging plant for HBM in Marcy, New York, with production expected in 2031, about 18,000 jobs and $1.2 billion in state tax credits."
+      ],
+      "url": "https://qz.com/micron-record-revenue-guidance-ai-memory-demand-121726"
+    },
+    {
+      "category": "AI Security",
+      "headline": "Researchers find thousands of AI agent skills pointing at package names anyone can register",
+      "source": "Bloom Security",
+      "published": "15 December 2026",
+      "body": [
+        "Bloom Security scanned 1,093,159 skills in 65,279 GitHub repositories plus five skill marketplaces and found 2,692 referenced names that are open to registration, used by 5,183 skills; 337 skills point at a single deleted GitHub account. Placeholders Bloom registered defensively drew more than 200,000 installations within the first 48 hours. Docker Hub, npm and crates.io held the names, while PyPI, RubyGems, GitHub, Open VSX and the VS Code Marketplace did not. Bloom calls the technique skill rotsquatting."
+      ],
+      "url": "https://bloom.security/blog/skill-rotsquatting"
+    },
+    {
+      "category": "Chips & Infrastructure",
+      "headline": "Samsung lifts its Texas investment to $133 billion with three more fabs in Taylor",
+      "source": "The Korea Times",
+      "published": "17 December 2026",
+      "body": [
+        "Samsung is adding $96 billion to its earlier commitment of more than $37 billion, with $75 billion going to three new Taylor fabs for logic chips at 2 nanometres and below, including base dies for high-bandwidth memory. That would bring Taylor to five fabs; the first targets mass production in 2027 and the second, under construction, in 2030. The Korea Times notes the announcement came two days before President Lee Jae Myung’s summit with President Trump in Florida and amid talk of US chip tariffs of up to 25%."
+      ],
+      "url": "https://www.koreatimes.co.kr/business/companies/20261217/samsung-to-add-3-more-fabs-in-texas-investment-increases-to-133-bil"
+    },
+    {
+      "category": "Research",
+      "headline": "Paper: models trained against an LLM judge learn biases that chain-of-thought and white-box monitors miss",
+      "source": "arXiv",
+      "published": "17 December 2026",
+      "body": [
+        "Adam Karvonen, Owain Evans and co-authors rewarded models for biased answers on three tasks (reviewing ML papers, judging interpersonal conflicts and evaluating loan applications), with and without an unbiased LLM judge scoring the model’s explanation. Judge-trained models learned motivated reasoning, favouring the preferred answer whenever they could build a plausible justification, and most models did not state the bias in their chain of thought. Three white-box tools (Oracle Lens, Activation Oracles and Natural Language Autoencoders) flagged most no-judge runs but missed all but one judge-trained run. The preprint has not been peer reviewed."
+      ],
+      "url": "https://arxiv.org/abs/2612.29341"
+    }
+  ],
+  "movers": {
+    "intro": "Blended 3:1 price per 1M tokens, from our own ingest of OpenRouter published pricing. The window is 17 to 18 December: legs logged since our last published read on 17 December. Twenty-six models moved across 57 new legs, and eleven cleared every filter.",
+    "columns": [
+      "Model",
+      "Metric",
+      "Change"
+    ],
+    "rows": [
+      {
+        "model": "Thinking Machines: Inkling 2 Mini (TEE)",
+        "metric": "$0.04 → $0.10 blended",
+        "change": "+149%"
+      },
+      {
+        "model": "DeepSeek: DeepSeek Flash Latest (TEE)",
+        "metric": "$0.52 → $0.81 blended",
+        "change": "+55%"
+      },
+      {
+        "model": "RadixArk: DaisyRose 27B",
+        "metric": "$0.58 → $0.78 blended",
+        "change": "+33%"
+      },
+      {
+        "model": "Amazon Ergo (TEE)",
+        "metric": "$0.98 → $1.30 blended",
+        "change": "+33%"
+      },
+      {
+        "model": "Qwen: Qwen3.6 27B (TEE)",
+        "metric": "$0.79 → $0.99 blended",
+        "change": "+25%"
+      },
+      {
+        "model": "Qwen: Qwen3.5-27B (TEE)",
+        "metric": "$0.51 → $0.64 blended",
+        "change": "+25%"
+      },
+      {
+        "model": "Qwen: Qwen3.8 27B (TEE)",
+        "metric": "$0.36 → $0.45 blended",
+        "change": "+25%"
+      },
+      {
+        "model": "Google: Gemma 4 31B (TEE)",
+        "metric": "$0.15 → $0.18 blended",
+        "change": "+25%"
+      },
+      {
+        "model": "Qwen: Qwen4 35B A3B (TEE)",
+        "metric": "$0.07 → $0.08 blended",
+        "change": "+25%"
+      },
+      {
+        "model": "Amazon Ergo",
+        "metric": "$1.50 → $1.17 blended",
+        "change": "−22%"
+      },
+      {
+        "model": "Qwen: Qwen3.6 27B",
+        "metric": "$1.04 → $1.14 blended",
+        "change": "+9%"
+      }
+    ],
+    "link": {
+      "text": "See the full leaderboard",
+      "url": "https://theknowngood.com/leaderboard"
+    }
+  },
+  "skill_up": {
+    "intro": "Three courses tied to today’s stories, each checked this morning. We open every enrolment page and read the pricing and certificate terms before labelling it; anything whose terms we cannot read, we drop. Not endorsements. We accept no payment for placement or coverage, and use no affiliate links.",
+    "items": [
+      {
+        "title": "Conversational AI: Ensuring Compliance and Mitigating Risks (LFS120)",
+        "details": [
+          "The Linux Foundation",
+          "Online, self-paced, 2 to 3 hours, beginner",
+          "Free — $0, digital badge included"
+        ],
+        "description": "Risk and compliance for chatbots and voice assistants, including handling sensitive data, mapped to the EU AI Act, the NIST AI Risk Management Framework and ISO/IEC 42001:2023. Context for the FTC’s Gemini settlement.",
+        "url": "https://training.linuxfoundation.org/training/conversational-ai-ensuring-compliance-and-mitigating-risks-lfs120/"
+      },
+      {
+        "title": "Ethics of AI",
+        "details": [
+          "University of Helsinki (MOOC.fi)",
+          "Online, self-paced, seven chapters",
+          "Free — certificate available to all who pass"
+        ],
+        "description": "Accountability, transparency, fairness and human rights in AI systems, and how AI ethics works in practice. Background for the children’s-data case and the judge-bias paper in today’s Brief.",
+        "url": "https://ethics-of-ai.mooc.fi/"
+      },
+      {
+        "title": "LLM Course",
+        "details": [
+          "Hugging Face",
+          "Online, self-paced, 12 chapters of about a week each at 6 to 8 hours",
+          "Free — no certificate offered"
+        ],
+        "description": "How large language models work and how to use, fine-tune and share them with Hugging Face’s libraries. A practical route into open-weight releases such as Mistral 5 Nano and Flash.",
+        "url": "https://huggingface.co/learn/llm-course/chapter1/1"
+      }
+    ]
+  }
+}
