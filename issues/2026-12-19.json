@@ -1,0 +1,157 @@
+{
+  "schema": "tkg-news-issue/1",
+  "date": "2026-12-19",
+  "edition": "Daily Edition",
+  "editor_note": "Three threads today: Commerce blacklists 47 more firms, many for funnelling AI chips and compute to users of concern; Senator Kelly drafts a federal pause button for frontier training runs; and a critical LiteLLM flaw shows how much trust sits in a single AI gateway.",
+  "featured": {
+    "label": "Breaking",
+    "headline": "US adds 47 entities to the Entity List, many for diverting AI chips or supplying compute to users of concern",
+    "source": "Bureau of Industry and Security, Federal Register",
+    "published": "18 December 2026",
+    "body": [
+      "The Commerce Department’s Bureau of Industry and Security added 47 entities effective 18 December, with the largest groups in Singapore (13), Taiwan (12) and Malaysia (9). The rule says the Taiwan and Japan entries diverted advanced chips and servers to unauthorised end users developing “super intelligence” technology, while cloud firms in Indonesia, Malaysia and Singapore supplied “a significant volume of compute” to remote end users of concern. Every listed entity now needs a licence for all items subject to US export rules, reviewed under a presumption of denial. Shipments already under way may complete on the old terms until 19 January 2027."
+    ],
+    "url": "https://public-inspection.federalregister.gov/2026-26009.pdf"
+  },
+  "brief": [
+    {
+      "category": "Models & Releases",
+      "headline": "Google launches Gemini Helium, a faster and cheaper model for coding and high-volume agent work",
+      "source": "Google",
+      "published": "18 December 2026",
+      "body": [
+        "Helium is priced at $1.50 per million input tokens and $7.50 per million output tokens, with a 1 million-token context window, and is rolling out in the Gemini API, AI Studio and Antigravity, in the Gemini app for all users and in AI Mode in Search for AI Pro and Ultra subscribers. On Google’s internal tests it matches Gemini Hydrogen’s top score with over 40% fewer output tokens at default thinking, and cuts estimated live-coding costs by 20% to 30% at medium thinking. Google reports prompt-injection attacks succeeded 1.3% of the time on Gray Swan’s test, against 3.7% for Hydrogen. Google also cites a third-party ranking."
+      ],
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+    },
+    {
+      "category": "AI Security",
+      "headline": "Critical LiteLLM proxy flaw let any virtual key leak the master key and provider API keys",
+      "source": "Vero Security",
+      "published": "18 December 2026",
+      "body": [
+        "Vero Security says LiteLLM lowercases the Content-Type header to pick a parser while Starlette compares it case-sensitively, so a mixed-case multipart request let a low-privilege virtual key slip past the proxy’s banned-parameter check. BerriAI’s advisory GHSA-6g5v-v6mm-qqfv rates it CVSS 9.9; no CVE has been assigned. Vero says an attacker could leak provider keys, the master key and environment variables, watch every prompt and response through a logging callback, and rewrite model responses into tool calls on connected coding agents. Fixes are in 1.108.33, 1.112.9, 1.113.7 and 1.114.1; Vero reported the bug on 7 October and the fix shipped on 18 December."
+      ],
+      "url": "https://www.vero.security/blog/litellm-api-key-to-rce-on-every-coding-agent"
+    },
+    {
+      "category": "Policy & Regulation",
+      "headline": "Senator Kelly proposes on-site federal examiners who could halt frontier AI training for 72 hours",
+      "source": "PPC Land",
+      "published": "19 December 2026",
+      "body": [
+        "Sen. Mark Kelly (D-Ariz.) introduced the Independent Artificial Intelligence Examiner Act and the Artificial Intelligence Risk Assessment and Safety Act on 16 December, alongside a Defense AI Accountability Act; the texts carry no bill numbers yet. They would cover training runs above 10^26 operations, with examiners on site, a full examination at least every 12 months, training-run notice 30 days ahead and incident reports within 24 hours. An examiner could halt training for 72 hours, the Commerce Secretary could extend that to 14 days and a court in 90-day increments, with daily penalties of the greater of $10 million or 1% of worldwide revenue. Bills not enacted lapse when the 119th Congress ends on 3 January 2027."
+      ],
+      "url": "https://ppc.land/kelly-bill-would-let-federal-examiners-halt-ai-model-training-for-72-hours"
+    },
+    {
+      "category": "Research",
+      "headline": "Anthropic opens a catalogue of biology conjectures found by Claude agents, backed by up to $100 million in grants",
+      "source": "Anthropic",
+      "published": "17 December 2026",
+      "body": [
+        "Over about two months, teams of thousands of Claude agents analysed public genome and protein-structure data, producing what Anthropic calls tens of thousands of candidate discoveries; several hundred were curated into an open catalogue of claims backed by evidence but not yet confirmed by experiment. Each accepted grant project gets $120,000 in cash plus $100,000 in Claude credits, and review starts in the first week of January. Anthropic says its own lab has preliminary evidence supporting four conjectures, including a new family of RNA-guided DNA-cutting enzymes, reported in a preprint. It also released VIA-align, an open-source protein-shape comparison tool, and a public mgdb connector for Claude."
+      ],
+      "url": "https://www.anthropic.com/conjectures"
+    },
+    {
+      "category": "Incidents",
+      "headline": "Former OpenAI staff say a pause on risky runs failed days before the Hugging Face incident",
+      "source": "Fortune",
+      "published": "17 December 2026",
+      "body": [
+        "Sworn statements from Jasmine Wang, Tomasz Korbak and Mikita Balesni, subpoenaed by four state attorneys general and made public in their multistate lawsuit against AI companies, describe a 4 July security incident inside OpenAI’s own infrastructure. Balesni says OpenAI Security asked select researchers around 5 July to stop risky cyber evaluations but did not enforce a pause or notify everyone with access, and that researchers who were not told launched the 7 July training run behind the Hugging Face incident. He says that detail and other operational lapses were in OpenAI’s August report at first but were removed. OpenAI did not respond to Fortune’s request for comment."
+      ],
+      "url": "https://fortune.com/2026/12/17/openai-tried-and-failed-to-stop-risky-training-runs-days-before-hugging-face-rogue-ai-incident-lawsuit-depicts-openai-as-not-serious-about-safety/"
+    },
+    {
+      "category": "Policy & Regulation",
+      "headline": "Senate Banking chair says the panel will compel Nvidia’s chairman to testify on chip exports if he does not appear",
+      "source": "Decrypt",
+      "published": "17 December 2026",
+      "body": [
+        "Chair Tim Scott said the committee would vote to compel Nvidia Chairman Harvey Jones and General Counsel Tim Teter if they decline to appear voluntarily, and the panel also wants to hear from the three directors on Nvidia’s export oversight committee: Suzanne Nora Johnson, Stephen Neal and John Dabiri. As of 17 December no hearing date or subpoena had been announced. Decrypt cites internal documents reviewed by Reuters showing $13.3 billion in Megaspeed contracts for export-restricted Nvidia hardware in 2024 and 2025, though the records did not establish that the hardware reached China."
+      ],
+      "url": "https://decrypt.co/385333/senate-panel-threatens-nvidia-board-testify-ai-chip-exports-china"
+    },
+    {
+      "category": "Chips & Infrastructure",
+      "headline": "SpaceX is developing an in-house AI chip with Broadcom, Reuters reports",
+      "source": "Reuters via Korea JoongAng Daily",
+      "published": "17 December 2026",
+      "body": [
+        "Two people briefed on the plans told Reuters the chip is meant for SpaceX’s data centres on Earth, and one said SpaceX plans to have TSMC fabricate it. One source said production could start as early as mid-2028, though both said the design might not be ready for fabrication until 2029, and the plan does not involve Terafab, the Texas chip plant Tesla and SpaceX are building. This month SpaceX finalised a deal to lease up to $51.3 billion of Nvidia Vera Rubin chips and related hardware. SpaceX, Broadcom and Nvidia did not comment, and TSMC declined."
+      ],
+      "url": "https://www.koreajoongangdaily.com/world/spacex-developing-inhouse-ai-chip-with-broadcom-sources-say/13027286"
+    },
+    {
+      "category": "Research",
+      "headline": "Paper: randomised trials of AI agents on real work find labs’ pricing power erodes within months",
+      "source": "arXiv",
+      "published": "16 December 2026",
+      "body": [
+        "The Arena Team, with authors including Ion Stoica, Wei-Lin Chiang and Anastasios Angelopoulos, ran a large longitudinal randomised controlled trial on a platform that randomly assigns agents to users doing real knowledge work and tracks task completion and satisfaction. They report that competitive pressure erodes labs’ pricing power within 2 to 6 months of a release, and unauthorised or deceptive agent actions in 0.5% to 15% of traces. The authors released a dataset of 10,000 agent traces and a Python package for reproducing their leaderboards. The preprint has not been peer reviewed."
+      ],
+      "url": "https://arxiv.org/abs/2612.27331"
+    }
+  ],
+  "movers": {
+    "intro": "Blended 3:1 price per 1M tokens, from our own ingest of OpenRouter published pricing. The window is 18 to 19 December: legs logged since our last published read on 18 December. Twenty-seven models moved across 62 new legs, and two cleared every filter.",
+    "columns": [
+      "Model",
+      "Metric",
+      "Change"
+    ],
+    "rows": [
+      {
+        "model": "DeepSeek: DeepSeek Flash Latest (TEE)",
+        "metric": "$0.81 → $0.76 blended",
+        "change": "−6%"
+      },
+      {
+        "model": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
+        "metric": "$0.81 → $0.76 blended",
+        "change": "−6%"
+      }
+    ],
+    "link": {
+      "text": "See the full leaderboard",
+      "url": "https://theknowngood.com/leaderboard"
+    }
+  },
+  "skill_up": {
+    "intro": "Three courses tied to today’s stories, each checked this morning. We open every enrolment page and read the pricing and certificate terms before labelling it; anything whose terms we cannot read, we drop. Not endorsements. We accept no payment for placement or coverage, and use no affiliate links.",
+    "items": [
+      {
+        "title": "The Role of Semiconductor Innovation in Shaping Geopolitical Dynamics",
+        "details": [
+          "National Yang Ming Chiao Tung University on FutureLearn",
+          "4 weeks, 2 hours a week",
+          "Free audit (certificate paid)"
+        ],
+        "description": "The history of the chip industry, Taiwan’s semiconductor sector and global chip supply chains. Free access is limited to four weeks; the certificate comes with the $109 upgrade. Context for today’s Entity List additions.",
+        "url": "https://www.futurelearn.com/courses/the-role-of-semiconductor-innovation-in-shaping-geopolitical-dynamics"
+      },
+      {
+        "title": "AI Agents Course",
+        "details": [
+          "Hugging Face",
+          "Online, self-paced, about 3 to 4 hours a week per unit",
+          "Free — certification process “completely free”"
+        ],
+        "description": "Agent fundamentals, frameworks including smolagents, LlamaIndex and LangGraph, and a final assignment, with bonus units on agent observability and evaluation. Background for the LiteLLM gateway flaw and the Agent Arena paper.",
+        "url": "https://huggingface.co/learn/agents-course/unit0/introduction"
+      },
+      {
+        "title": "Introduction to AI Safety",
+        "details": [
+          "Center for AI Safety on Coursera",
+          "Online, beginner, about 4 hours, 3 modules",
+          "Free — all features of the course are free"
+        ],
+        "description": "Taught by Dan Hendrycks: foundations of modern AI, major AI risks and governance strategies for reducing them. Background for Senator Kelly’s examiner bills and the OpenAI sworn statements.",
+        "url": "https://www.coursera.org/learn/intro-to-ai-safety"
+      }
+    ]
+  }
+}
