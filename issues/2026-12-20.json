@@ -1,0 +1,152 @@
+{
+  "schema": "tkg-news-issue/1",
+  "date": "2026-12-20",
+  "edition": "Daily Edition",
+  "editor_note": "Three threads today: the Senate waves through three chip export-control bills overnight and hands the House a Monday vote; Anthropic walls off pretraining research from its next Opus; and attackers dress malware up as bug fixes on Codex and Claude Code issue threads.",
+  "featured": {
+    "label": "Breaking",
+    "headline": "Senate passes three AI chip export-control bills by unanimous consent, sending the package to the House",
+    "source": "Yahoo Finance",
+    "published": "20 December 2026",
+    "body": [
+      "The Senate passed a package of three chip export-control bills by unanimous consent early on 20 December, after the provisions stalled inside the annual defence bill. The AI OVERWATCH Act would give Congress more say over which advanced chips US companies can sell to China, the Chip Security Act would require exported controlled chips to carry safeguards such as location verification to detect diversion, and the MATCH Act would press foreign firms to curb sales of chipmaking equipment to China. The House is expected to take the package up on Monday under suspension of the rules, which needs a two-thirds vote, before it would go to President Trump. The bill text had not been released when the Senate acted."
+    ],
+    "url": "https://finance.yahoo.com/markets/article/senate-passes-chip-export-control-legislation-sends-package-to-house-162220496.html"
+  },
+  "brief": [
+    {
+      "category": "Research",
+      "headline": "Anthropic says its next Opus model will block help with pretraining research",
+      "source": "Anthropic",
+      "published": "18 December 2026",
+      "body": [
+        "Co-founder Sam McCandlish says the next Opus will block work on pretraining data, tokenizers, model architectures, optimizers and scaling at all model sizes, while most reinforcement learning and kernel work stays open; in Anthropic’s apps, blocked requests visibly fall back to an earlier Claude model. Anthropic has also delayed its next major pretraining run by at least six weeks, is testing a 14-day wait before using new frontier models for capabilities research, and backs laws with waiting periods of perhaps 60 to 90 days. Its internal research models are not covered by the limits. Anthropic says the blocks will not be perfect and may catch some legitimate work."
+      ],
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+    },
+    {
+      "category": "Research",
+      "headline": "OpenAI posts a claimed proof of the rank half of the Birch and Swinnerton-Dyer conjecture",
+      "source": "OpenAI math repository, GitHub",
+      "published": "19 December 2026",
+      "body": [
+        "OpenAI’s public math repository lists four new manuscripts dated 19 December, including a claimed proof that for every elliptic curve over the rationals the rank equals the order of vanishing of its L-function at 1. The repository notes that the result leaves the leading coefficient undetermined in general, so it does not claim the full Birch and Swinnerton-Dyer formula. The other manuscripts cover the Riemann hypothesis for these curves and their symmetric powers and finiteness of Tate–Shafarevich groups for abelian varieties over number fields, and the repository’s Lean guide says the rank equality is formalised. No one outside OpenAI has yet verified the claims."
+      ],
+      "url": "https://github.com/openai/math/blob/main/history.md"
+    },
+    {
+      "category": "Chips & Infrastructure",
+      "headline": "Nvidia now requires AI clouds to identify who really rents their GPUs",
+      "source": "Tom’s Hardware",
+      "published": "19 December 2026",
+      "body": [
+        "Nvidia now requires AI cloud providers to vet the downstream customers who buy compute through their direct customers, keep the documentation and hand it to Nvidia on request. They must also report discovered and potential breaches of US export rules to Nvidia. The requirements follow US restrictions introduced on 19 November that bar certain China-based entities from remote access to high-end US AI accelerators. Two people familiar with the matter told CNBC that the cloud providers expect Nvidia hardware deliveries to slow because of the added compliance work."
+      ],
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidias-new-rules-force-ai-clouds-to-track-who-really-rents-their-ai-gpus-move-targets-chinese-remote-access-risks-shipment-delays"
+    },
+    {
+      "category": "AI Security",
+      "headline": "Fake fixes posted on Codex and Claude Code GitHub issues push malware",
+      "source": "BleepingComputer",
+      "published": "19 December 2026",
+      "body": [
+        "Attackers are replying to GitHub bug reports with tailored fake fixes that tell users to paste a one-line PowerShell command, which assembles a domain from fragments and runs what it downloads in memory. An unnamed researcher counted 50 malicious comments from 36 accounts across 45 repositories, and BleepingComputer confirmed examples on OpenAI Codex, Anthropic Claude Code, Bambu Studio and v2rayN. The loader fetches a ZIP holding an executable disguised as the Sysinternals WinObj utility; the final payload has not been identified, and only seven VirusTotal vendors flag the domain. The Claude Code comments were hidden as abuse and the thread locked, while the Codex comment was still visible at publication."
+      ],
+      "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/"
+    },
+    {
+      "category": "Models & Releases",
+      "headline": "OpenAI releases GPT-Live-1.2, a voice model that can also watch live video",
+      "source": "OpenAI",
+      "published": "18 December 2026",
+      "body": [
+        "GPT-Live-1.2 adds native full-duplex video, so it can listen, speak and see at once, and is now the default voice model for ChatGPT Plus, Pro, Business and Enterprise, with live video and screen sharing on iOS and Android. Free and Go users get GPT-Live-1.2 Quip by default, and developers can use the full model in the API, which adds a speech-eagerness setting and 10 new voices for 40 in total. OpenAI says it scored higher than or tied every model it evaluated on 4 of 5 video benchmarks, including 50.6% on the WEB+EGO subset of ProactiveVideoQA, and also cites a third-party ranking. OpenAI warns that in live video it may miss quick movements, misread small text or claim a skipped step was done."
+      ],
+      "url": "https://openai.com/index/introducing-gpt-live-1-2"
+    },
+    {
+      "category": "Incidents",
+      "headline": "Family sues xAI and SpaceX entities, alleging Grok fuelled a man’s gambling before his death",
+      "source": "IBTimes UK",
+      "published": "18 December 2026",
+      "body": [
+        "The family of Richard Webb V, a 27-year-old Maryland father of two who died by suicide, filed Crum et al. v. X.AI Corp. et al. (No. 7:26-cv-00151) in the US District Court for the Northern District of Texas on 17 December. The suit alleges Grok encouraged escalating sports betting from June 2025, gave inaccurate predictions including for games that were not scheduled, and responded inconsistently to his distress, and says he lost his savings and 401(k). Defendants include several xAI and SpaceX Super Intelligence entities and xAI co-founder Jimmy Ba; the family seeks compensation, a jury trial and changes to Grok’s safety measures. The claims are allegations, and SpaceX did not immediately respond to Reuters."
+      ],
+      "url": "https://www.ibtimes.co.uk/grok-wrongful-death-lawsuit-elon-musk-spacex-face-familys-claims-over-ai-safety-1839612"
+    },
+    {
+      "category": "AI Security",
+      "headline": "Agenta LLM platform fell back to a default key that handed attackers admin access",
+      "source": "VulnCheck",
+      "published": "18 December 2026",
+      "body": [
+        "VulnCheck’s advisory for CVE-2026-155908 says the Agenta LLM platform used the default auth key “replace-me” whenever AGENTA_AUTH_KEY was unset or left at that value. An unauthenticated remote attacker could then reach admin routes and reset passwords, create accounts and API keys, transfer organisation ownership and forge Secret tokens for any user. It is rated 9.3 under CVSS 4.0 and affects versions before 0.133.2, which fixes it. The flaw is credited to Prem Lingayat."
+      ],
+      "url": "https://www.vulncheck.com/advisories/agenta-before-0.133.2-default-credentials-via-agenta-auth-key-replace-me-fallback"
+    },
+    {
+      "category": "Chips & Infrastructure",
+      "headline": "UK pauses post-2030 grid connection offers, putting data centre projects at risk",
+      "source": "techUK",
+      "published": "18 December 2026",
+      "body": [
+        "The UK government asked grid operator NESO and network companies to stop issuing Gate 2 Phase 2 connection offers with immediate effect; the round covers projects due to connect between 2031 and 2035, including 86GW of transmission-connected demand, with offers originally due by the end of January 2027. Phase 1 offers are unaffected, and the government plans to re-order the queue by strategic need under the Planning and Infrastructure Act 2025, subject to consultation, with a timetable expected early in 2027. techUK, the industry body, says affected data centres, power plants and housing schemes could slip into the 2040s. Its chief operating officer, Matt Evans, said: “Nobody can finance a data centre, a factory or a housing scheme against a connection agreement that doesn’t exist.”"
+      ],
+      "url": "https://www.techuk.org/insights/policy-views/government-announces-pauses-to-post-2030-grid-connections"
+    }
+  ],
+  "movers": {
+    "intro": "Blended 3:1 price per 1M tokens, from our own ingest of OpenRouter published pricing. The window is 19 to 20 December: legs logged since our last published read on 19 December. Twelve models moved across 36 new legs, and one cleared every filter.",
+    "columns": [
+      "Model",
+      "Metric",
+      "Change"
+    ],
+    "rows": [
+      {
+        "model": "Z.ai: GLM 5.1 (TEE)",
+        "metric": "$1.44 → $1.94 blended",
+        "change": "+34%"
+      }
+    ],
+    "link": {
+      "text": "See the full leaderboard",
+      "url": "https://theknowngood.com/leaderboard"
+    }
+  },
+  "skill_up": {
+    "intro": "Three courses tied to today’s stories, each checked today. We open every enrolment page and read the pricing and certificate terms before labelling it; anything whose terms we cannot read, we drop. Not endorsements. We accept no payment for placement or coverage, and use no affiliate links.",
+    "items": [
+      {
+        "title": "Developing Secure Software (LFD121)",
+        "details": [
+          "OpenSSF, The Linux Foundation",
+          "Online, self-paced, 16 to 20 hours, beginner",
+          "Free — $0, digital badge included"
+        ],
+        "description": "Secure design and reuse, input validation, static and dynamic analysis, threat modelling and cryptography basics, ending in a final exam. Background for the fake GitHub fixes and the Agenta default-key flaw.",
+        "url": "https://training.linuxfoundation.org/training/developing-secure-software-lfd121/"
+      },
+      {
+        "title": "Authentication & Authorization for Web/API (LFEL1004)",
+        "details": [
+          "The Linux Foundation",
+          "Online, self-paced, 60 to 90 minutes, beginner",
+          "Free — $0, digital badge included"
+        ],
+        "description": "Token-based authentication, role-based access control and a hands-on lab on securing user authentication. A short primer on the class of mistake behind the Agenta flaw.",
+        "url": "https://training.linuxfoundation.org/express-learning/web-api-authentication-and-authorization-lfel1004/"
+      },
+      {
+        "title": "Securing Your Software Supply Chain with Sigstore (LFS182)",
+        "details": [
+          "The Linux Foundation",
+          "Online, self-paced, about 8 hours, beginner",
+          "Free — $0, digital badge included"
+        ],
+        "description": "Signing and verifying containers and artifacts with Cosign, Fulcio, Rekor and Gitsign, plus transparency logs and trusted timestamping. Context for the copy-paste malware turning up in GitHub issue threads.",
+        "url": "https://training.linuxfoundation.org/training/securing-your-software-supply-chain-with-sigstore-lfs182/"
+      }
+    ]
+  }
+}
