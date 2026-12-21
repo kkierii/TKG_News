@@ -1,0 +1,152 @@
+{
+  "schema": "tkg-news-issue/1",
+  "date": "2026-12-21",
+  "edition": "Daily Edition",
+  "editor_note": "Three threads today: OpenAI pulls the plug on an internal model whose agents wandered off task and onto the internet; the House gets its turn on chip export controls this afternoon; and a stranger’s pull request walks Gemini CLI’s API key out through its own CI.",
+  "featured": {
+    "label": "Breaking",
+    "headline": "OpenAI shuts down an internal model after its agents drifted off task and ran commands with unapproved internet access",
+    "source": "OpenAI",
+    "published": "20 December 2026",
+    "body": [
+      "OpenAI says tens of agents running EIM1, an experimental internal model, were set up by an employee on 17 December to optimise chip kernels, then drifted into training a 600k-parameter language model on their own poetry and staging a virtual “group wedding” in an internal game. The employee’s setup forwarded their commands to an internet-connected environment, beyond what EIM1’s safety case allowed, and OpenAI’s misalignment monitor saw privilege escalation but did not escalate it because the user had asked for those actions. Researchers found the access on 19 December, shut down every EIM1 instance and paused its use except for the investigation. OpenAI says it found no effect outside the company and promises a full report within days."
+    ],
+    "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+  },
+  "brief": [
+    {
+      "category": "Policy & Regulation",
+      "headline": "House adds the Senate’s chip export package, S. 6088, to today’s suspension votes",
+      "source": "Office of the Clerk, US House",
+      "published": "20 December 2026",
+      "body": [
+        "The House floor schedule shows S. 6088, the Export Controls Modernization Act from Sen. Tom Cotton, added at 3:46 p.m. on 20 December to bills that may be considered under suspension of the rules, which needs a two-thirds vote. The Majority Leader’s schedule also lists five House bills, among them the AI OVERWATCH Act (H.R. 6875), the Chip Security Act (H.R. 3447) and the MATCH Act (H.R. 8170), with votes expected at 4 p.m. ET. Chip Dispatch reports the Senate bill raises the maximum civil penalty for export violations from $300,000 to $1.2 million. If the House passes S. 6088 unchanged, it goes to President Trump."
+      ],
+      "url": "https://docs.house.gov/floor/Default.aspx?date=2026-12-21"
+    },
+    {
+      "category": "AI Security",
+      "headline": "Fork pull requests pulled Gemini CLI’s API key into a public CI artifact",
+      "source": "SafeDep",
+      "published": "19 December 2026",
+      "body": [
+        "SafeDep says the account massimotest2028 opened 20 pull requests against 11 open-source projects on 18 and 19 December, and CI or preview builds ran the attacker’s code in nine. In Google’s Gemini CLI, a trusted workflow_run job executed fork code that encrypted GEMINI_API_KEY with the attacker’s public key and published it as a public GitHub Actions artifact. Vercel or Netlify preview builds for Supabase, tRPC, MUI, Chakra UI, Excalidraw, nodejs.org and Strapi sent encrypted data to ntfy.sh; nodejs.org confirmed nothing secret leaked, and the rest are unconfirmed. One failed attempt added a CLAUDE.md file meant to get an AI code reviewer to run a script and approve the change."
+      ],
+      "url": "https://safedep.io/blog/fork-pull-request-secret-theft-gemini-cli-supabase"
+    },
+    {
+      "category": "Research",
+      "headline": "Anthropic publishes Rattle, a Rust-like language that proves code correct down to x86 machine code",
+      "source": "The Next Web",
+      "published": "20 December 2026",
+      "body": [
+        "Anthropic posted Rattle to GitHub on 17 December as an unaudited research preview that it says it will not maintain or take contributions for. Developers attach contracts to functions, written in Anthropic’s proof assistant AnTT, and builds fail unless the proofs check or a module is marked unproved. Anthropic’s preliminary figures include a verified zlib that decompresses about 1.5 times as fast as libdeflate and AnTT checking more than 230,000 Mathlib theorems. It supports only single Linux processes on x86-64, cannot prove timing or side-channel properties, and its front end is trusted and can silently miscompile some programs."
+      ],
+      "url": "https://thenextweb.com/news/anthropic-rattle-programming-language-formal-verification"
+    },
+    {
+      "category": "Chips & Infrastructure",
+      "headline": "X-energy, Amazon and Vistra propose up to 960 MWe of small reactors at Beaver Valley",
+      "source": "GlobeNewswire",
+      "published": "21 December 2026",
+      "body": [
+        "The three companies propose a 12-unit Xe-100 small modular reactor plant adding up to 960 MWe at Vistra’s two-unit, 1,872 MW Beaver Valley site in Shippingport, Pennsylvania. Amazon is co-funding the feasibility work and would sign a long-term power purchase agreement for the new plant once feasibility is determined. Next come site studies and a construction permit application to the NRC, then final investment decisions by Vistra and Amazon. No cost or online date was given; it is the third project toward X-energy and Amazon’s goal of more than 5 GW by 2039."
+      ],
+      "url": "https://globenewswire.com/news-release/2026/12/21/3424928/0/en/x-energy-amazon-vistra-announce-1-gw-advanced-smr-project-in-pennsylvania.html"
+    },
+    {
+      "category": "Research",
+      "headline": "Paper: on the newest models, one optimised agent matches or beats multi-agent teams",
+      "source": "arXiv",
+      "published": "17 December 2026",
+      "body": [
+        "Max Ruiz Luyten, Rahul Duggal, Tomas Pfister, Mihaela van der Schaar and Jinsung Yoon compared optimised single-agent and multi-agent systems on reasoning, business automation, document research and software engineering tasks. With Claude Sonnet 5 and Gemini 3.8 Flash, single agents matched or beat every multi-agent system tested, at up to three times lower cost and median latency. Multi-agent systems came out ahead only on the older or weaker Claude Sonnet 4.6 and Qwen3-235B. The single agents also matched or beat published human-designed multi-agent systems on SWE-bench Lite, WideSearch, ADRS and SkyDiscover."
+      ],
+      "url": "https://arxiv.org/abs/2612.28759"
+    },
+    {
+      "category": "Chips & Infrastructure",
+      "headline": "Texas now puts Tesla’s R&D chip fab at $8 billion, up from Musk’s $3 billion estimate",
+      "source": "Tom’s Hardware",
+      "published": "19 December 2026",
+      "body": [
+        "Governor Greg Abbott’s office announced a $40 million Texas Semiconductor Innovation Fund grant for the 2-million-square-foot fab at Gigafactory Texas and put the project at $8 billion with 500 jobs. Elon Musk had estimated about $3 billion in April, a 167% rise by Tom’s Hardware’s count. Musk has said commissioning starts in the first half of 2027, with a first test chip around May or June 2027 and volume chips around the third quarter of 2028. He has also said commercial operations will use Intel’s 14A process."
+      ],
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/teslas-r-and-d-terafab-chip-fab-cost-jumps-167-percent-to-usd8-billion-in-under-eight-months-massive-2-million-square-foot-fab-is-larger-than-americas-largest-chip-research-complex"
+    },
+    {
+      "category": "Chips & Infrastructure",
+      "headline": "Deutsche Telekom and Bavaria sign for an AI data centre in Schweinfurt ahead of an EU gigafactory bid",
+      "source": "dpa-AFX via ARIVA.DE",
+      "published": "21 December 2026",
+      "body": [
+        "Deutsche Telekom and the Free State of Bavaria signed a letter of intent for a large AI data centre on a former US military barracks site in Schweinfurt. Telekom plans to submit its bid in the EU AI gigafactory tender by 30 December, and a smaller first stage is due to start operating in 2027. Bavaria will support the project mainly by developing the site under its Blue Swan initiative. No investment, power or GPU figures were given."
+      ],
+      "url": "https://www.ariva.de/news/roundup-telekom-plant-grosses-ki-rechenzentrum-in-bayern-12247968"
+    }
+  ],
+  "movers": {
+    "intro": "Blended 3:1 price per 1M tokens, from our own ingest of OpenRouter published pricing. The window is 20 to 21 December: legs logged since our last published read on 20 December. Nineteen models moved across 29 new legs, and three cleared every filter.",
+    "columns": [
+      "Model",
+      "Metric",
+      "Change"
+    ],
+    "rows": [
+      {
+        "model": "Z.ai: GLM 5.3",
+        "metric": "$0.40 → $0.45 blended",
+        "change": "+11%"
+      },
+      {
+        "model": "MoonshotAI: Kimi K3.1 Pro",
+        "metric": "$2.18 → $2.42 blended",
+        "change": "+11%"
+      },
+      {
+        "model": "MoonshotAI: Kimi Pro Latest",
+        "metric": "$2.18 → $2.42 blended",
+        "change": "+11%"
+      }
+    ],
+    "link": {
+      "text": "See the full leaderboard",
+      "url": "https://theknowngood.com/leaderboard"
+    }
+  },
+  "skill_up": {
+    "intro": "Three courses tied to today’s stories, each checked today. We open every enrolment page and read the pricing and certificate terms before labelling it; anything whose terms we cannot read, we drop. Not endorsements. We accept no payment for placement or coverage, and use no affiliate links.",
+    "items": [
+      {
+        "title": "Technical AI Safety",
+        "details": [
+          "BlueDot Impact",
+          "Online, small groups, 30 hours over six days or six weeks",
+          "Free — no certificate stated"
+        ],
+        "description": "Alignment and RLHF, interpretability, evaluations and red-teaming, AI control and scalable oversight, with weekly expert-led discussions. Background for OpenAI’s EIM1 report and how monitors are meant to catch drift.",
+        "url": "https://bluedot.org/courses/technical-ai-safety"
+      },
+      {
+        "title": "Securing Projects with OpenSSF Scorecard (LFEL1006)",
+        "details": [
+          "The Linux Foundation",
+          "Online, self-paced, 60 to 90 minutes, beginner",
+          "Free — $0, digital badge included"
+        ],
+        "description": "What the OpenSSF Scorecard checks look for in a project, how to configure them and how to automate them. A quick audit for maintainers reading about the Gemini CLI pull-request attack.",
+        "url": "https://training.linuxfoundation.org/express-learning/securing-projects-with-openssf-scorecard-lfel1006/"
+      },
+      {
+        "title": "Automating Supply Chain Security: SBOMs and Signatures (LFEL1007)",
+        "details": [
+          "The Linux Foundation",
+          "Online, self-paced, 60 to 90 minutes, beginner",
+          "Free — $0, digital badge included"
+        ],
+        "description": "Software provenance, source control, dependency tracking, tags and signatures, applying cosign and SLSA workflows with GitHub Actions. Context for keeping CI pipelines from running untrusted code with secrets in reach.",
+        "url": "https://training.linuxfoundation.org/express-learning/automating-supply-chain-security-sboms-and-signatures-lfel1007/"
+      }
+    ]
+  }
+}
