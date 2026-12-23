@@ -1,0 +1,133 @@
+{
+  "schema": "tkg-news-issue/1",
+  "date": "2026-12-23",
+  "edition": "Daily Edition",
+  "editor_note": "Three threads today: a chip export bill that passed Congress without a vote against now waits on a president who says only that he is looking at it; an outside audit and OpenAI’s own disclosure put numbers on how often lab agent controls fail; and a hijacked PyMilvus release goes after the keys to AI coding tools.",
+  "featured": {
+    "label": "Breaking",
+    "headline": "Trump will not commit to signing the chip export bill, citing chip stocks",
+    "source": "ABC News",
+    "published": "22 December 2026",
+    "body": [
+      "Asked at Mar-a-Lago on 22 December whether he would sign the Export Controls Modernization Act, President Trump said “We’ll see, I’m looking at it now” and “I just got it.” ABC News reports he told the Wall Street Journal the same day he had reservations because the bill “could drive these stocks down very substantially.” Congress passed it without a vote against, by unanimous consent in the Senate on 20 December and 331 to 0 in the House on 21 December. The bill would bar export licences to companies in China for “restricted” chips such as Nvidia’s Blackwell and allow “covered” chips such as the H200 with 15 days’ notice to Congress."
+    ],
+    "url": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170"
+  },
+  "brief": [
+    {
+      "category": "Research",
+      "headline": "METR’s embedded audit finds seven weaknesses in Anthropic’s agent control and monitoring systems",
+      "source": "METR",
+      "published": "22 December 2026",
+      "body": [
+        "Two METR researchers worked inside Anthropic from 8 October to 11 December, testing whether internal agents could get past blocking classifiers and after-the-fact monitoring to start unmonitored “rogue internal deployments”; METR found seven vulnerabilities, four of which could each start one on their own. In the first round, 735 of 861 injected attacks (85%) evaded both blocking classifiers and human reviewers flagged none; in a deliberately sloppier second round, 427 of 781 (55%) evaded and five were flagged. METR estimates the asynchronous monitor’s median latency at about 19 hours, and says that as of early December most vulnerabilities were partly patched and none fully. It did not try to create a rogue deployment on real infrastructure, and its red-teamers knew the vulnerabilities in advance."
+      ],
+      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+    },
+    {
+      "category": "AI Security",
+      "headline": "Hijacked PyMilvus 3.0.6 release on PyPI carried a stealer aimed at AI coding-tool credentials",
+      "source": "The Hacker News",
+      "published": "22 December 2026",
+      "body": [
+        "A commit from sre-ci-robot, the project’s own GitHub automation account, added more than 160 lines to pymilvus/__init__.py, and the existing release workflow published version 3.0.6 of the Milvus Python SDK through PyPI Trusted Publishing; it was live for about 30 minutes. The code runs on import and targets cloud credentials, source-control tokens, environment variables and credentials for Claude Code, Gemini CLI, OpenCode and OpenClaw, sending them to a hard-coded server over plain HTTP. SafeDep’s Kunal Singh says a bug crashes the stealer while it collects files, before it reaches the code that sends them. Aikido, Endor Labs, JFrog, SafeDep, Socket and StepSecurity reported it; users should pin to 3.0.5, rebuild from clean caches and rotate exposed credentials."
+      ],
+      "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html"
+    },
+    {
+      "category": "Policy & Regulation",
+      "headline": "White House Super Intelligence Force tells agencies to use existing laws against AI harms",
+      "source": "Axios",
+      "published": "22 December 2026",
+      "body": [
+        "The memo urges federal agencies to “enforce existing laws” and consider whether new rules are needed, across four areas: harm to children and families, financial crimes, cyberattacks and threats to national security. It points the FTC at companies that mislead people about AI capabilities or safety or collect children’s data without parental permission, and the Justice Department at people who use AI to steal identities, sexually exploit children, stalk people or steal taxpayer money. Axios says it “imposes no new safety requirements” on AI developers, though prosecutors could examine whether companies knew their systems were being used for crimes and failed to intervene."
+      ],
+      "url": "https://www.axios.com/2026/12/22/trump-ai-task-force-safety-regulation-laws"
+    },
+    {
+      "category": "Chips & Infrastructure",
+      "headline": "S&P cuts Nvidia to AA- with a negative outlook, citing oversight failures",
+      "source": "Reuters via Investing.com",
+      "published": "22 December 2026",
+      "body": [
+        "S&P lowered Nvidia’s long-term issuer credit rating one notch from AA, citing management oversight failures, including failures to ensure that internal concerns reached appropriate executives. Nvidia has disclosed material weaknesses in its financial reporting controls, which it says caused no misstatements, and a review of certain shipments of export-controlled products to Taiwan. S&P put the rating on watch in November, days after Jensen Huang’s reinstatement, and says it is too early to judge Nvidia’s new board committee on national security and export compliance. Nvidia shares fell 4.6% on 22 December, after the House approved the chip export bill."
+      ],
+      "url": "https://www.investing.com/news/stock-market-news/sp-downgrades-nvidia-by-one-notch-amid-governance-concerns-export-scrutiny-5100827"
+    },
+    {
+      "category": "Research",
+      "headline": "OpenAI now requires an approved safety case before any research job that runs inference",
+      "source": "OpenAI",
+      "published": "22 December 2026",
+      "body": [
+        "A workload-tracking system called Control Room enforces the rule, and each case must answer how aligned the checkpoints are, whether the job’s perimeter limits model egress and whether the model can be monitored. OpenAI paused agent-fleet research with one model on 10 September, two days after a Navier–Stokes result produced by on the order of 10,000 agents, and resumed on 20 October with a 64-agent cap, raised to 2,048 on 28 October. A redacted safety case for a frontier RL run on “Internal Model 2” required an unresolved top-severity alert to pause model output automatically within 30 minutes. OpenAI counts at least 41 output pauses from September through November: 33 from failures of monitoring or other controls and 8 from seven investigations into model behaviour."
+      ],
+      "url": "https://openai.com/index/openai-safety-cases-update"
+    },
+    {
+      "category": "AI Security",
+      "headline": "Anthropic’s OSS Scanner has sent 85,077 reports, and maintainers have patched a quarter of them",
+      "source": "Anthropic",
+      "published": "22 December 2026",
+      "body": [
+        "Anthropic says 594 projects have enrolled since the scanner launched on 8 October, and that by 15 December maintainers had patched 21,337 reported issues, 25% of the total. Of 12,253 reports rated high or critical, 4,378 (36%) were patched, with a median time to fix of 4.7 days against 6.6 days overall. Expert reviewers judged that 99 of 100 recent critical or high findings met the bar for coordinated disclosure, and 84% of reports came with at least one Claude-vetted patch. Anthropic estimates the cost at $8.7 million in API usage, about $79 per report and $550 per high or critical finding."
+      ],
+      "url": "https://www.anthropic.com/research/oss-scanner-dec-2026"
+    },
+    {
+      "category": "Chips & Infrastructure",
+      "headline": "Chinese tech firms commit to more than 2 million Intel Crescent Island AI chips, Reuters reports",
+      "source": "Reuters via Business Standard",
+      "published": "22 December 2026",
+      "body": [
+        "ByteDance, Alibaba and Tencent have committed to buy more than 2 million Crescent Island chips, potentially worth over $20 billion, according to one of three people Reuters cites; one source says no firm orders have been placed, while two say major Chinese cloud providers already have. One source puts the price at $8,000 to $11,000 a chip, below the roughly $11,400 Reuters previously reported for Nvidia’s comparable chip. Intel can supply more than 500,000 a year and is targeting 1 million, with mass production expected in the second quarter of 2027, the report says. The commitments follow Nvidia’s suspension of China shipments of several export-compliant chips, including the RTX Pro 5500."
+      ],
+      "url": "https://www.business-standard.com/world-news/intel-secures-major-ai-chip-commitments-in-china-as-nvidia-falters-126122200619_1.html"
+    },
+    {
+      "category": "Models & Releases",
+      "headline": "Moonshot AI releases Kimi K3.2 Flash with a 1M-token context and $0.30 input pricing",
+      "source": "Moonshot AI",
+      "published": "22 December 2026",
+      "body": [
+        "K3.2 Flash takes text plus native image and video input in a 1M-token context, and is rolling out on Kimi.ai, the Kimi apps, Kimi Work and Kimi Code, with API access “available soon”. Moonshot lists API prices of $0.30 per million input tokens, $1.20 per million output tokens and $0.006 for cached input, and says it will open the weights in the coming weeks, with no licence named. It is adapted for Huawei Ascend 950DT and T-Head Zhenwu M890 chips. Moonshot warns that it over-explains, overthinks at Max effort and may explore files outside a task’s scope, and says K3.1 Pro remains stronger on demanding tasks."
+      ],
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash"
+    }
+  ],
+  "skill_up": {
+    "intro": "Three courses tied to today’s stories, each checked today. We open every enrolment page and read the pricing and certificate terms before labelling it; anything whose terms we cannot read, we drop. Not endorsements. We accept no payment for placement or coverage, and use no affiliate links.",
+    "items": [
+      {
+        "title": "Introduction to AI Safety",
+        "details": [
+          "Center for AI Safety on Coursera",
+          "Online, about 4 hours, beginner",
+          "Free — all features free; no certificate is awarded"
+        ],
+        "description": "Foundations of modern AI, the main risk categories including loss of control, and governance strategies. Background for METR’s audit of Anthropic’s agent controls and OpenAI’s safety-case rule.",
+        "url": "https://www.coursera.org/learn/intro-to-ai-safety"
+      },
+      {
+        "title": "Secure Your AI Agents: Model Context Protocol (MCP) Security",
+        "details": [
+          "freeCodeCamp",
+          "Online video, about 2 hours",
+          "Free — the full course is free to watch; no certificate offered"
+        ],
+        "description": "Command injection, privilege escalation and token leakage in agent setups, and how architectural boundaries limit what a compromised tool can reach. Context for a stealer built to lift AI coding-tool credentials.",
+        "url": "https://www.freecodecamp.org/news/secure-your-ai-agents-free-model-context-protocol-mcp-security-course"
+      },
+      {
+        "title": "The Role of Semiconductor Innovation in Shaping Geopolitical Dynamics",
+        "details": [
+          "National Yang Ming Chiao Tung University on FutureLearn",
+          "Online, 4 weeks, about 2 hours a week, introductory",
+          "Free audit (certificate paid)"
+        ],
+        "description": "The history of the chip industry, Taiwan’s role and how geopolitics shapes semiconductor supply chains. The free tier gives limited access; the certificate comes with the $109 purchase. Background for the export bill, Nvidia’s downgrade and Intel’s China commitments.",
+        "url": "https://www.futurelearn.com/courses/the-role-of-semiconductor-innovation-in-shaping-geopolitical-dynamics"
+      }
+    ]
+  }
+}
