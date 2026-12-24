@@ -48,6 +48,10 @@
     {
       "date": "2026-12-23",
       "sha256": "a89f1fa273980d7ace6f443a30279db88573a6ff60ac0c1f7e9ebaecf60ed9dd"
+    },
+    {
+      "date": "2026-12-24",
+      "sha256": "0c4acc44fa032aad723c48371c82c7a155afe4d04db5d07e556511702c99984a"
     }
   ]
 }

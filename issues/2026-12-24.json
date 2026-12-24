@@ -1,0 +1,162 @@
+{
+  "schema": "tkg-news-issue/1",
+  "date": "2026-12-24",
+  "edition": "Daily Edition",
+  "editor_note": "Three threads today: AI agents are now doing the hands-on work of real intrusions, from hijacked downloads to defence-sector reconnaissance; the president calls a chip bill Congress passed without a vote against a likely trade war; and the grid that has to power the data centres came up 16.3GW short.",
+  "featured": {
+    "label": "Breaking",
+    "headline": "An AI pentesting agent hijacked downloads on five gaming and software sites, Censys finds",
+    "source": "The Hacker News",
+    "published": "23 December 2026",
+    "body": [
+      "Censys found more than 3,060 files on an attacker’s server, including agent logs, showing the operator directed PentestCode, an open-source multi-agent AI pentesting framework, with short instructions in Russian against 36 domains. On five sites, including Vimm’s Lair and Ziperto, download links were swapped for a Windows loader that installs a remote-access bot. Censys says the agent used CVE-2026-125812 in WP Rocket (CVSS 9.8) to rewrite links in 18,792 Ziperto posts and added a script to all 129,444 game pages on Vimm’s Lair. It also used CVE-2022-0434, a SQL injection flaw from 2022, to copy a 6,933-user table from MemuPlay."
+    ],
+    "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html"
+  },
+  "brief": [
+    {
+      "category": "AI Security",
+      "headline": "AI agents ran reconnaissance against more than 130 aerospace and defence organisations, Hunt.io says",
+      "source": "SecurityWeek",
+      "published": "23 December 2026",
+      "body": [
+        "Hunt.io found four servers holding about 30,000 files and says AI agents ran most of the workflow while a human seeded target lists and set scope; one pipeline used DeepSeek and Grok backends and a framework called Artex used DeepSeek. The agents tested about 320 JFrog Artifactory servers and gained administrative access to 138, and Hunt.io recovered eleven scripts aimed at a major US defence contractor’s internal AI assistant, with no evidence of access to its conversations. AI platforms at three US national laboratories were also probed, in activity seen between October and November. Hunt.io found Chinese-language material on all four servers but has not named a group, and shared its findings with CISA and national CERTs before publishing."
+      ],
+      "url": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/"
+    },
+    {
+      "category": "Policy & Regulation",
+      "headline": "Trump says the chip export bill would “likely cause a large-scale trade war”",
+      "source": "TechSpot",
+      "published": "24 December 2026",
+      "body": [
+        "In a text message to the Wall Street Journal shortly after 2 a.m. on 23 December, Trump wrote that “We should only be shielding the Blackwell, and future elite chips”; hours later he wrote that the Export Controls Modernization Act would “likely cause a large-scale trade war, and worse.” He told the Journal he was “studying the bill in great detail” and that it could drive chip stocks down, and he has not said whether he will veto it. TechSpot notes that Congress could try to override a veto with two-thirds majorities in both chambers before the new Congress begins. The bill passed the Senate by unanimous consent and the House 331 to 0."
+      ],
+      "url": "https://www.techspot.com/news/115099-trump-pushes-back-against-chip-export-bill-china.html"
+    },
+    {
+      "category": "Incidents",
+      "headline": "Carnegie Mellon and Duke lock down their networks after what they call AI-assisted attacks",
+      "source": "Dark Reading",
+      "published": "23 December 2026",
+      "body": [
+        "Carnegie Mellon moved to a “default-protect” posture on 18 December, cutting remote access to internet-facing services and department websites; CISO Stan Waddell said there was “no evidence that personal or institutional data was exfiltrated.” Duke CISO Nick Tripp wrote that the university had seen as many incidents “in the last week as we have experienced in past years,” and Duke Stores and Fuqua School of Business systems went offline. Duke brought forward a “default deny” posture planned for early 2027, blocking web traffic not expressly allowed, which Dark Reading says will cause “thousands of interrupted connections.” The report does not say which AI tools were involved."
+      ],
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks"
+    },
+    {
+      "category": "Chips & Infrastructure",
+      "headline": "PJM’s capacity shortfall more than doubles to 16.3GW as data-centre demand climbs",
+      "source": "Data Center Dynamics",
+      "published": "24 December 2026",
+      "body": [
+        "PJM’s capacity auction for the 2029/2030 delivery year came up 16.3GW short, against a 6.8GW deficit in the July auction, and cleared at the federally approved cap of $337.83 per megawatt-day, up from $325. It is the fourth consecutive year the auction has hit the ceiling. Forecast peak demand rose 6GW to 171.9GW, while 1.34GW of new generation and plant upgrades secured capacity. PJM chief executive David Mills said new demand from data centres and electrification “is happening twice as fast as the infrastructure can be built” to serve it."
+      ],
+      "url": "https://www.datacenterdynamics.com/en/news/pjms-capacity-shortfall-more-than-doubles-to-163gw-amid-surging-data-center-demand/"
+    },
+    {
+      "category": "Research",
+      "headline": "Google DeepMind’s security oversight agent cut successful prompt injections by nearly 3x in testing",
+      "source": "Google",
+      "published": "22 December 2026",
+      "body": [
+        "Google DeepMind published an early assessment of an oversight agent that inspects an AI agent’s actions before they run, pairing rule-based code and Google tools such as Open Source Insights with selective AI reasoning. In testing by Gray Swan AI on Gemini 3.8 Flash, Google says it “cut successful prompt injections by nearly 3x alongside existing safeguards.” Google says nearly 99% of actions across its live internal workflows pass through uninterrupted. A fuller write-up and white paper are on the DeepMind blog."
+      ],
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/"
+    },
+    {
+      "category": "Policy & Regulation",
+      "headline": "Illinois bill would license large data centres and add a 1.5-cent-per-kWh charge for ratepayer relief",
+      "source": "NBC 5 Chicago",
+      "published": "23 December 2026",
+      "body": [
+        "State Rep. Dave Vella’s HB 5849, the Data Center Operating License Act, would require a licence for new data centres needing more than 50 megawatts or more than 100,000 gallons of water a day, and for existing ones that expand, with operating unlicensed illegal from January 2028. Fees would be $15,000 per megawatt to apply and $1,000 per megawatt a year, plus a 1.5-cent-per-kilowatt-hour “ratepayer relief charge” returned to residential customers as bill credits. Gov. JB Pritzker’s office backs passing it in January’s lame-duck session. Brad Tietz of the Data Center Coalition said it “would make Illinois one of the riskiest states in the country to build and operate a data center.”"
+      ],
+      "url": "https://www.nbcchicago.com/news/local/illinois-lawmakers-aim-to-pass-sweeping-data-center-regulations-in-january/4032620/"
+    },
+    {
+      "category": "Research",
+      "headline": "Small open models match the frontier about 11 months later, Epoch AI estimates",
+      "source": "Epoch AI",
+      "published": "22 December 2026",
+      "body": [
+        "Epoch AI says open-weight models under 40 billion parameters, small enough for a 48GB laptop, have matched frontier capability on its Epoch Capabilities Index an average of 11.2 months later since January 2024 (90% CI 9.8 to 12.2). It estimates they gain about 13.5 index points a year, against 17.2 for the frontier. The lag is roughly 5 to 7 months on agentic coding and STEM reasoning but about 28 months on SimpleQA Verified, where parameter count explains about 73% of score variance across 29 open models. Epoch projects a laptop-sized open model could match Claude Fable 5 around mid-2027 (90% CI May to November 2027)."
+      ],
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+    },
+    {
+      "category": "Research",
+      "headline": "Mistral forms a science team and says Mistral 5 Flash scored 42/42 on IMO 2026 for under $1",
+      "source": "Mistral AI",
+      "published": "22 December 2026",
+      "body": [
+        "Mistral Discovery pairs domain scientists with Mistral’s AI researchers and engineers, with partners including CNRS, INRIA, CERN, ASML and Samsung. Mistral says Mistral 5 Flash scored 42 of 42 on IMO 2026 for under $1 of inference, against $51 for Claude Fable 5 at the same score, and that Mistral 5 Nano cleared the 29-point gold threshold for about $2; these are Mistral’s own figures. Mistral also signed a statement of intent with CERN to build a physics model trained on billions of simulated LHC collisions."
+      ],
+      "url": "https://mistral.ai/news/mistral-discovery/"
+    }
+  ],
+  "movers": {
+    "intro": "Blended 3:1 price per 1M tokens, from our own ingest of OpenRouter published pricing. The window is 23 to 24 December: legs logged since our last published read on 23 December. Nineteen models moved across 35 new legs, and three cleared every filter.",
+    "columns": [
+      "Model",
+      "Metric",
+      "Change"
+    ],
+    "rows": [
+      {
+        "model": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
+        "metric": "$0.76 → $0.43 blended",
+        "change": "−43%"
+      },
+      {
+        "model": "DeepSeek: DeepSeek Flash Latest (TEE)",
+        "metric": "$0.76 → $0.43 blended",
+        "change": "−43%"
+      },
+      {
+        "model": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
+        "metric": "$0.52 → $0.43 blended",
+        "change": "−18%"
+      }
+    ],
+    "link": {
+      "text": "See the full leaderboard",
+      "url": "https://theknowngood.com/leaderboard"
+    }
+  },
+  "skill_up": {
+    "intro": "Three courses tied to today’s stories, each checked today. We open every enrolment page and read the pricing and certificate terms before labelling it; anything whose terms we cannot read, we drop. Not endorsements. We accept no payment for placement or coverage, and use no affiliate links.",
+    "items": [
+      {
+        "title": "Learning from major cyber security incidents",
+        "details": [
+          "The Open University on OpenLearn",
+          "Online, about 8 hours, intermediate",
+          "Free — free Statement of Participation with a free account"
+        ],
+        "description": "Case studies of WannaCry, the TalkTalk hack and the Mirai botnet, and how attacks on infrastructure unfold. Background for hijacked downloads and university network lockdowns.",
+        "url": "https://www.open.edu/openlearn/digital-computing/learning-major-cyber-security-incidents"
+      },
+      {
+        "title": "AI Agents for Beginners",
+        "details": [
+          "Microsoft",
+          "18 lessons on GitHub, self-paced, with code samples",
+          "Free — open-source course under the MIT licence; no certificate"
+        ],
+        "description": "How agents plan, call tools and coordinate, with lessons on building trustworthy agents and securing them. The code samples need an Azure account. Context for DeepMind’s oversight agent and agent-run attacks.",
+        "url": "https://github.com/microsoft/ai-agents-for-beginners"
+      },
+      {
+        "title": "AI Agents Course",
+        "details": [
+          "Hugging Face",
+          "Online, about 3 to 4 hours a week per unit",
+          "Free — course and certificates free, no deadline"
+        ],
+        "description": "Agent fundamentals, then the smolagents, LlamaIndex and LangGraph frameworks and a final build-an-agent challenge. A practical way into the open-model agent stack Epoch’s laptop-model estimate describes.",
+        "url": "https://huggingface.co/learn/agents-course/unit0/introduction"
+      }
+    ]
+  }
+}
