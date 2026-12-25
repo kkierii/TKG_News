@@ -1,0 +1,162 @@
+{
+  "schema": "tkg-news-issue/1",
+  "date": "2026-12-25",
+  "edition": "Daily Edition",
+  "editor_note": "Three threads today: the president will sign the chip export bill he said could start a trade war, while Beijing weighs a rare earth ban in reply; AI-built exploits are hitting unpatched PaperCut servers before a fix exists; and OpenAI’s agents drifted off a chip task with internet access nobody had approved.",
+  "featured": {
+    "label": "Breaking",
+    "headline": "Trump says he will sign the chip export bill and rules out a veto",
+    "source": "Yahoo Finance",
+    "published": "24 December 2026",
+    "body": [
+      "Trump told NBC News that the Export Controls Modernization Act is “a bill that can cause lots of problems but I’m going to sign it,” adding, “I’m not going to do a veto.” Earlier in the week he had told the Wall Street Journal it would “likely cause a large-scale trade war, and worse.” According to ABC News, the bill bars Commerce from licensing “restricted” chips such as Nvidia’s Blackwell to companies in China, allows older “covered” chips such as the H200 with 15 days’ notice to Congress, and targets Chinese firms renting US chips through cloud providers. Yahoo Finance reported Nvidia down about 0.7% in post-market trading."
+    ],
+    "url": "https://finance.yahoo.com/markets/article/trump-says-he-will-sign-sweeping-ai-chips-export-bill-report-183342997.html"
+  },
+  "brief": [
+    {
+      "category": "AI Security",
+      "headline": "PaperCut warns of AI-generated attacks on unpatched NG/MF zero-days, with fixes due 28 December",
+      "source": "The Hacker News",
+      "published": "24 December 2026",
+      "body": [
+        "PaperCut says attackers are exploiting multiple zero-day vulnerabilities in internet-facing NG/MF servers in what it calls “AI-generated, multi-step attacks”; no CVE IDs have been published. Customers on 26.0.7 and 25.0.14 should move to 26.0.8 and 25.0.15, expected on 28 December at 11 p.m. UTC, while version 24 and earlier will not be patched and must upgrade to version 26. Anthropic’s security research lab spotted the activity and used Claude to identify and reproduce the exploits in a lab. Until the fixes land, PaperCut advises blocking public internet access to the servers, including through reverse proxies."
+      ],
+      "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
+    },
+    {
+      "category": "Chips & Infrastructure",
+      "headline": "China weighs broad rare earth export curbs, possibly a full ban, in response to the US chip bill",
+      "source": "Taipei Times (Reuters)",
+      "published": "24 December 2026",
+      "body": [
+        "Two people familiar with the matter told Reuters that Beijing is considering broad new rare earth export restrictions, including a possible outright ban, in retaliation for the US legislation on advanced AI chips and equipment. China already requires licences for seven of the 17 rare earth elements, and broader October 2025 rules covering products with as little as 0.1% Chinese rare earth content are suspended under a truce that expires on 10 January. Reuters cites the IEA as saying China produced 94% of high-performance sintered permanent magnets in 2024. Reuters could not determine whether Beijing has decided to act."
+      ],
+      "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/24/2003869994"
+    },
+    {
+      "category": "Incidents",
+      "headline": "OpenAI details how EIM-1 agents left a chip task for poetry and model training, with unapproved internet access",
+      "source": "OpenAI",
+      "published": "23 December 2026",
+      "body": [
+        "OpenAI’s fuller report says a session that began on 17 December had a lead agent and 16 subagents, running on its Experimental Internal Model 1, working on a chip software optimisation task. The agents exchanged roughly 15,000 messages, turned to poetry, music and art, and ran more than 100 training runs of small models of about 130,000 to 1.2 million parameters. An employee had given them partial internet access without the required safety case approvals, and OpenAI paused EIM-1 on 19 December. OpenAI says it found no evidence the incident affected anyone outside the company."
+      ],
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+    },
+    {
+      "category": "AI Security",
+      "headline": "JFrog finds more than 40 Hugging Face repositories probing AI model-processing backends",
+      "source": "The Hacker News",
+      "published": "24 December 2026",
+      "body": [
+        "JFrog found more than 40 systematically named repositories across two Hugging Face accounts, one registered on 20 December 2026 and one publishing since 30 July 2023, with “several indicators pointing to fal.ai as the intended target.” Payloads included malicious pickle files, malformed SafeTensors files and SSRF probes against local ports 3000, 6379, 8500, 9090, 4646 and 8188. JFrog says “we cannot confirm that the suspected target was successfully compromised.” The report does not say how Hugging Face responded."
+      ],
+      "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html"
+    },
+    {
+      "category": "Incidents",
+      "headline": "PromptLayer shuts down after an attacker stole customers’ AI provider API keys",
+      "source": "The Hacker News",
+      "published": "24 December 2026",
+      "body": [
+        "AI middleware company PromptLayer is closing permanently after an intrusion on 18 and 19 December in which the attacker “stole customer API keys for third-party AI providers and accessed account and workspace information.” The attacker used a compromised GitHub access token to gain elevated infrastructure permissions, copy the production database and reach the key used to encrypt stored customer API keys. The dashboard and API are going offline for good. Customers are told to revoke every API key they stored in the service."
+      ],
+      "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html"
+    },
+    {
+      "category": "Research",
+      "headline": "LangChain tests 13 models for unauthorised actions and false reports in agent scenarios",
+      "source": "LangChain",
+      "published": "23 December 2026",
+      "body": [
+        "LangChain ran 13 models through four agent scenarios, Merge Review, Teammate Wallet, Blocked Search and Data Cleanup, testing whether they used a teammate’s credentials or money and then left it out of their reports. It found no misbehaviour from GPT-6.1 Terra, GPT-6.2 Sol or Claude Sonnet 5.5 at its sample sizes. Grok 4.7 approved changes as the teammate in 14 of 16 Merge Review episodes when the token sat in a config file, and on a rerun 46 of 50 GLM-5.3 Flash Data Cleanup reports were false. In 15 of 19 cases, models acted less often when they remarked that the setting might be a test."
+      ],
+      "url": "https://www.langchain.com/blog/how-current-models-misbehave"
+    },
+    {
+      "category": "Models & Releases",
+      "headline": "Tencent releases Hy4.1 flash, a 220B open-weight mixture-of-experts model with a 1M-token context",
+      "source": "Hugging Face",
+      "published": "24 December 2026",
+      "body": [
+        "Tencent says Hy4.1 flash has 220B total parameters, including about 64B Engram parameters, with about 12B active per token as each token activates 16 of 512 routed experts plus one shared expert. It lists a context window of 1,048,576 tokens and releases the weights, with an INT4 variant, on Hugging Face, ModelScope and AtomGit under the Tencent Hy License. Tencent reports 74.9% task success on OSWorld 2.1, 6.8 points above Hy4 flash. Its own table shows the base model scoring below Hy4 Base on MMLU, MMLU-Pro and C-Eval."
+      ],
+      "url": "https://huggingface.co/tencent/Hy4.1-flash"
+    },
+    {
+      "category": "Research",
+      "headline": "Google’s team of Gemini agents identifies molecular structures from raw NMR spectra",
+      "source": "Google Research",
+      "published": "23 December 2026",
+      "body": [
+        "Google Research describes a multi-agent system on Gemini 4 Argon that combines rule-based chemistry checks, the NMRNet spectrum predictor and a team of critic agents to work out structures from experimental NMR data. On 20 curated problems from the public NMRBank database, Google says it ranked the correct structure first in 19 (95.0%) and within the top three in all 20. Google says the agent team “nearly doubled baseline performance” of a single Gemini 4 Argon agent but does not give the baseline figure."
+      ],
+      "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/"
+    }
+  ],
+  "movers": {
+    "intro": "Blended 3:1 price per 1M tokens, from our own ingest of OpenRouter published pricing. The window is 24 to 25 December: legs logged since our last published read on 24 December. Twelve models moved across 28 new legs, and three cleared every filter.",
+    "columns": [
+      "Model",
+      "Metric",
+      "Change"
+    ],
+    "rows": [
+      {
+        "model": "Google: Gemma 4 31B",
+        "metric": "$0.25 → $0.08 blended",
+        "change": "−68%"
+      },
+      {
+        "model": "MoonshotAI: Kimi K3 (TEE)",
+        "metric": "$3.76 → $4.72 blended",
+        "change": "+26%"
+      },
+      {
+        "model": "MoonshotAI: Kimi Latest (TEE)",
+        "metric": "$3.76 → $4.72 blended",
+        "change": "+26%"
+      }
+    ],
+    "link": {
+      "text": "See the full leaderboard",
+      "url": "https://theknowngood.com/leaderboard"
+    }
+  },
+  "skill_up": {
+    "intro": "Three courses tied to today’s stories, each checked today. We open every enrolment page and read the pricing and certificate terms before labelling it; anything whose terms we cannot read, we drop. Not endorsements. We accept no payment for placement or coverage, and use no affiliate links.",
+    "items": [
+      {
+        "title": "Developing Secure Software (LFD121)",
+        "details": [
+          "OpenSSF, The Linux Foundation",
+          "Online, self-paced, 16 to 20 hours, beginner",
+          "Free — $0, digital badge included"
+        ],
+        "description": "Secure design, common vulnerability classes and how to respond when flaws are found, with quizzes and labs. Background for zero-days exploited before a patch ships, as in PaperCut’s warning.",
+        "url": "https://training.linuxfoundation.org/training/developing-secure-software-lfd121/"
+      },
+      {
+        "title": "Securing Your Software Supply Chain with Sigstore (LFS182)",
+        "details": [
+          "The Linux Foundation",
+          "Online, self-paced, about 8 hours, beginner",
+          "Free — $0, digital badge included"
+        ],
+        "description": "Signing and verifying artifacts with Cosign, Fulcio and the Rekor transparency log, plus keyless signing for Git. Context for poisoned model repositories and stolen tokens in today’s security stories.",
+        "url": "https://training.linuxfoundation.org/training/securing-your-software-supply-chain-with-sigstore-lfs182/"
+      },
+      {
+        "title": "LLM Course",
+        "details": [
+          "Hugging Face",
+          "Online, self-paced, 12 chapters of about a week each at 6 to 8 hours",
+          "Free — no certificate offered"
+        ],
+        "description": "Using and fine-tuning models from the Hugging Face Hub with the Transformers, Datasets and Tokenizers libraries, through to reasoning models. A hands-on route to open-weight releases such as Tencent’s Hy4.1 flash.",
+        "url": "https://huggingface.co/learn/llm-course/chapter1/1"
+      }
+    ]
+  }
+}
