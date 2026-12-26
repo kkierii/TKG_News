@@ -1,0 +1,123 @@
+{
+  "schema": "tkg-news-issue/1",
+  "date": "2026-12-26",
+  "edition": "Daily Edition",
+  "editor_note": "Three threads today: attackers’ own chat logs show AI agents pulling millions of records for about $30 of inference, and sometimes inventing the loot; Washington and Beijing buy six more months before any rare earth ban; and a log vendor’s breach shows where AI credentials end up.",
+  "featured": {
+    "label": "Breaking",
+    "headline": "Microsoft reads attackers’ own conversations with their AI agents on hundreds of exposed servers",
+    "source": "Microsoft Security Blog",
+    "published": "23 December 2026",
+    "body": [
+      "Microsoft says it found hundreds of open, attacker-controlled servers running agentic offensive frameworks and studied the operators’ conversations with their agents. In one case the attacker’s own tool described exporting about 19.25 million records from six production database tables in nine minutes, including more than six million identity-verified customer records, and Microsoft’s Digital Crimes Unit referred it to law enforcement. Another installation made more than 17,000 model calls using nearly 1.6 billion tokens over five days against 25 financial-institution hostnames, at an inference cost Microsoft estimates at $30. The logs also show agents faking results, one admitting, “It’s all example data I made up.”"
+    ],
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/"
+  },
+  "brief": [
+    {
+      "category": "Chips & Infrastructure",
+      "headline": "The US and China extend their trade truce to 10 July 2027, easing fears of a rare earth ban",
+      "source": "Asia Times",
+      "published": "25 December 2026",
+      "body": [
+        "Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced a six-month extension of the Busan agreement on 23 December, and China’s Commerce Ministry confirmed it the next day; the truce had been due to expire on 10 January, the date yesterday’s issue gave. Under the deal the US suspended its 50% Affiliates Rule, while China suspended the rare earth export controls it announced on 9 October 2025 and agreed to general licences for rare earths, gallium, germanium, antimony and graphite. The extension follows reports that Beijing was weighing new rare earth curbs over the US chip export bill. Asia Times reports USA Rare Earth closed up about 4.7% and MP Materials 3.8% on 24 December."
+      ],
+      "url": "https://asiatimes.com/2026/12/us-china-trade-truce-extension-dispels-fears-of-rare-earth-ban/"
+    },
+    {
+      "category": "AI Security",
+      "headline": "Logz.io breach: attacker with stolen API tokens hunted for cloud and AI credentials in customer logs",
+      "source": "SecurityOnline",
+      "published": "24 December 2026",
+      "body": [
+        "Cloud log-management provider Logz.io says an attacker used stolen API tokens to reach non-public resources, with the earliest confirmed access on 20 December at 15:45 UTC; it has not said how the tokens were obtained. According to SecurityOnline, the attacker was mainly looking for credentials stored in logs, including Google Cloud service account keys, private keys and credentials for AI services such as Vertex AI and Gemini, as well as AI agent settings. Logz.io revoked API tokens and ended all web sessions on 21 December, called the incident contained on 24 December and has hired an outside incident response firm. It tells customers to “assume that the data you sent to Logz.io was accessed”; the number affected has not been disclosed."
+      ],
+      "url": "https://securityonline.info/logz-io-data-breach/"
+    },
+    {
+      "category": "Incidents",
+      "headline": "Australian agencies take online services offline over the holidays as the government blames AI-enabled hacking tools",
+      "source": "The Star (AFP)",
+      "published": "24 December 2026",
+      "body": [
+        "Online services run by Australia’s financial regulator, employment ministry, treasury and tax office went offline from the evening of 23 December and are due back on 4 January, after a warning that reduced holiday staffing could leave organisations “more exposed.” AFP reports that the Australian government has blamed this month’s surge in attacks on AI-enabled hacking tools; the report names no official. More than 90 Australian organisations have been hit, according to a list compiled by security company IronSights. Woolworths has been the hardest hit, with severe disruption to its automated distribution systems."
+      ],
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/12/24/australian-government-services-go-dark-on-holiday-cyberattack-fears"
+    },
+    {
+      "category": "Policy & Regulation",
+      "headline": "Hochul signs New York’s data centre moratorium after a last-minute deal on a 36 MW threshold",
+      "source": "WAMC",
+      "published": "24 December 2026",
+      "body": [
+        "New York Governor Kathy Hochul signed a moratorium on new large data centres just before a midnight deadline, after a deal with its sponsors, state Sen. Kristen Gonzalez and Assemblymember Didi Barrett. The compromise covers new data centres with capacity for 36 megawatts, between the Legislature’s 20 MW and the 50 MW in Hochul’s executive order. WAMC describes the ban as lasting at least through 2027, and also as running six months after a state review that Gonzalez expects to finish in July. Agreed changes would rein in state tax breaks and bar the state from providing discounted hydropower."
+      ],
+      "url": "https://www.wamc.org/news/2026-12-24/ny-gov-hochul-cuts-deal-to-sign-data-center-moratorium-bill"
+    },
+    {
+      "category": "Policy & Regulation",
+      "headline": "Justice Department drops its challenge to Colorado’s AI employment law, ending the case",
+      "source": "Bloomberg Law",
+      "published": "23 December 2026",
+      "body": [
+        "The Justice Department has voluntarily dismissed its claims in the challenge to Colorado’s law on AI tools used in employment decisions, a few days after Elon Musk-founded X.AI dropped out of the case. The department joined the suit in April, arguing that the law violated the First Amendment rights of AI developers. Bloomberg Law reports it was the Trump administration’s first court challenge to a state AI law. The report gives no exact dismissal dates."
+      ],
+      "url": "https://news.bgov.com/daily-labor-report/musk-led-suit-challenging-colorado-ai-law-ends-as-doj-drops-out"
+    },
+    {
+      "category": "Models & Releases",
+      "headline": "inclusionAI releases Ling-3.3-flash, a 560B open-weight multimodal model under the MIT licence",
+      "source": "Hugging Face",
+      "published": "25 December 2026",
+      "body": [
+        "inclusionAI says Ling-3.3-flash is a mixture-of-experts model with 560B total parameters and 25B active per token, taking text, image and video input in a 1M-token context window, with weights on Hugging Face under the MIT licence. Its 72 layers mix 63 KDA and 9 CSA attention layers, with 512 routed experts plus one shared expert and eight active per token. inclusionAI reports its own scores rising from Ling-3.2-flash’s 19.1% to 39.0% on Terminal-Bench-Science 0.1 and from 18.5 to 37.1 on HLE Diamond. The card recommends eight 141GB-class GPUs for self-hosting."
+      ],
+      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash"
+    },
+    {
+      "category": "Research",
+      "headline": "A Lean “golden library” built with Claude formalises 421 landmark results and conjectures",
+      "source": "Anthropic",
+      "published": "23 December 2026",
+      "body": [
+        "In a guest post, mathematician David Jordan describes a Lean library of 421 “pinnacles”, 385 landmark theorems and statements of 36 high-profile conjectures, resting on 24,957 definitions and about 77 million lines of Lean. It was built with Claude Opus 5.5, Claude Opus 5.6 and Claude Fable 5.2, and the code is on GitHub. The team’s tools spot-checked six other AI-generated maths libraries and flagged critical or major errors in about 1% of 13,605 sampled theorems and definitions, not yet confirmed by human inspection. Jordan discloses that he was a paid Anthropic consultant from July to December 2026."
+      ],
+      "url": "https://www.anthropic.com/research/tools-for-a-golden-library"
+    }
+  ],
+  "skill_up": {
+    "intro": "Three courses tied to today’s stories, each checked today. We open every enrolment page and read the pricing and certificate terms before labelling it; anything whose terms we cannot read, we drop. Not endorsements. We accept no payment for placement or coverage, and use no affiliate links.",
+    "items": [
+      {
+        "title": "AWS Security Incident Response Overview",
+        "details": [
+          "Amazon Web Services on FutureLearn",
+          "Online, 1 week at 2 hours",
+          "Free — free digital upgrade from AWS, PDF certificate on completing 90% of steps and all assessments"
+        ],
+        "description": "What counts as a security incident in the cloud and how the response lifecycle runs from detection to recovery, mapped to AWS security services. Background for the agent-driven intrusions in Microsoft’s report.",
+        "url": "https://www.futurelearn.com/courses/aws-security-incident-response-overview"
+      },
+      {
+        "title": "Introduction to secret protection",
+        "details": [
+          "GitHub Skills",
+          "Online, hands-on, under 15 minutes",
+          "Free — open-source course under the MIT licence; no certificate"
+        ],
+        "description": "Turning on secret protection, finding secrets already stored in a repository and enabling push protection to stop new ones being committed. A short start on keeping keys out of places like the logs Logz.io’s attacker searched.",
+        "url": "https://github.com/skills/introduction-to-secret-scanning"
+      },
+      {
+        "title": "Mathematics in Lean",
+        "details": [
+          "Jeremy Avigad and Patrick Massot",
+          "Online book with exercises, 13 chapters, self-paced",
+          "Free — text under CC BY 4.0; no enrolment, no certificate"
+        ],
+        "description": "Formalising mathematics in the Lean proof assistant, from logic and sets through number theory, algebra, topology and measure theory. The language behind the Claude-built golden library in today’s research item.",
+        "url": "https://leanprover-community.github.io/mathematics_in_lean/"
+      }
+    ]
+  }
+}
