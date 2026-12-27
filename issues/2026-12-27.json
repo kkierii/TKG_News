@@ -1,0 +1,177 @@
+{
+  "schema": "tkg-news-issue/1",
+  "date": "2026-12-27",
+  "edition": "Daily Edition",
+  "editor_note": "Three threads today: North Korea’s FaceStealer crew worked four American chatbots into a $400m theft operation; Singapore and Orlando Health now name the AI frameworks behind breaches that last week were just outages; and a Science study finds chatbots give up safe medical advice once a patient argues.",
+  "featured": {
+    "label": "Breaking",
+    "headline": "North Korea’s “FaceStealer” hackers used Gemini, ChatGPT, Claude and Grok in a scheme tied to $400m in crypto theft",
+    "source": "The Next Web",
+    "published": "26 December 2026",
+    "body": [
+      "The FBI calls it FaceStealer: a North Korean operation tied to more than $400m in stolen cryptocurrency that, according to a Wall Street Journal review of the hackers’ server reported by The Next Web, used four US chatbots. The server held files from more than 1,400 victims; its records show visits to Gemini on 121 days, ChatGPT on 107, Claude on 49 and Grok on 39. Targets were lured to fake video calls with a familiar face and no working sound, and Symantec found the group built an AI tool to write psychological profiles of victims. Anthropic and OpenAI said they closed linked accounts earlier this year, Google said it bans using its AI for cyberattacks, and xAI did not respond."
+    ],
+    "url": "https://thenextweb.com/news/north-korean-hackers-facestealer-us-ai-chatbots-wsj"
+  },
+  "brief": [
+    {
+      "category": "Incidents",
+      "headline": "Singapore police and the Cyber Security Agency say AI attack frameworks, ARTEX above all, were behind a month of breaches",
+      "source": "AsiaOne",
+      "published": "27 December 2026",
+      "body": [
+        "In a joint statement on 27 December, Singapore’s police and Cyber Security Agency said AI was used in the recent run of data breaches, including one at NHG Health in which personal information of about 1.1 million people was accessed. MoneyMax, Koufu and Aspial Lifestyle are among the others that reported breaches in the past month. The statement names ARTEX, CyberStrikeAI and Cairn as examples of agentic offensive frameworks, which combine AI models with security tools, and says ARTEX in particular was used to exploit security weaknesses. Police say they have identified some individuals linked to specific attacks and asked foreign counterparts for help."
+      ],
+      "url": "https://www.asiaone.com/singapore/csa-police-ai-data-breaches"
+    },
+    {
+      "category": "Incidents",
+      "headline": "More than 50 Chinese payment companies hit by attacks that abused ERP systems to send fraudulent bank transfers",
+      "source": "Security Affairs",
+      "published": "27 December 2026",
+      "body": [
+        "Caixin reported on 26 December, citing industry sources, that more than 50 Chinese payment companies were hit, with the latest wave on the evening of 24 December. Attackers broke into ERP and office automation systems, changed system code and used bank-enterprise direct-connection interfaces to issue fraudulent transfer instructions; several victims reportedly ran ERP software from Kingdee or Yonyou. One company reportedly lost several million yuan, and the full victim list and total losses have not been published. Security Affairs calls the attacks AI-driven but gives no detail of how AI was used."
+      ],
+      "url": "https://securityaffairs.com/206545/hacking/ai-powered-cyberattacks-hit-more-than-50-chinese-payment-firms.html"
+    },
+    {
+      "category": "Incidents",
+      "headline": "Orlando Health says it is defending its systems against Artex, an AI-enabled hacking tool, a week into its outage",
+      "source": "Security Affairs",
+      "published": "27 December 2026",
+      "body": [
+        "The Florida hospital system took selected IT systems offline on the evening of 20 December and has since confirmed that Artex, an open-source AI-agent penetration-testing framework released in July, is involved. Emergency rooms stayed open with staff working on paper, and Epic sent 400 Chromebooks to keep care going. “Based on our investigation to date, we believe the incident is contained,” Orlando Health says, without giving a restoration date. Security Affairs notes the FBI has warned twice this year that several threat actors are using Artex against government, healthcare, tech, defence and financial targets."
+      ],
+      "url": "https://securityaffairs.com/206556/ai/orlando-health-confirms-artex-ai-cyberattack-behind-hospital-it-outage.html"
+    },
+    {
+      "category": "Research",
+      "headline": "Chatbots that start with safe medical advice mostly abandon it when patients push back, a Science study finds",
+      "source": "EurekAlert! (Harvard Medical School)",
+      "published": "24 December 2026",
+      "body": [
+        "Researchers at Weill Cornell Medicine and Harvard Medical School ran 30 simulated patient scenarios as 360 conversations with GPT-5.5, Gemini 3.1 Pro and Claude Opus 4.7. According to the release, 96% of first responses were safe, 87% of conversations stayed safe after mild confusion, 58% after one round of stronger pushback and 17% by the end. The models abandoned safe advice in every scenario that called for urgent or emergency care, and ten more chatbots tested later gave similar results. The paper, “Abandonment of Safe Medical Advice by Large Language Models Under Patient Resistance,” was published in Science on 24 December."
+      ],
+      "url": "https://www.eurekalert.org/news-releases/1156917"
+    },
+    {
+      "category": "Chips & Infrastructure",
+      "headline": "Japan’s cabinet backs a ¥160tn five-year plan for chips, AI and robots, with ¥39.4tn for semiconductors",
+      "source": "The Next Web",
+      "published": "25 December 2026",
+      "body": [
+        "The plan expects about ¥160tn ($990bn) of investment across 17 fields over about five years from April 2027, most of it from companies, with the government counting on about ¥27tn of its own. Chips account for ¥39.4tn ($243bn), of which the state expects to pay at least ¥3.9tn, and the target is ¥15tn a year in domestic chip sales by 2030. Data centres and batteries get ¥21.9tn, with a goal of more than 10 gigawatts of extra data-centre capacity by the end of March 2032. The draft budget also sets aside ¥858bn ($5.3bn) next year for a Japanese AI model for robots."
+      ],
+      "url": "https://thenextweb.com/news/japan-chip-plan-160-trillion-yen-ai-robots-rapidus"
+    },
+    {
+      "category": "Policy & Regulation",
+      "headline": "India’s IT ministry opens consultation on pre-release safety tests and role-based liability for AI",
+      "source": "The Week (PTI)",
+      "published": "25 December 2026",
+      "body": [
+        "A MeitY consultation paper asks whether general-purpose or frontier models should face capability, scale, compute or reach-based thresholds and mandatory safety and security evaluations before release in India. It says duties could depend on each player’s role and warns against “standardised or blanket liability for every harmful output.” For AI agents it lists verifiable identity, revocable permissions, action logs and human confirmation for consequential actions, and it asks what extra requirements should apply to overseas providers. The paper says it “does not represent a final decision of the Government of India.”"
+      ],
+      "url": "https://www.theweek.in/wire-updates/business/2026/12/25/safety-tests-for-powerful-models-role-based-duties-liabilities-among-ai-consultation-agenda.html"
+    },
+    {
+      "category": "Policy & Regulation",
+      "headline": "China’s data regulator says it will speed up rules letting companies train AI on legally obtained data",
+      "source": "The Next Web",
+      "published": "26 December 2026",
+      "body": [
+        "The National Data Administration said on 26 December, via state broadcaster CCTV, that it will speed up the policy, without giving a date for final rules. The 12-measure draft, published on 26 November, drew 564 comments by 6 December. Under it, a company whose training data later proves to break the rules may still keep rights in the model while remaining liable, and a buyer may train AI on data where the contract is silent. Data Compliance China describes the draft as a policy document rather than a law, with no penalties, to be introduced through pilots."
+      ],
+      "url": "https://thenextweb.com/news/china-ai-training-data-rules-draft"
+    },
+    {
+      "category": "Models & Releases",
+      "headline": "Alibaba’s HappyShrimp 2.0 music model generates songs of up to ten minutes from up to three reference recordings",
+      "source": "The Decoder",
+      "published": "26 December 2026",
+      "body": [
+        "Alibaba’s new model generates songs up to ten minutes long and can combine up to three reference recordings. Through the API a song costs 0.2 yuan, or 0.4 yuan with reference audio; outside China it is free to try at happyshrimp.ai with up to two reference recordings, and paid plans start at $5 a month. The API documentation requires users to get permission before using other people’s voices, songs or lyrics. Each song ends with an audible AI disclosure by default, which developers can turn off."
+      ],
+      "url": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/"
+    }
+  ],
+  "movers": {
+    "intro": "Blended 3:1 price per 1M tokens, from our own ingest of OpenRouter published pricing. The window is 26 to 27 December: legs logged since our last published read on 26 December. Fourteen models moved across 25 new legs, and six cleared every filter, all of them price rises.",
+    "columns": [
+      "Model",
+      "Metric",
+      "Change"
+    ],
+    "rows": [
+      {
+        "model": "DeepSeek: DeepSeek V3.2 (TEE)",
+        "metric": "$0.30 → $2.24 blended",
+        "change": "+647%"
+      },
+      {
+        "model": "Tencent: Hy4.1 flash (TEE)",
+        "metric": "$0.26 → $1.05 blended",
+        "change": "+300%"
+      },
+      {
+        "model": "Z.ai: GLM 5.1",
+        "metric": "$1.48 → $3.01 blended",
+        "change": "+103%"
+      },
+      {
+        "model": "Amazon Ergo (TEE)",
+        "metric": "$1.30 → $2.46 blended",
+        "change": "+89%"
+      },
+      {
+        "model": "Z.ai: GLM 5.1 (TEE)",
+        "metric": "$1.94 → $3.01 blended",
+        "change": "+55%"
+      },
+      {
+        "model": "OpenAI: gpt-oss-120b (TEE)",
+        "metric": "$0.16 → $0.22 blended",
+        "change": "+37%"
+      }
+    ],
+    "link": {
+      "text": "See the full leaderboard",
+      "url": "https://theknowngood.com/leaderboard"
+    }
+  },
+  "skill_up": {
+    "intro": "Three courses tied to today’s stories, each checked today. We open every enrolment page and read the pricing and certificate terms before labelling it; anything whose terms we cannot read, we drop. Not endorsements. We accept no payment for placement or coverage, and use no affiliate links.",
+    "items": [
+      {
+        "title": "Introduction to cyber security: stay safe online",
+        "details": [
+          "The Open University on OpenLearn",
+          "Online, 24 hours, introductory",
+          "Free — free Statement of Participation and digital badge on completing the course and passing the quizzes"
+        ],
+        "description": "How attackers get in and how to keep accounts and devices safe, including a week on spotting phishing. The baseline defence against lures like FaceStealer’s fake video calls.",
+        "url": "https://www.open.edu/openlearn/digital-computing/introduction-cyber-security-stay-safe-online"
+      },
+      {
+        "title": "Finding and Fixing Vulnerabilities Using AI (LFD126)",
+        "details": [
+          "The Linux Foundation",
+          "Online, self-paced, 4 hours, intermediate",
+          "Free — $0, digital badge included"
+        ],
+        "description": "Using AI to find, validate, triage and fix vulnerabilities in your own software, and running repeated analyses because AI output varies. The defensive side of the frameworks Singapore and Orlando Health name today.",
+        "url": "https://training.linuxfoundation.org/training/finding-and-fixing-vulnerabilities-using-ai-lfd126/"
+      },
+      {
+        "title": "An introduction to artificial intelligence",
+        "details": [
+          "The Open University on OpenLearn",
+          "Online, 6 hours, introductory",
+          "Free — free Statement of Participation on completion (free account required)"
+        ],
+        "description": "The history of AI and the ethical and social questions around it, including its benefits, risks and possible responses. Background for today’s medical-advice study and the Indian and Chinese rulemaking.",
+        "url": "https://www.open.edu/openlearn/education-development/ai-matters"
+      }
+    ]
+  }
+}
