@@ -1,0 +1,142 @@
+{
+  "schema": "tkg-news-issue/1",
+  "date": "2026-12-28",
+  "edition": "Daily Edition",
+  "editor_note": "Three threads today: a chip export law the President calls “ridiculous” takes effect on 1 January anyway; Mistral tells customers an intruder got inside their Vibe coding sandboxes; and Google fences Gemini off from cryptanalysis as Washington presses the post-quantum migration.",
+  "featured": {
+    "label": "Breaking",
+    "headline": "Chip export-control law will take effect on 1 January without Trump’s signature",
+    "source": "Euronews",
+    "published": "28 December 2026",
+    "body": [
+      "President Trump said on Sunday that he will neither sign nor veto the Export Controls Modernization Act of 2026, calling it “ridiculous” and “not necessary,” so it becomes law on 1 January without his signature, Euronews reports. Congress passed it unanimously after splitting it from the wider defence bill amid anger over Nvidia’s advanced chips reaching China. The law requires exported chips to carry location checks or other safeguards against diversion, stiffens penalties, makes the administration tell Congress when certain chips are cleared for China and bars Nvidia’s Blackwell chips from sale there. As recently as Thursday Trump had indicated he would sign, and Commerce Secretary Howard Lutnick says the administration is preparing its own chip-tracking rule."
+    ],
+    "url": "https://www.euronews.com/2026/12/28/trump-says-he-wont-sign-chips-export-control-bill"
+  },
+  "brief": [
+    {
+      "category": "Incidents",
+      "headline": "Mistral says an intruder reached some Vibe coding sandboxes in early November and may have seen customer code",
+      "source": "The Hacker News",
+      "published": "28 December 2026",
+      "body": [
+        "Mistral AI has emailed affected customers that an unidentified intruder accessed a limited number of Vibe sandboxes, the temporary cloud workspaces its assistant uses for coding and office tasks; only sandboxes created on 3 and 4 November and active during the attack were reachable. They may have held source code from GitHub repositories, uploaded files and session history, and Mistral says: “We cannot confirm precisely what data was present in each sandbox or what was actually copied.” The company says it contained the access within hours, revoked stolen credentials and shut down the affected sandboxes. As of 28 December it had not said how the intruder got in or how many customers were affected, and no advisory had appeared on its security pages."
+      ],
+      "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
+    },
+    {
+      "category": "AI Security",
+      "headline": "Google DeepMind adds safeguards to stop Gemini being used to break widely used cryptography",
+      "source": "Google DeepMind",
+      "published": "27 December 2026",
+      "body": [
+        "Google DeepMind is rolling out safeguards on its latest Gemini models, presently Carbon and Neon, against use to break widely used cryptographic schemes or weaken the hardness assumptions they rest on. Google will also update its Generative AI Prohibited Use Policy to make that ban more explicit. Defensive work stays allowed, including porting code to post-quantum cryptography, security reviews, textbook study of cryptanalysis and formal verification of protocols. The post cites a 2 December advisory from the NSA, CISA and the Office of the National Cyber Director urging faster migration to post-quantum encryption, which Google and seven other companies pledged to support."
+      ],
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+    },
+    {
+      "category": "Chips & Infrastructure",
+      "headline": "SK hynix begins early mass production of HBM4E AI memory, starting with a 32GB eight-high stack",
+      "source": "SK hynix Newsroom",
+      "published": "27 December 2026",
+      "body": [
+        "SK hynix says it has begun early mass production of HBM4E with an eight-high stack that holds 32GB across eight 32Gb DRAM dies and runs at more than 16Gbps per pin. The company claims more than 20% better power efficiency than HBM4, built on its sixth-generation 10nm-class (1c) DRAM process with a 12nm base die. A twelve-high, 48GB version began sampling in June 2026. SK hynix says it is supplying production-grade units to “multiple global customers” for qualification but does not name them."
+      ],
+      "url": "https://news.skhynix.com/en/mass-production-hbm4e/"
+    },
+    {
+      "category": "Research",
+      "headline": "OpenAI posts eight papers claiming the full Birch and Swinnerton-Dyer formula, with outside Lean checks incomplete",
+      "source": "Data Studios",
+      "published": "28 December 2026",
+      "body": [
+        "On 27 December OpenAI merged eight manuscripts and Lean formalizations into its public maths repository claiming the full Birch and Swinnerton-Dyer formula for abelian varieties over number fields, beyond its 19 December claim of the rank part for elliptic curves over the rationals. The repository credits unreleased internal OpenAI models and names no system. According to Data Studios, a partial outside check on 27 December built 18,108 Lean modules with 0 errors, but kernel replay had accepted 667 of them and 0 of 11 comparator challenges had passed, with runs in progress. OpenAI’s own notes say one step relies on comparison results outside Lean, and no specialist review of the papers has been reported."
+      ],
+      "url": "https://www.datastudios.org/post/openai-full-birch-swinnerton-dyer-proof-claim-8-papers-lean"
+    },
+    {
+      "category": "Policy & Regulation",
+      "headline": "Chinese court holds a blogger liable for an unchecked AI-written article that defamed a listed company",
+      "source": "ai.info",
+      "published": "27 December 2026",
+      "body": [
+        "The Guangzhou Internet Court ordered a finance blogger surnamed Cao to apologise and pay 10,000 yuan to a listed company that had sought 500,000 yuan, according to a CCTV account reported by Cailian Press. In August 2025 Cao fed a 1,700-character document of unverifiable origin into a generative AI tool, which searched 67 websites and produced about 15,000 characters that he published without checking or labelling; it drew more than 11,000 views and 1,000 reposts. The court found no reports supporting the allegations and said users remain responsible for reviewing AI output and must label synthetic content. The first-instance judgment has taken effect."
+      ],
+      "url": "https://ai.info/news/guangzhou-court-ai-generated-defamation-blogger"
+    },
+    {
+      "category": "Incidents",
+      "headline": "Intruder breaks into Japanese chatbot service Dialog Play and takes Toho Gas customer data",
+      "source": "CyberSIXT",
+      "published": "28 December 2026",
+      "body": [
+        "Japanese IT firm TISI detected unauthorised access to its cloud chatbot service Dialog Play on 18 December and stopped the service that day. Toho Gas, which ran the chatbot on its LINE account and website, said on 28 December that 261 records leaked: for 250 people only a LINE account name, and for 11 others combinations of name, address, email, phone number or customer number, with no card or ID data. According to CyberSIXT, TISI’s 25 December notice estimates about 1,500 records across its customers and says the intruder also obtained API keys the chatbots use to connect to customers’ other systems. TISI has not named the other affected companies or said how the intruder got in."
+      ],
+      "url": "https://cybersixt.com/originals/toho-gas-tisi-chatbot-breach"
+    },
+    {
+      "category": "Research",
+      "headline": "Human New Yorker caption finalists beat GPT-6.2 Astra in 74% of matchups, but AI judges prefer the AI captions",
+      "source": "The Decoder",
+      "published": "27 December 2026",
+      "body": [
+        "Mercor had GPT-6.2 Astra write captions for 141 New Yorker contest cartoons and asked a blind panel of 40 former finalists and winners to compare them with the human finalists’ entries. The human captions won 74% of head-to-head matchups, and a separate group of non-experts preferred them 62% of the time. The share of matchups in which experts rated the human caption “much better” fell from 31% for GPT-4o to 18% for the newest model. AI judges picked the AI-written captions up to 81% of the time; The Decoder’s chart labels the model GPT-6.3 Astra while its text says GPT-6.2."
+      ],
+      "url": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/"
+    }
+  ],
+  "movers": {
+    "intro": "Blended 3:1 price per 1M tokens, from our own ingest of OpenRouter published pricing. The window is 27 to 28 December: legs logged since our last published read on 27 December. Ten models moved across 24 new legs, and one cleared every filter, a price rise.",
+    "columns": [
+      "Model",
+      "Metric",
+      "Change"
+    ],
+    "rows": [
+      {
+        "model": "inclusionAI: Ling 3.1 Flash",
+        "metric": "$0.11 → $0.60 blended",
+        "change": "+433%"
+      }
+    ],
+    "link": {
+      "text": "See the full leaderboard",
+      "url": "https://theknowngood.com/leaderboard"
+    }
+  },
+  "skill_up": {
+    "intro": "Three courses tied to today’s stories, each checked today. We open every enrolment page and read the pricing and certificate terms before labelling it; anything whose terms we cannot read, we drop. Not endorsements. We accept no payment for placement or coverage, and use no affiliate links.",
+    "items": [
+      {
+        "title": "Secure AI/ML-Driven Software Development (LFEL1012)",
+        "details": [
+          "The Linux Foundation",
+          "Online, self-paced, 60–90 minutes, beginner",
+          "Free — $0, digital badge included"
+        ],
+        "description": "Seven short chapters on the security risks of AI coding assistants, using them safely and reviewing AI-written changes. Pertinent after the Mistral Vibe sandbox intrusion.",
+        "url": "https://training.linuxfoundation.org/express-learning/secure-ai-ml-driven-software-development-lfel1012/"
+      },
+      {
+        "title": "Automating Supply Chain Security: SBOMs and Signatures (LFEL1007)",
+        "details": [
+          "The Linux Foundation",
+          "Online, self-paced, 60–90 minutes, beginner",
+          "Free — $0, digital badge included"
+        ],
+        "description": "Dependency management, attestations, artifact verification, container signing and SBOM creation: the controls that limit what a stolen token or tampered repository can do.",
+        "url": "https://training.linuxfoundation.org/express-learning/automating-supply-chain-security-sboms-and-signatures-lfel1007/"
+      },
+      {
+        "title": "Functional Programming in Lean",
+        "details": [
+          "Lean FRO, by David Thrane Christiansen",
+          "Online book, self-paced",
+          "Free — free online book, no certificate"
+        ],
+        "description": "Lean as a programming language, from first programs to monads, dependent types and tactics, with code tested on Lean 4.37.1. Background for reading machine-checked claims like OpenAI’s Birch and Swinnerton-Dyer work.",
+        "url": "https://lean-lang.org/functional_programming_in_lean/"
+      }
+    ]
+  }
+}
