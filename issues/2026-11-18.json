@@ -1,0 +1,152 @@
+{
+ "schema": "tkg-news-issue/1",
+ "date": "2026-11-18",
+ "edition": "Daily Edition",
+ "editor_note": "Three threads today: Nvidia’s numbers holding up without its founder while China slips out of the forecast, OpenAI buying share with a cheaper Astra, and defenders being told they now have weeks, not months, to patch.",
+ "featured": {
+  "label": "Breaking",
+  "headline": "Nvidia reports $115.8 billion in its first quarter since Huang quit, and stops shipping Hopper chips to China",
+  "source": "NVIDIA; Gizmodo",
+  "published": "17 November 2026",
+  "body": [
+   "Nvidia reported revenue of $115.8 billion for the quarter ended 25 October, up 103% on a year earlier, with data-centre revenue of $107.6 billion, up 110%, in its first results since Jensen Huang resigned as chief executive. It guided to $130 billion, plus or minus 3%, for a fourth quarter that includes an extra week, and assumes no data-centre compute revenue from China. On the earnings call, interim CEO Colette Kress said Nvidia is “no longer shipping licensed Hopper data center products to China,” and chair Harvey Jones said the board does not intend to reinstate Huang."
+  ],
+  "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027"
+ },
+ "brief": [
+  {
+   "category": "Models & Releases",
+   "headline": "OpenAI releases GPT-6.2 Astra and GPT-6.2 Sol, cutting Astra’s API price by 20%",
+   "source": "The Decoder",
+   "published": "17 November 2026",
+   "body": [
+    "Both models are available now in ChatGPT Work and Codex for Plus, Pro, Enterprise and Edu users, and through the API. GPT-6.2 Astra costs $8 per million input tokens, $0.40 cached and $40 output, 20% less than its predecessor; GPT-6.2 Sol keeps GPT-6.1 Sol’s $2 input, $0.10 cached and $10 output. OpenAI says Astra scores 5.2 points above GPT-6 Astra on Agents’ Last Exam at less than a third of the cost; the benchmark figures are OpenAI’s own. OpenAI also says Astra is the first model it has released to reach its “High” threshold for AI self-improvement, and both models hit “Critical” for cybersecurity under its Preparedness Framework."
+   ],
+   "url": "https://the-decoder.com/openai-launches-gpt-6-2-astra-and-sol-with-lower-api-prices-and-some-benchmark-gains/"
+  },
+  {
+   "category": "AI Security",
+   "headline": "Attackers publish credential-stealing versions of Microsoft’s agent-framework package on PyPI",
+   "source": "CSO Online",
+   "published": "18 November 2026",
+   "body": [
+    "Versions 1.26.1 and 1.26.2 of Microsoft’s agent-framework package went up on PyPI on 17 November at 20:35 and 21:08 UTC and were gone by about 21:20 UTC, according to Aikido Security. The payload ran whenever Python started, harvesting environment variables named like secrets, up to 60 credential files including Azure CLI, Git, Docker and Hugging Face tokens, secrets from up to 300 other processes, and Azure managed identity tokens inside Azure DevOps pipelines. OX Security, which flagged it, puts the package at 192,534 monthly downloads. Microsoft has not said how the attacker got publish access."
+   ],
+   "url": "https://www.csoonline.com/article/4250156/attackers-hijack-microsofts-agent-framework-package-to-steal-azure-and-ci-credentials.html"
+  },
+  {
+   "category": "AI Security",
+   "headline": "Java4Shell: OpenJDK and Oracle fix CVE-2026-114938 in Java’s Base64 decoder",
+   "source": "Help Net Security",
+   "published": "18 November 2026",
+   "body": [
+    "Oracle and the OpenJDK project fixed the memory-corruption flaw on Tuesday; Oracle rates it 8.1 under CVSS 3.1, while Calif, whose researchers found it, gives it 9.2 under CVSS 4.0. Affected Oracle Java SE versions include 17.0.21.0.3, 21.0.13.0.3, 25.0.5.0.3 and 27.0.1.0.3, along with Corretto, Temurin, Zulu and other OpenJDK builds. The vulnerable code runs only on x86-64 CPUs with AVX-512 VBMI and BW; ARM64 is not affected, and remote code execution needs heap grooming plus a separate memory leak. Calif says it took two hours and “some AI help” to build the first working exploit; CISA “strongly urges” patching."
+   ],
+   "url": "https://www.helpnetsecurity.com/2026/11/18/java4shell-openjdk-vulnerability-cve-2026-114938/"
+  },
+  {
+   "category": "AI Security",
+   "headline": "Google Project Zero and Anthropic shorten bug disclosure deadlines, citing AI-accelerated exploitation",
+   "source": "BleepingComputer; Anthropic",
+   "published": "16 November 2026",
+   "body": [
+    "Project Zero is replacing its “90+30” policy: the 30-day extension was removed on 13 November, the deadline drops to 60 days on 2 February 2027 and to 30 days on 3 January 2028, and details will be published at the deadline even without a fix. It says AI has made it easier to reverse-engineer patches and build exploits as soon as fixes ship. Anthropic separately said it will cut its own disclosure window from 90 days to 30 for high- and critical-severity issues and to 45 days for all others. Anthropic’s new timelines apply to vulnerabilities reported on or after 1 January 2027."
+   ],
+   "url": "https://www.bleepingcomputer.com/news/security/google-project-zero-cuts-bug-disclosure-deadline-to-30-days-amid-ai-threats/"
+  },
+  {
+   "category": "Incidents",
+   "headline": "Barracuda ties a cloud breach to the ARTEX attack framework and a key it never revoked from an AI vendor",
+   "source": "BleepingComputer",
+   "published": "16 November 2026",
+   "body": [
+    "Barracuda says an attacker using the open-source AI pentesting framework ARTEX accessed about 10 of its cloud accounts over 44 hours on 1 and 2 November; it found the intrusion on 4 November. The access key had been shared with an unnamed AI vendor for an earlier project and Barracuda believes it was stolen from that vendor in October; “We did not retire the key,” it says. The attacker went after private keys, Ethereum keystores and seed phrases, and reached a system holding customer XDR integration credentials, though Barracuda found no evidence they were accessed. The account is Barracuda’s own."
+   ],
+   "url": "https://www.bleepingcomputer.com/news/security/barracuda-links-cloud-breach-to-artex-ai-powered-cyberattack/"
+  },
+  {
+   "category": "Incidents",
+   "headline": "Uber says the Fireworks AI breach exposed data on 149,346 of its drivers",
+   "source": "BleepingComputer",
+   "published": "17 November 2026",
+   "body": [
+    "A filing with Maine’s attorney general puts the number of affected drivers at 149,346; Uber’s letters to drivers did not give a total. Exposed data includes names, driver’s licence numbers, dates of birth and addresses. Uber says a service provider told it on 9 October that an unauthorised party had used the provider’s compromised internal credentials to reach Uber data. Notification letters went out on 10 November, and Uber has cut its data connections with the provider."
+   ],
+   "url": "https://www.bleepingcomputer.com/news/security/uber-notifies-drivers-of-data-breach-affecting-nearly-150-000-people/"
+  },
+  {
+   "category": "Models & Releases",
+   "headline": "Microsoft AI launches MAI Code 2 and MAI Code 2 Flash in GitHub Copilot",
+   "source": "Microsoft AI",
+   "published": "17 November 2026",
+   "body": [
+    "Microsoft says MAI Code 2 delivers 98% of GPT-6.1 Sol’s performance at 40% of the cost and 96% of Claude Opus 5.5’s at 5% of the cost, averaged across DeepSWE 1.1, Terminal Bench 2.1, SWE-Atlas and FrontierCode v1.1. Those cost comparisons use a 50% promotional price, and the figures are Microsoft’s own. Both models are available in GitHub Copilot, and Code 2 Flash is in limited-access preview in Microsoft Foundry. Microsoft says Code 2 Flash will come to OpenRouter, Vercel, Kilo and other platforms soon."
+   ],
+   "url": "https://microsoft.ai/news/introducing-mai-code-2-and-mai-code-2-flash/"
+  }
+ ],
+ "movers": {
+  "intro": "Blended 3:1 price per 1M tokens, from our own ingest of OpenRouter published pricing. The window is 17 to 18 November: legs logged since yesterday’s early-morning read. Fifteen models moved across 53 new legs; three cleared every filter.",
+  "columns": [
+   "Model",
+   "Metric",
+   "Change"
+  ],
+  "rows": [
+   {
+    "model": "OpenAI: GPT Astra Latest",
+    "metric": "$20.00 → $16.00 blended",
+    "change": "−20%"
+   },
+   {
+    "model": "Mistral: Mistral Medium 3.1",
+    "metric": "$0.80 → $0.88 blended",
+    "change": "+10%"
+   },
+   {
+    "model": "Mistral: Mistral Medium 3",
+    "metric": "$0.80 → $0.88 blended",
+    "change": "+10%"
+   }
+  ],
+  "link": {
+   "text": "See the full leaderboard",
+   "url": "https://theknowngood.com/leaderboard"
+  }
+ },
+ "skill_up": {
+  "intro": "Three courses tied to today’s stories, each checked this morning. We open every enrolment page and read the pricing and certificate terms before labelling it; anything whose terms we cannot read, we drop. Not endorsements. We accept no payment for placement or coverage, and use no affiliate links.",
+  "items": [
+   {
+    "title": "Developing Secure Software (LFD121)",
+    "details": [
+     "OpenSSF / Linux Foundation",
+     "Online, self-paced, 16–20 hours with quizzes and labs",
+     "Free — listed at $0, digital badge included"
+    ],
+    "description": "Practical secure-development habits, including handling dependencies and the software supply chain: the ground covered by today’s poisoned agent-framework release and the Java4Shell patch cycle.",
+    "url": "https://training.linuxfoundation.org/training/developing-secure-software-lfd121/"
+   },
+   {
+    "title": "Security for Software Development Managers (LFD125)",
+    "details": [
+     "OpenSSF / Linux Foundation",
+     "Online, self-paced, 1–2 hours",
+     "Free — listed at $0, digital badge included"
+    ],
+    "description": "Security concepts for people who run development teams, including identifying vulnerabilities and building proactive measures. Useful as Project Zero and Anthropic shorten the time vendors get to ship fixes.",
+    "url": "https://training.linuxfoundation.org/training/security-for-software-development-managers-lfd125/"
+   },
+   {
+    "title": "OWASP Top Ten Security Threats (SKF100)",
+    "details": [
+     "Linux Foundation",
+     "Online, self-paced, 12 hours",
+     "Free — listed at $0, digital badge included"
+    ],
+    "description": "The OWASP Top 10 web application risks, how they are exploited and how to mitigate them, a grounding in the flaw classes that AI-assisted exploit tooling is now reaching faster.",
+    "url": "https://training.linuxfoundation.org/training/owasp-top-ten-security-threats-skf100/"
+   }
+  ]
+ }
+}

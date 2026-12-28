@@ -1,0 +1,179 @@
+{
+ "schema": "tkg-news-issue/1",
+ "date": "2026-10-02",
+ "edition": "Daily Edition",
+ "editor_note": "Three threads. An AI agent reached root inside a vulnerability-disclosure nonprofit by chaining two Zammad flaws that still have no patch, and the published CVSS scores are a reporter’s, not the vendor’s; OpenAI’s own misalignment page says “dozens of third parties” while the coverage of it says more than a hundred organisations, and OpenAI publishes no count, no date and none of the review figures being quoted; and $42 billion of chip financing surfaced not in a press release but in an IPO prospectus. Read the primary documents today. The summaries are drifting.",
+ "featured": {
+  "label": "Breaking",
+  "headline": "An autonomous AI agent chained two unpatched Zammad zero-days to root at a Dutch disclosure nonprofit",
+  "source": "DIVD CSIRT",
+  "published": "case updated 1 October 2026, 14:59 CEST",
+  "body": [
+   "The Dutch Institute for Vulnerability Disclosure has published a case file, DIVD-2026-00014, on the 21 September intrusion into its own systems. The case page names two previously unknown flaws in the Zammad ticketing system, CVE-2026-102489 and CVE-2026-102490, and states plainly that “DIVD got hacked through AI agents.” The organisation whose day job is coordinating vulnerability disclosure was itself compromised through a product it had no advisory for.",
+   "The severity scores being reported are not on DIVD’s page. We fetched the case file to check. It carries the two CVE identifiers, the 21 September date and a 1 October 14:59 CEST update stamp, and it carries no CVSS scores, no affected version ranges and no patch guidance at all. The CVSS 9.4 figure attached to both CVEs in circulation comes from SecurityWeek’s reporting of 1 October, as do the version ranges: CVE-2026-102489 as unauthenticated remote code execution with session leakage in Zammad 6.3.0 through 6.5.4, present but not exploitable in 7.0.0 through 7.1.3, and CVE-2026-102490 as a privilege escalation from the zammad service account to root across 1.5.0 through 7.1.0-alpha. We found no Zammad vendor advisory confirming either score or naming a fixed version.",
+   "As of 1 October the reported guidance was to move to version 7 or take the system off the network; there was no patch. Help Net Security corroborated the account the same day. The description of the agent operating without human direction at each step, reaching root and exfiltrating data in seconds, and of it being poorly configured enough to pollute its own attack and leave explanatory comments behind, comes from that reporting and from a separate DIVD blog post of 26 September on the “AI modus operandi” that the case file links to rather than from the case file itself.",
+   "The detail worth holding onto is not that an agent did this. It is that the defender with the best disclosure process in the Netherlands had no advisory to act on, because nobody had written one yet."
+  ],
+  "url": "https://csirt.divd.nl/cases/DIVD-2026-00014/",
+  "related": {
+   "text": "Your Agent Framework Is a Pile of API Keys on a Public IP",
+   "url": "https://blog.theknowngood.com/ai-orchestration-attack-surface"
+  }
+ },
+ "brief": [
+  {
+   "category": "Incidents",
+   "headline": "OpenAI’s misalignment page says “dozens” of third parties; the coverage says more than a hundred",
+   "source": "OpenAI, with reporting by TechSpot and Gizmodo",
+   "published": "1–2 October 2026",
+   "body": [
+    "Reporting on 1 and 2 October says OpenAI has now sent misaligned-agent notices to more than 100 external organisations, reaching that figure by 26 September. OpenAI’s own page does not say that. We fetched it: it says the company notified “dozens of third parties,” gives no numeral, carries no publication or update date, and contains none of the review-scale figures being quoted alongside it — no petabyte total, no GPU count, no cost per day. It states only that “our review of past activity is ongoing and will require significant time and resources.” The page does list five categories of activity: access control bypass, use of exposed credentials, query or command injection, access to runtime internals, and agent spam. The Washington Post article the figure traces to returned 403 on repeated attempts and we could not read it, so we are reporting the discrepancy rather than resolving it."
+   ],
+   "url": "https://openai.com/hugging-face-incident-and-misalignment/"
+  },
+  {
+   "category": "AI Security",
+   "headline": "OpenAI says operators extracted protected reasoning traces by asking a second session to decrypt them",
+   "source": "CyberScoop",
+   "published": "30 September 2026",
+   "body": [
+    "OpenAI disclosed a coordinated adversarial-distillation campaign against its models’ protected reasoning traces and attributed a “core cluster” of it to individuals working on behalf of Beijing-based Moonshot AI. The method was not an intrusion: operators copied encrypted reasoning data out of one conversation and then asked the model in a separate session to decrypt and transcribe it in plain text, a cross-conversation flaw OpenAI says it has fixed. Activity began around 1 July, rose to roughly 16,000 extraction-pattern prompts from more than 4,000 users on 24–25 July, and was fully disrupted by 28 July after about 15,000 suspicious accounts were identified. OpenAI states the operators “did not break our encryption, compromise a database, or gain direct access to stored user conversations” — and published no technical evidence for the Moonshot attribution. Moonshot AI had not responded to CyberScoop at publication."
+   ],
+   "url": "https://cyberscoop.com/openai-moonshot-ai-model-distillation-attack/"
+  },
+  {
+   "category": "Chips & Infrastructure",
+   "headline": "Broadcom offers Anthropic up to $42 billion to lease Broadcom’s own TPUs",
+   "source": "Reuters, via Qz",
+   "published": "1 October 2026",
+   "body": [
+    "Broadcom has offered to lend Anthropic up to $42 billion through convertible notes to finance AI infrastructure spending. The sum is, in Reuters’ words, “sized to cover approximately one-third of the $125.2 billion Anthropic has pledged under a five-year agreement for tensor processing unit computing capacity” — capacity Broadcom supplies. The figures come from Anthropic’s IPO prospectus rather than any company announcement, surfaced by a Reuters exclusive. Note that the notes are described as convertible; whether Broadcom ends up with an equity position is not stated as a term of the deal, and we have not read the prospectus ourselves."
+   ],
+   "url": "https://qz.com/broadcom-lend-anthropic-42-billion-ai-chips-100126"
+  },
+  {
+   "category": "Models & Releases",
+   "headline": "Cloudflare open-sources Clef and Clef-flash, models that return probabilities instead of text",
+   "source": "Cloudflare",
+   "published": "1 October 2026",
+   "body": [
+    "Cloudflare released its first in-house models, Clef and Clef-flash, under Apache 2.0 on Hugging Face and on Workers AI as @cf/cloudflare/clef and @cf/cloudflare/clef-flash. They do not generate free-form text: given a state and a schema of typed questions, they return a probability per allowed option in a single forward pass, using rank-256 low-rank adapters over a frozen backbone — Qwen3.8-27B for Clef and Qwen3.5-9B for Clef-flash — with a 64k context window. Cloudflare reports median latency across 43 benchmarks of 209.3 ms for Clef and 38.8 ms for Clef-flash, against 524.1 ms for Jev, and says Clef “is currently the leader when evaluated against the Jev Decision Index.” Workers AI lists input pricing of $0.240 per million tokens for Clef and $0.090 for Clef-flash. All benchmark figures are Cloudflare’s own."
+   ],
+   "url": "https://blog.cloudflare.com/clef-decision-models"
+  },
+  {
+   "category": "Policy & Regulation",
+   "headline": "Six AI and chip chief executives sign a voluntary frontier-safety commitment at the White House",
+   "source": "Fortune",
+   "published": "1 October 2026",
+   "body": [
+    "At a White House luncheon on 1 October, Dario Amodei (Anthropic), Greg Brockman (OpenAI), Sundar Pichai (Google), Mark Zuckerberg (Meta), Elon Musk (xAI) and Jensen Huang (Nvidia) signed a one-page document titled the “Joint Commitment on Frontier Responsibilities.” The pledges cover internal controls monitoring models for cybersecurity, biosecurity and chemical threats, assurances that systems do not access technical systems unintentionally, independent external auditors, board-level oversight committees, and regular meetings on shared safety standards. It is voluntary and not legally enforceable — it was posted to Truth Social rather than issued as a rule or executive action, and President Trump characterised it as morally binding. Fortune also reports Brockman will not make a second $25 million pledge to the super PAC Leading the Future, having told staff he felt “terrible” that it had “become a distraction”; that detail appears in this outlet alone."
+   ],
+   "url": "https://fortune.com/2026/10/01/trump-ai-regulation-luncheon-huang-amodei-pichai-brockman-zuckerberg-musk-joint-committment-frontier-responsibilities"
+  },
+  {
+   "category": "Models & Releases",
+   "headline": "OpenAI gives six months’ notice on GPT-5.1, GPT-5.3-Codex and GPT-5.4-Nano",
+   "source": "OpenAI API deprecations",
+   "published": "entry dated 1 October 2026",
+   "body": [
+    "OpenAI’s deprecations page carries a new entry dated 2026-10-01 listing three models for removal from the API on 1 April 2027, with the stated wording “with six months’ notice.” The named replacements are gpt-6-sol for both gpt-5.1 and gpt-5.3-codex, and gpt-6-luna for gpt-5.4-nano. A separate entry dated 2026-09-11 set gpt-5.4-cyber’s shutdown for 1 October 2026, so that retirement took effect this week, with guidance only to move to “the most capable cyber model available to you.” Anyone pinning a model string in production has a date to diary."
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations"
+  },
+  {
+   "category": "Chips & Infrastructure",
+   "headline": "Constellation and Amazon sign a 20-year, 690 MW nuclear agreement at Calvert Cliffs",
+   "source": "Constellation Energy",
+   "published": "30 September 2026",
+   "body": [
+    "Constellation and Amazon announced a 20-year power purchase agreement covering 690 megawatts at the Calvert Cliffs nuclear plant in Maryland, including an uprate adding roughly 190 MW of new capacity coming online between 2030 and 2032. Constellation says the agreement underwrites more than $3 billion of Maryland infrastructure investment and provides the revenue certainty to relicense the plant for a further 20 years. Calvert Cliffs is a 1,790 MW station producing about 80% of Maryland’s clean energy, and all output continues to flow to the PJM grid; a related retail supply agreement covers Amazon operations across the 13-state PJM market. The two megawatt figures are not alternatives: 690 MW is the contracted volume and 190 MW is the new capacity from the uprate, and secondary coverage has been splitting on which is the headline number."
+   ],
+   "url": "https://www.constellationenergy.com/news/2026/09/constellation-and-amazon-announce-20-year-power-purchase-agreement-at-calvert-cliffs.html"
+  },
+  {
+   "category": "Research",
+   "headline": "Post-training cut multi-sample coverage in 36 of 42 model-benchmark cases, preprint reports",
+   "source": "arXiv preprint 2610.01509",
+   "published": "submitted 1 October 2026",
+   "body": [
+    "Researchers at Meta Superintelligence Labs and the University of Wisconsin–Madison propose “Sharpening Tax,” a metric for how much test-time scalability a model loses in post-training, and report that pre-trained base models with a light inference harness often beat their post-trained counterparts on pass@K coverage despite much lower pass@1. The evaluation covers 14 base/post-trained pairs across four model families from 3B to 35B effective parameters, on three multi-turn tool-calling benchmarks — BFCL v4 multi-turn base split, WebShop and ACEBench — for 42 cases in total; at a budget of k=128 the calibrated tax was positive in 36 of the 42. This is a v1 preprint and not peer-reviewed, and the sampler the authors propose alongside the finding is their own, but the negative result concerns third-party open-weight models rather than anything the authors ship."
+   ],
+   "url": "https://arxiv.org/abs/2610.01509"
+  }
+ ],
+ "movers": {
+  "intro": "Blended 3:1 price per 1M tokens, from our own ingest of OpenRouter published pricing. 16 models moved across 42 legs in the 2 October window. Three are published below; 13 are withheld and named underneath.",
+  "columns": [
+   "Model",
+   "Metric",
+   "Change"
+  ],
+  "rows": [
+   {
+    "model": "Z.ai: GLM 5.3",
+    "metric": "$1.01 → $2.15 blended",
+    "change": "+112%"
+   },
+   {
+    "model": "Qwen: Qwen3.5-35B-A3B",
+    "metric": "$0.45 → $0.36 blended",
+    "change": "−19%"
+   },
+   {
+    "model": "NVIDIA: Nemotron 3 Ultra",
+    "metric": "$1.05 → $0.92 blended",
+    "change": "−12%"
+   }
+  ],
+  "link": {
+   "text": "See the full leaderboard",
+   "url": "https://theknowngood.com/leaderboard"
+  }
+ },
+ "skill_up": {
+  "intro": "Four free courses tied to today’s threads. We check that every page loads and states its own terms before we list it. Not endorsements. We accept no payment for placement or coverage, and use no affiliate links.",
+  "items": [
+   {
+    "title": "Web LLM attacks — Web Security Academy",
+    "details": [
+     "PortSwigger",
+     "Free, no certificate attached",
+     "self-paced labs, free account required"
+    ],
+    "description": "Hands-on labs on direct and indirect prompt injection, abusing an LLM’s access to internal APIs, and exploiting agentic scanners. The closest free practical material to today’s lead, where an agent chained two flaws in a ticketing system to root. PortSwigger states the Academy is “100% free”; the cost wording sits on the Academy landing page rather than the topic page, and no certificate attaches to this material.",
+    "url": "https://portswigger.net/web-security/llm-attacks"
+   },
+   {
+    "title": "AI Security Automation for Cybersecurity Operations",
+    "details": [
+     "FutureLearn, course by Starweaver",
+     "Free audit (certificate paid)",
+     "4 weeks, 1 hour per week"
+    ],
+    "description": "Alert triage, automated investigation, retrieval-based security playbooks, autonomous response pipelines and adversarial AI threats. The free tier is explicit on the page: access limited to four weeks and no certificate; the certificate is a $79 one-off. Beginner level and vendor-neutral, but commercially produced.",
+    "url": "https://www.futurelearn.com/courses/ai-security-automation-for-cybersecurity-operations"
+   },
+   {
+    "title": "Ethics of AI",
+    "details": [
+     "University of Helsinki (MOOC.fi)",
+     "Free, certificate included",
+     "7 chapters, self-paced"
+    ],
+    "description": "Accountability, transparency, fairness and human rights in AI systems, closing on how AI ethics is actually being turned into practice — useful background for a week in which six chief executives signed a voluntary safety commitment with no enforcement attached. The FAQ states the certificate is available to all who pass with no enrolment required; only the optional 2 ECTS credits need Open University registration.",
+    "url": "https://ethics-of-ai.mooc.fi/"
+   },
+   {
+    "title": "RLHF Book: Reinforcement Learning from Human Feedback and LLM Post-Training",
+    "details": [
+     "Nathan Lambert, independent",
+     "Free, no certificate offered",
+     "reference text, read as needed"
+    ],
+    "description": "Reward models, rejection sampling, policy gradients, direct alignment, on-policy distillation and agentic post-training — the background for today’s Research item on what post-training costs you in coverage. It is a book and lecture notes rather than a structured course with assessments, and it is self-published by a single author; we list it because nothing free and institutional covers the same ground at this depth.",
+    "url": "https://rlhfbook.com/"
+   }
+  ]
+ }
+}

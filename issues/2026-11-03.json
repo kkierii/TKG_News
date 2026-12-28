@@ -1,0 +1,142 @@
+{
+ "schema": "tkg-news-issue/1",
+ "date": "2026-11-03",
+ "edition": "Daily Edition",
+ "editor_note": "Three threads today: Anthropic puts its growth and its own safety threshold in an SEC filing, Britain’s cyber agency gives AI-powered ransomware a date, and coding agents reinstall servers their makers abandoned.",
+ "featured": {
+  "label": "Breaking",
+  "headline": "Anthropic’s amended IPO filing reports $17.0 billion in quarterly revenue and a $23.3 billion loss",
+  "source": "Anthropic Form S-1/A (SEC)",
+  "published": "2 November 2026",
+  "body": [
+   "Anthropic filed an amended IPO registration on Monday, reporting $17.0 billion of revenue for the three months to 30 September, up 1,127% year over year, and a net loss of $23.3 billion, of which $21.9 billion was a change in the fair value of convertible notes, derivatives and SAFEs. It lists about $895.4 billion of committed spend, nearly all for compute and infrastructure, with about $447.5 billion due before the end of 2030. The filing says its expectations for future models indicate it “may imminently” meet its Responsible Scaling Policy’s definition of “dramatically accelerated progress attributable to AI”, though no current model has been designated past that threshold. Anthropic has applied to list on the Nasdaq Global Select Market as “ANT”."
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026068676/anthropicpbc-sx1ax1.htm"
+ },
+ "brief": [
+  {
+   "category": "AI Security",
+   "headline": "UK cyber agency says AI-powered malware is highly likely to hit infrastructure in a ransomware attack by 2028",
+   "source": "National Cyber Security Centre",
+   "published": "3 November 2026",
+   "body": [
+    "The NCSC’s State of the Cyber Nation report, published Tuesday, says AI-powered malware is highly likely to be used in a ransomware attack on Britain’s critical national infrastructure by 2028. It says AI adoption by hostile actors is “highly likely” to increase the scale and efficiency of ransomware, social engineering and vulnerability exploitation within the next two years. In a speech launching the report, chief executive Richard Horne is set to say the era of “tech on the cheap” at the expense of security is over. The release cites last week’s funding of £60 million for the first phase of a national Cyber Shield and £70 million for a new National Exposure and Real-Time Vulnerability Centre."
+   ],
+   "url": "https://ncsc.gov.uk/news/cyber-chief-uk-facing-ai-powered-attacks-on-critical-infrastructure-in-two-years"
+  },
+  {
+   "category": "Chips & Infrastructure",
+   "headline": "Drax, Brookfield, Radiant and Qai plan data centres at Drax Power Station worth potentially more than £20bn",
+   "source": "Drax",
+   "published": "3 November 2026",
+   "body": [
+    "Drax is partnering with Brookfield, its AI infrastructure platform Radiant and the Brookfield-Qai AI infrastructure joint venture to build data centre capacity at its North Yorkshire power station, where it says total investment could exceed £20bn. The first phase targets up to 100MW, operational from the first quarter of 2028, and could receive £2.5bn of backing; the second aims for 500MW between 2028 and 2031. The site has 4GW of grid access and 2.6GW of active dispatchable generation. The first phase depends on planning, regulatory and network approvals and on securing a suitable tenant."
+   ],
+   "url": "https://www.drax.com/news/drax-brookfield-and-radiant-announce-20bn-partnership-to-deliver-gw-scale-data-centre-capacity-at-drax-power-station/"
+  },
+  {
+   "category": "AI Security",
+   "headline": "AI coding agents are installing deprecated MCP servers from memory, including one with an RCE flaw",
+   "source": "Glow Labs",
+   "published": "2 November 2026",
+   "body": [
+    "Glow Labs says AI coding agents are setting up Anthropic’s original MCP reference servers, archived in May 2025, because they remember them from training data; in 98% of sessions where an agent installed a deprecated server, that appeared to be the reason. It saw the pattern in Claude Code, Cursor, Codex CLI, Claude Cowork and Claude chat, with models from Anthropic, OpenAI and xAI. It found four high-severity vulnerabilities in the servers, the worst a remote code execution bug in the Puppeteer server reachable by prompt injection; the packages total 17,352,267 npm downloads. No CVEs exist, and the maintainers closed the Puppeteer report as out of scope because the repository is unmaintained."
+   ],
+   "url": "https://www.glow.io/blogs/mcphantom-ai-coding-agents-are-installing-vulnerable-deprecated-mcp-servers-from-training-data"
+  },
+  {
+   "category": "Chips & Infrastructure",
+   "headline": "Oracle files to sell $10 billion of stock alongside a separate $10 billion bond offering",
+   "source": "Oracle prospectus supplement (SEC)",
+   "published": "2 November 2026",
+   "body": [
+    "Oracle filed a preliminary prospectus on Monday for a $10 billion underwritten offering of common stock, running at the same time as a separate $10 billion offering of senior notes. Neither offering is conditioned on the other closing. The filing says proceeds will go to general corporate purposes, which may include capital expenditures, repaying debt, investments or acquisitions, and dividends or buybacks. The price is not yet set; the filing’s illustration uses 76,528,659 shares at $130.67, the last reported sale price on 30 October."
+   ],
+   "url": "https://www.sec.gov/Archives/edgar/data/0001341439/000119312526442729/d181425d424b5.htm"
+  },
+  {
+   "category": "Policy & Regulation",
+   "headline": "Putin orders private Russian data centres to reserve 10% of capacity for the state",
+   "source": "Reuters via The Moscow Times",
+   "published": "2 November 2026",
+   "body": [
+    "President Vladimir Putin signed a decree on Monday requiring Russian owners of non-state data centres to reserve 10% of their capacity to keep the country’s IT infrastructure running, Reuters reports. A government commission set up under the decree can order the reserved capacity released, and operators must provide access within 24 hours. The Digital Development Ministry is to inventory capacity and floor space at private data centres, and the decree allows temporary use of data centres abroad with FSB approval. Reuters notes that facilities run by Yandex and Sberbank were struck by Ukrainian drones in October."
+   ],
+   "url": "https://www.themoscowtimes.com/2026/11/02/putin-orders-private-data-centers-to-set-aside-10-of-capacity-to-support-it-infrastructure-a94159"
+  },
+  {
+   "category": "Models & Releases",
+   "headline": "Anthropic adds message threads to the Messages API so agent loops send only new messages",
+   "source": "Claude Platform release notes",
+   "published": "2 November 2026",
+   "body": [
+    "Anthropic released message threads in beta under the header message-threads-2026-08-12: the API keeps the conversation on the server, so each later request sends only the new messages. Anthropic says this keeps time to first token lower and steadier as conversations grow. A thread expires 5 minutes after its last request and is deleted no more than 1 hour after its last use. It is available on the Claude API, Claude Platform on AWS, Claude Models on Google Cloud and Microsoft Foundry, and is not eligible for zero data retention or HIPAA."
+   ],
+   "url": "https://platform.claude.com/docs/en/build-with-claude/message-threads"
+  },
+  {
+   "category": "Research",
+   "headline": "MIT researchers report GPT-6 Astra can read and edit neural network weights directly",
+   "source": "Takehi, Teoh, Zhang and Khattab (MIT CSAIL)",
+   "published": "2 November 2026",
+   "body": [
+    "Four MIT CSAIL researchers report that GPT-6 Astra, given raw weights as a prompt, can identify what small networks were trained to do and rewrite weights without an optimiser, an approach they call weight-space programming. Editing 131,072 of Qwen3.5-0.8B’s weights (0.016%) to remove a reasoning loop raised MATH-500 from 7.9% to 48.1%, GSM8K from 13.8% to 67.1% and IFEval from 21.0% to 62.3%. A network Astra wrote in one shot scored 517.4 in MinAtar Breakout, against 25.3 for PPO trained for 500 million steps. The results are published as a blog post and the authors describe them as early."
+   ],
+   "url": "https://rikiyat.github.io/blog/weight-space-programming/"
+  }
+ ],
+ "movers": {
+  "intro": "Blended 3:1 price per 1M tokens, from our own ingest of OpenRouter published pricing. The window is 2 to 3 November: legs logged since yesterday’s early-morning read. Fourteen models moved across 48 new legs; one cleared every filter.",
+  "columns": [
+   "Model",
+   "Metric",
+   "Change"
+  ],
+  "rows": [
+   {
+    "model": "DeepSeek: DeepSeek V4.1 Flash 1017",
+    "metric": "$0.15 → $0.10 blended",
+    "change": "−31%"
+   }
+  ],
+  "link": {
+   "text": "See the full leaderboard",
+   "url": "https://theknowngood.com/leaderboard"
+  }
+ },
+ "skill_up": {
+  "intro": "Three courses tied to today’s stories, each checked this morning. We open every enrolment page and read the pricing and certificate terms before labelling it; anything whose terms we cannot read, we drop. Not endorsements. We accept no payment for placement or coverage, and use no affiliate links.",
+  "items": [
+   {
+    "title": "Foundations of AI Security",
+    "details": [
+     "AttackIQ Academy",
+     "Online, self-paced, about 5 hours",
+     "Free — “enroll now for free”, professional certificate in AI Security included"
+    ],
+    "description": "An introduction to securing AI systems by applying MITRE ATLAS, the NIST AI RMF and OWASP’s AI projects to real organisational risk. Background for the NCSC’s warning and for agents that install whatever servers they remember.",
+    "url": "https://academy.attackiq.com/courses/foundations-of-ai-security"
+   },
+   {
+    "title": "Introduction to AI/ML Toolkits with Kubeflow (LFS147)",
+    "details": [
+     "Linux Foundation",
+     "Online, self-paced, 10–12 hours, beginner",
+     "Free — priced at $0 with a digital badge included; 90 days of access"
+    ],
+    "description": "The origins, deployment options, components and common integrations of Kubeflow, the open-source toolkit for running machine learning workflows on Kubernetes. A practical view of the infrastructure that projects like Drax’s are built to host.",
+    "url": "https://training.linuxfoundation.org/training/introduction-to-ai-ml-toolkits-with-kubeflow-lfs147/"
+   },
+   {
+    "title": "LLM Zoomcamp",
+    "details": [
+     "DataTalks.Club",
+     "10 weeks, live cohort or self-paced from GitHub",
+     "Free — all videos, materials and homework free; certificate for cohort participants only, and running the code may cost $1–5 in API credits"
+    ],
+    "description": "A hands-on course on building LLM applications: retrieval-augmented generation, vector search, agents, function calling, evaluation and monitoring, ending in a capstone project. Useful context for API features such as message threads aimed at long agent loops.",
+    "url": "https://github.com/DataTalksClub/llm-zoomcamp"
+   }
+  ]
+ }
+}

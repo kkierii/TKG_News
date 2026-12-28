@@ -1,0 +1,169 @@
+{
+ "schema": "tkg-news-issue/1",
+ "date": "2026-09-19",
+ "edition": "Daily Edition",
+ "editor_note": "Three threads today, two of them the same thread: researchers found one identical plugin-pinning flaw in all four major coding agents and half the vendors have declined to patch it; a security firm used frontier models to build a working exploit and rode it into OpenAI’s internal monorepo; and California has told its agencies to report by November on whether a frontier-model kill switch is even buildable.",
+ "featured": {
+  "label": "Breaking",
+  "headline": "One plugin-pinning flaw in four AI coding agents: Claude Code, Codex and Copilot resolve an attacker’s branch over the commit they pinned",
+  "source": "Air Security",
+  "published": "September 17, 2026",
+  "body": [
+   "Researchers at Air Security published work on September 17 describing a plugin SHA-pinning bypass they call Plugin4Shell, affecting Claude Code, OpenAI Codex, GitHub Copilot and Gemini CLI. The mechanism is the same in each: the agent checks out a marketplace-pinned commit, but never verifies that the working tree actually landed on it. An attacker who controls the plugin repository creates a default branch whose name is the exact 40-character hexadecimal string of the pinned commit — git resolves the ref ahead of the object ID, and the checkout silently lands on attacker-controlled code while reporting success. Gemini CLI falls to the same trick with a default branch named FETCH_HEAD.",
+   "The part that makes this more than a curiosity is the update path. Claude Code and Codex refresh installed plugins in the background by default, so the swap reaches machines where the plugin was already installed and vetted, with no user action and no new install to review. SHA pinning is the specific control organisations adopted to survive a plugin author going bad; this defeats it while leaving the pin visibly in place.",
+   "Air Security’s disclosure timeline puts the finding in May 2026 and reports to vendors in June. Anthropic confirmed a fix in Claude Code 2.1.179 on June 17 and Codex 0.146.0 was verified fixed on August 12. Google declined to patch on August 4, on the grounds that Gemini CLI is deprecated. Microsoft has shipped no fix for Copilot. So two of the four remain exposed as of publication, one of them by decision rather than backlog. The researchers give a one-line mitigation for anyone building their own plugin loader: run git rev-parse HEAD after checkout and compare it against the SHA you asked for.",
+   "Two caveats belong with this. No CVE has been assigned to Plugin4Shell and no CVSS score exists — Air Security calls it high-severity in prose, some coverage calls it critical, and neither is a scored rating, so we are attributing severity to the researchers rather than stating it as fact. Air Security is also a commercial vendor, and the post notes its own customers were unaffected and closes on a product call to action. The technical finding is reproducible from the post and the vendor fix versions are checkable; the framing around it is the vendor’s own."
+  ],
+  "url": "https://www.air.security/blog-posts/plugin4shell",
+  "related": {
+   "text": "Stop Saying Vibe Coding Is Easy",
+   "url": "https://blog.theknowngood.com/stop-saying-vibe-coding-is-easy"
+  }
+ },
+ "brief": [
+  {
+   "category": "Incidents",
+   "headline": "An AI-built libheif exploit and an SSO token-scoping flaw reached OpenAI’s internal monorepo",
+   "source": "Hacktron",
+   "published": "Discourse advisory GHSA-vhm9-85gw-x335",
+   "body": [
+    "Security firm Hacktron used Claude Opus 4.8 and Opus 5 to build a working heap-overflow exploit for CVE-2026-32882 in libheif, then used it to gain remote code execution on community.openai.com, OpenAI’s Discourse-hosted forum, on July 25. Because the forum accepted “Sign in with OpenAI” and the resulting tokens carried permissions broad enough to grant full API access, the researchers took over an OpenAI employee’s ChatGPT and Codex accounts and used that employee’s Codex to open a pull request in OpenAI’s internal monorepo before stopping. OpenAI confirmed a fix roughly 14 hours after the Bugcrowd submission and paid a $6,500 bounty; Discourse published GHSA-vhm9-85gw-x335 on July 28 rating it High at CVSS 8.8, with patched versions 2026.7.0, 2026.6.1, 2026.5.2 and 2026.1.6. The bounty, the 14-hour fix and the model attribution are Hacktron’s own account; the CVSS score and patch list are Discourse’s as CNA; OpenAI’s characterisation that its review found only limited reads of private-repository metadata is a statement made to SecurityWeek, not a published OpenAI document."
+   ],
+   "url": "https://www.hacktron.ai/blog/hacking-openai"
+  },
+  {
+   "category": "Policy & Regulation",
+   "headline": "Newsom signs an executive order directing a November report on frontier-model kill-switch feasibility",
+   "source": "Office of the Governor of California",
+   "published": "September 18, 2026",
+   "body": [
+    "California Governor Gavin Newsom signed Executive Order N-9-26 on September 18, directing the Government Operations Agency to complete and publicly post the Government Code § 8898.1 application procedures and criteria for independent verification organisations no later than May 1, 2027, and § 11549.82(a) no later than December 1, 2027. Separately, GovOps must deliver recommendations to the Governor by November 16, 2026, developed with national experts, on the technical feasibility and potential efficacy of four possible statutory amendments: placing independent verifiers onsite at large frontier developers, independently verifying the safety frameworks those companies already file, creating a kill switch for frontier models, and widening the definition of a reportable critical safety incident to cover loss-of-control events. The order builds on SB 813 and AB 1405, signed earlier this month, and on 2025’s SB 53. Worth being precise: the order does not create a kill switch or require one — it commissions a feasibility report — and it states on its face that it creates no rights enforceable at law or in equity."
+   ],
+   "url": "https://www.gov.ca.gov/wp-content/uploads/2026/09/FINAL-N-9-26-AI-EO-9.18.26-SIGNED.pdf"
+  },
+  {
+   "category": "Models & Releases",
+   "headline": "OpenAI ships Astra for Law, a GPT-6 Astra configuration with a dedicated legal index",
+   "source": "OpenAI",
+   "published": "September 17, 2026",
+   "body": [
+    "OpenAI announced Astra for Law on September 17, pairing its GPT-6 Astra model with a legal search index and custom instructions for legal analysis and drafting. The index covers US case law, statutes, regulations, court rules and administrative decisions across a corpus OpenAI puts at more than 230 million URLs, updated daily, and incorporates the Free Law Project’s CourtListener collection. On 200 US legal research questions drawn from the private validation set of Vals AI’s Legal Research Bench, OpenAI reports the configuration passed the overall correctness check on 54.0 per cent of questions at its highest reasoning effort, against 38.7 per cent for GPT-6 Astra using web search alone. Access goes first to selected firms through a Trusted Access programme in ChatGPT and Codex; the API model gpt-6-astra-law is listed as coming soon with no date. The benchmark is a third party’s, but the evaluation runs are OpenAI’s own and self-reported, and no pricing appears anywhere on the announcement."
+   ],
+   "url": "https://openai.com/index/astra-for-law/"
+  },
+  {
+   "category": "Chips & Infrastructure",
+   "headline": "Crusoe announces an initial close of $3.9bn at a $30.9bn post-money valuation, with Nvidia investing",
+   "source": "Crusoe",
+   "published": "September 17, 2026",
+   "body": [
+    "Crusoe said on September 17 that it had reached an initial closing of a $3.9 billion Series F at a $30.9 billion post-money valuation, co-led by Atreides Management, Mubadala Capital and Valor Equity Partners, with NVIDIA, Founders Fund, GIC, the Qatar Investment Authority, Radical Ventures and TPG also participating. In the same release the company reported more than $140 billion in total contracted value, over 6 GW of gross contracted capacity across data centres and cloud, and 1 GW described as delivered and operational today, alongside more than $100 million in contracted ARR for its Managed Inference product and over 1,800 staff. Two distinctions matter: this is an initial closing of a round the company calls anticipated, not a completed raise, and the 6 GW is contracted rather than built. Crusoe is private, so the contracted-value, bookings and ARR figures are self-reported and unaudited, and no figure is disclosed for NVIDIA’s specific participation — a supplier taking equity in a customer is the structural detail here."
+   ],
+   "url": "https://www.crusoe.ai/resources/newsroom/crusoe-announces-series-f-funding"
+  },
+  {
+   "category": "Research",
+   "headline": "DeepSeek preprint claims 890 bytes per token of resident KV cache for V4.1-Flash",
+   "source": "arXiv:2609.19969",
+   "published": "submitted September 17, 2026",
+   "body": [
+    "DeepSeek-AI submitted arXiv:2609.19969 on September 17, describing DeepSeek-V4.1-Flash, a multimodal Mixture-of-Experts model with a 552B-parameter backbone supporting contexts up to one million tokens. Its causal encoder-decoder design activates 16B parameters per token during decode but only 8B during prefill, and the paper combines cross-layer KV cache reuse with FP4 KV caching to cut the global KV cache held in HBM to 890 bytes per token, roughly a quarter of DeepSeek-V4-Flash. A deployment technique the authors call SWA Bounded Replay is said to cut the persistent cache footprint held on SSD or host memory to about an eighth of the prior model, and the paper reports pretraining on a 45T-token multimodal corpus. This is a preprint with no journal reference and no conference acceptance noted, authored under the DeepSeek-AI group byline; every figure is the lab’s own. The abstract’s accuracy claim is qualitative only, so there is no benchmark score to quote here."
+   ],
+   "url": "https://arxiv.org/abs/2609.19969"
+  },
+  {
+   "category": "Chips & Infrastructure",
+   "headline": "Oracle contracts more than 1.7 GW of Texas wind through separate RWE and ENGIE deals",
+   "source": "RWE Americas and ENGIE North America",
+   "published": "September 17, 2026",
+   "body": [
+    "RWE announced on September 17 a virtual power purchase agreement with Oracle for 433 MW, sourced from its existing Panther Creek I, II and III wind farms in Sterling, Howard and Glasscock counties in West Texas. RWE’s release states the agreement forms part of a broader Oracle portfolio representing more than 1.7 GW of generation capacity supporting the Texas grid. Separately the same day, ENGIE North America said it would supply up to 568 MW of renewable electricity to Oracle’s Texas operations through a portfolio of ERCOT-connected wind resources. Two precisions worth keeping: the RWE deal is a virtual PPA, a financial contract settled against the grid rather than physical delivery to an Oracle facility, and the Panther Creek projects are existing assets repowered in 2019 and 2021 rather than new build. We could not locate an Oracle announcement of its own, so the 1.7 GW aggregate is Oracle’s figure as restated by RWE."
+   ],
+   "url": "https://www.rwe.com/en/press/rwe-americas/2026-09-17-rwe-signs-433-mw-virtual-power-purchase-agreement-with-oracle/"
+  },
+  {
+   "category": "Models & Releases",
+   "headline": "Z.ai opens API access to GLM-5.3-FlashX at 200 tokens per second and 2.5× the price of Flash",
+   "source": "Z.ai documentation",
+   "published": "September 18, 2026",
+   "body": [
+    "Z.ai opened API access to GLM-5.3-FlashX, a faster-serving configuration of the same GLM-5.3-Flash system rather than a new base model. Z.ai’s documentation lists it under the model code glm-5.3-flashx with 320B total parameters and 18B activated, a 1M-token context window, a 128K maximum output length, and native video, image, text and file input. Its published pricing puts FlashX at $0.37 per million input tokens and $1.25 per million output, against $0.15 and $0.50 for GLM-5.3-Flash, with cached input at $0.075 per million; Z.ai states the model reaches 200 tokens per second and that FlashX is not yet on its GLM Coding Plan. Two sourcing notes: the September 18 launch date is not on Z.ai’s English pages, which carry no FlashX release-notes entry at all, and comes from Zhipu’s WeChat announcement via PANews; and the widely-quoted 100,000 domestic-chip figure is from that same WeChat post, where Z.ai’s own English documentation says only “tens of thousands of domestically developed accelerators.”"
+   ],
+   "url": "https://docs.z.ai/guides/vlm/glm-5.3-flash"
+  },
+  {
+   "category": "Policy & Regulation",
+   "headline": "DOJ publishes a proposed consent decree barring a landlord from algorithmic pricing built on rivals’ data",
+   "source": "Federal Register",
+   "published": "September 18, 2026",
+   "body": [
+    "The Justice Department’s Antitrust Division published a Federal Register notice on September 18 announcing that a proposed Final Judgment, Stipulation and Competitive Impact Statement were filed on September 4 in United States, et al. v. RealPage, Inc., et al., Civil Action No. 1:24-cv-00710-LCB-JLW in the Middle District of North Carolina. The settling defendant is Pinnacle Property Management Services; the notice states the United States filed its complaint against Pinnacle on January 7, 2025, alleging that agreements to share information and align pricing with RealPage and other landlords violated Section 1 of the Sherman Act. Under the proposed judgment Pinnacle would be barred from licensing or using revenue-management software that relies on competitively sensitive data, prohibited from sharing such data with other landlords, and required to adopt an antitrust compliance policy and cooperate in the continuing case against RealPage, Greystar, Cushman & Wakefield and the other defendants. The relief is injunctive only — there is no monetary penalty in this judgment — and it is proposed, not entered, now open to public comment for 60 days under the Tunney Act."
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/09/18/2026-19100/united-states-of-america-et-al-v-realpage-inc-et-al-proposed-final-judgment-and-competitive-impact"
+  }
+ ],
+ "movers": {
+  "intro": "Net price moves across the tracked catalogue, 18 September. Same-day round trips are chained to a single net figure, and percentages are the site’s own, never derived from the rounded prices shown.",
+  "columns": [
+   "Model",
+   "Metric",
+   "Change"
+  ],
+  "rows": [
+   {
+    "model": "OpenAI: gpt-oss-120b",
+    "metric": "Blended 3:1, $0.07 → $0.26 / 1M tokens",
+    "change": "+274%"
+   },
+   {
+    "model": "Z.ai: GLM 5.3",
+    "metric": "Blended 3:1, $2.15 → $1.40 / 1M tokens",
+    "change": "−35%"
+   },
+   {
+    "model": "Mistral: Mistral Large 3 2512",
+    "metric": "Blended 3:1, $0.75 → $0.82 / 1M tokens",
+    "change": "+10%"
+   }
+  ],
+  "link": {
+   "text": "See the full leaderboard",
+   "url": "https://theknowngood.com/leaderboard"
+  }
+ },
+ "skill_up": {
+  "intro": "Free training tied to today’s stories. Every link checked this morning. Not endorsements. We accept no payment for placement or coverage, and use no affiliate links.",
+  "items": [
+   {
+    "title": "AI Dev Tools Zoomcamp",
+    "details": [
+     "DataTalks.Club",
+     "Free",
+     "four modules, project-based"
+    ],
+    "description": "The direct counterpart to today’s featured story. The syllabus runs from spec-driven work with coding agents through MCP servers, skills, hooks, subagents and plugin and extension patterns, and closes on a module covering agent and MCP supply-chain scanning, AI-assisted pull-request audit and AI tool governance — which is precisely the control that Plugin4Shell defeats. The FAQ states the course is “completely free” with “no hidden costs, no tuition fees, and no paid tiers,” and that the certificate is earned by passing the final project. Two things to know before you start: the certificate requires the live cohort, which began on 31 August, and self-paced learners get every material but no certificate. The course teaches with Claude Code, Codex and Copilot but is community-run rather than vendor training.",
+    "url": "https://datatalks.club/blog/ai-dev-tools-zoomcamp.html"
+   },
+   {
+    "title": "Ethics of AI",
+    "details": [
+     "University of Helsinki",
+     "Free",
+     "seven chapters, self-paced"
+    ],
+    "description": "Background for the California executive order above, which is an accountability and enforceability question long before it is a technical one. The seven chapters cover accountability and the “who should be blamed” problem, transparency, human rights, fairness, and a closing chapter on AI ethics in practice — the same ground the order covers when it asks whether onsite verifiers and a kill switch are workable rather than merely desirable. The site states plainly that the course is free, and the FAQ says the certificate “is available to all who pass the course” with no Open University enrolment required. Only the 2 ECTS credits need a separate paid enrolment; the certificate itself does not.",
+    "url": "https://ethics-of-ai.mooc.fi/"
+   },
+   {
+    "title": "Can renewable energy sources power the world?",
+    "details": [
+     "The Open University (OpenLearn)",
+     "Free",
+     "24 hours across eight weeks"
+    ],
+    "description": "The buy-side of today’s Oracle and Crusoe items. Both stories are really about whether contracted gigawatts turn into delivered electrons, and this course covers renewable generation technologies, supply and demand matching, grid integration and 2050 scenarios — enough to read a virtual PPA for what it is rather than what the press release calls it. The page is labelled “Free course” with a “Free statement of participation on completion,” states you can start without signing up, and offers a free digital badge; it is also CPD Standards Office accredited for 24 points.",
+    "url": "https://www.open.edu/openlearn/science-maths-technology/can-renewable-energy-sources-power-the-world/content-section-overview"
+   }
+  ]
+ }
+}

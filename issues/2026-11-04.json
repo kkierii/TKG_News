@@ -1,0 +1,152 @@
+{
+ "schema": "tkg-news-issue/1",
+ "date": "2026-11-04",
+ "edition": "Daily Edition",
+ "editor_note": "Three threads today: a fake job interview and a hijacked internal AI tool behind Binance’s $6.43 billion loss, stolen keys running up other people’s AI bills, and Ohio voting down data centres town by town.",
+ "featured": {
+  "label": "Breaking",
+  "headline": "Binance says a fake job interview and an abused internal AI tool led to its $6.43 billion theft",
+  "source": "The Hacker News, citing Binance",
+  "published": "3 November 2026",
+  "body": [
+   "Binance said on Tuesday that the record $6.43 billion theft from the exchange followed a multi-stage campaign in which an attacker posing as a recruiter had a Binance engineer download a malicious interview “assignment” in September. On 20 October the attacker used that engineer’s compromised computer and an internal AI tool to take control of two colleagues’ access, then ran the attack on 29 October between 17:15 and 19:56. Chainalysis ties the method to North Korea-linked fake-interview schemes, which it says caused more than $14.3 million in losses over the past 18 months. Binance says it has rebuilt the affected wallet system in a new environment."
+  ],
+  "url": "https://thehackernews.com/2026/11/binance-reveals-how-fake-job-interviews.html"
+ },
+ "brief": [
+  {
+   "category": "AI Security",
+   "headline": "Google says LLMjacking attackers ran up as much as $1 million in AI cloud charges at some organisations",
+   "source": "Google Threat Intelligence Group",
+   "published": "2 November 2026",
+   "body": [
+    "Google Threat Intelligence Group and Mandiant report that attackers are stealing cloud credentials and model API keys to resell access to large language models, with fraudulent charges above $100,000 in a single day in individual incidents and cumulative charges reaching $1 million at some organisations before access was revoked. One group, UNC6993, hosted a fake application portal that tricked users into handing over session tokens. Another actor exploited CVE-2026-40217, a user ID rebind flaw in LiteLLM’s /key/regenerate endpoint, to turn ordinary virtual keys into PROXY_ADMIN credentials. Google says a routing service called Jet Night, which offers an unlimited plan for about $60 a month, passed nearly $1 million in token costs to one victim."
+   ],
+   "url": "https://cloud.google.com/blog/topics/threat-intelligence/llmjacking-monetizing-compromised-cloud-models"
+  },
+  {
+   "category": "Chips & Infrastructure",
+   "headline": "AMD reports record $13.4 billion quarter as data-centre revenue nearly doubles",
+   "source": "AMD",
+   "published": "3 November 2026",
+   "body": [
+    "AMD reported third-quarter revenue of $13.4 billion, up 45% year over year, with record data-centre revenue of $8.5 billion, up 97%. It credited demand for EPYC processors and the launch of its Instinct MI450 Series GPUs. Non-GAAP earnings per share were $2.09, up 74%, while client and gaming revenue fell 8% to $3.7 billion. AMD guided fourth-quarter revenue to about $17 billion, plus or minus 3%, which would be about 66% growth at the midpoint, as it scales Helios rack systems and “Venice” production."
+   ],
+   "url": "https://ir.amd.com/news-events/press-releases/detail/1303/amd-reports-third-quarter-2026-financial-results"
+  },
+  {
+   "category": "Chips & Infrastructure",
+   "headline": "Nvidia tells cloud partners at least 51% of their services must go to non-Chinese customers, FT reports",
+   "source": "AFP via Malay Mail, citing the Financial Times",
+   "published": "3 November 2026",
+   "body": [
+    "Nvidia has told cloud companies that buy its chips to sell at least 51% of their services to non-Chinese companies, the Financial Times reported, citing five people with knowledge of the matter. The rule applies only to future contracts, not existing ones. Nvidia did not confirm the report. China’s foreign ministry spokeswoman Mao Ning said she was not aware of it."
+   ],
+   "url": "https://www.malaymail.com/news/money/2026/11/03/nvidia-tells-data-centre-partners-to-curb-business-with-chinese-clients-ft-reports/241835"
+  },
+  {
+   "category": "AI Security",
+   "headline": "OpenAI raises bug bounties to as much as $172,000 and brings in Cathedral for a security sprint",
+   "source": "The Decoder; Gizmodo",
+   "published": "3 November 2026",
+   "body": [
+    "OpenAI now pays up to $30,000 for critical vulnerabilities in ChatGPT or Codex and up to $100,000 for exceptional findings, and bonuses can lift the total to about $172,000, The Decoder reports. It is also preparing a security sprint in which the firm Cathedral will work with OpenAI engineers to stress-test its systems; in the previous sprint, 25% of its product engineers hunted for vulnerabilities. Cathedral, founded by former DOGE staff, raised $160 million at a reported $1.4 billion valuation and is best known for breaking into Anthropic’s systems through Anthropic’s bug bounty programme. Anthropic’s Logan Graham said that intrusion took “several days” and did not reach model weights or Claude conversations."
+   ],
+   "url": "https://the-decoder.com/bug-hunters-can-now-earn-up-to-172000-from-openai-as-company-ramps-up-security/"
+  },
+  {
+   "category": "Policy & Regulation",
+   "headline": "At least 14 Ohio municipalities vote for data-centre bans or restrictions",
+   "source": "Fortune",
+   "published": "4 November 2026",
+   "body": [
+    "Voters in 18 Ohio municipalities decided 21 data-centre ballot measures on Tuesday, more than half of the 41 on ballots nationwide, and at least 14 municipalities passed bans or other restrictions, according to unofficial results. In Trenton, a ban passed 80% to 20%; in Perry, more than 87% backed a measure requiring developers who seek tax breaks to give the village financial guarantees. In Wilmington, around 80% of voters rejected rezoning for a data-centre project across four referendums. Ohio already has 125 local data-centre moratoriums."
+   ],
+   "url": "https://fortune.com/2026/11/04/ohio-data-center-ballot-measures-midterm-elections/"
+  },
+  {
+   "category": "Research",
+   "headline": "Anthropic releases FlashProve, which proves a response came from specific model weights",
+   "source": "Anthropic",
+   "published": "2 November 2026",
+   "body": [
+    "Anthropic’s Frontier Red Team, with researchers from EPFL and MIT, published FlashProve, a zkSNARK-based system that proves a response was generated by a committed set of model weights without revealing them. On Llama 4 Maverick, a 400B-parameter mixture-of-experts model, a single H100 produces proofs at around 110 tokens per second, with a proof of about 19 MB per 1,024-token request. Proving takes roughly 70 to 95 times the GPU time of serving, and the proofs cover greedy decoding only. The code, Lean proofs and documentation are released under the Apache 2.0 licence as intermediate research."
+   ],
+   "url": "https://www.anthropic.com/research/provable-inference"
+  },
+  {
+   "category": "Models & Releases",
+   "headline": "Apple opens Siri AI to all developers in the 27.3 betas",
+   "source": "Apple Developer",
+   "published": "3 November 2026",
+   "body": [
+    "Apple released a Siri AI developer preview in the iOS, iPadOS, macOS, watchOS and visionOS 27.3 betas, letting any developer connect their apps’ content and actions to Siri. It supports English, French, Japanese, Korean, Portuguese and Spanish at launch, with more languages to follow, and is currently unavailable in the EU. App Store submissions open in the spring, and Apple says the features will first ship to customers in a few months."
+   ],
+   "url": "https://developer.apple.com/news/?id=gdk2umrf"
+  },
+  {
+   "category": "Research",
+   "headline": "Stanford study finds 44% of 50 widely cited findings about LLMs no longer hold",
+   "source": "Stanford University (Zou Group)",
+   "published": "2 November 2026",
+   "body": [
+    "Stanford researchers retested 50 widely cited findings about large language models on 20 models released between July 2024 and September 2026 from eight developers. They found 44% of the claims have expired, 34% have weakened significantly, 16% persist and 6% have strengthened. Among expired claims with an estimated date, the time from publication to expiry averaged 15.7 months (median 14.7). In one reproduction, GPT-3.5 Turbo fabricated 59% of 210 references, close to the original paper’s 55%."
+   ],
+   "url": "https://zou-group.github.io/llm-claims-shelf-life/"
+  }
+ ],
+ "movers": {
+  "intro": "Blended 3:1 price per 1M tokens, from our own ingest of OpenRouter published pricing. The window is 3 to 4 November: legs logged since yesterday’s early-morning read. Eighteen models moved across 81 new legs; none cleared every filter.",
+  "columns": [
+   "Model",
+   "Metric",
+   "Change"
+  ],
+  "rows": [
+   {
+    "model": "No model cleared the filters today",
+    "metric": "all 18 withheld",
+    "change": "—"
+   }
+  ],
+  "link": {
+   "text": "See the full leaderboard",
+   "url": "https://theknowngood.com/leaderboard"
+  }
+ },
+ "skill_up": {
+  "intro": "Three courses tied to today’s stories, each checked this morning. We open every enrolment page and read the pricing and certificate terms before labelling it; anything whose terms we cannot read, we drop. Not endorsements. We accept no payment for placement or coverage, and use no affiliate links.",
+  "items": [
+   {
+    "title": "Web LLM attacks",
+    "details": [
+     "PortSwigger Web Security Academy",
+     "Online, self-paced, written topic with hands-on labs",
+     "Free — the Academy is “100% free”; no certificate for this topic"
+    ],
+    "description": "Covers prompt injection, attacks on LLM APIs, functions and plugins, indirect prompt injection, insecure output handling and defences, with interactive labs. Background for the attacks on LLM gateways and apps in today’s security items.",
+    "url": "https://portswigger.net/web-security/llm-attacks"
+   },
+   {
+    "title": "AI Agents Course",
+    "details": [
+     "Hugging Face",
+     "Online, self-paced, about 3–4 hours a week per unit",
+     "Free — “the certification process is completely free”"
+    ],
+    "description": "How AI agents work and how to build them, from theory through frameworks to hands-on assignments, with an optional certificate. A grounding in what an internal agent tool can reach, and why access to it matters.",
+    "url": "https://huggingface.co/learn/agents-course"
+   },
+   {
+    "title": "AI Security & Governance Certification",
+    "details": [
+     "Securiti Education",
+     "Online, on-demand, about 2–2.5 hours, 8 modules",
+     "Free — “Take the course — It’s FREE”, certificate upon completion included"
+    ],
+    "description": "Covers AI governance programmes, discovering the models in use, AI risk assessment, controlling data in and out of models, and regulatory compliance. A vendor course, so expect some product framing.",
+    "url": "https://education.securiti.ai/certifications/ai-governance/"
+   }
+  ]
+ }
+}

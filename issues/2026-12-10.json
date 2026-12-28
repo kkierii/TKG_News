@@ -1,0 +1,152 @@
+{
+ "schema": "tkg-news-issue/1",
+ "date": "2026-12-10",
+ "edition": "Daily Edition",
+ "editor_note": "Three threads today: an open-weight model now matches June’s closed frontier on simulated network attacks, at least 17 states pull unemployment portals after what an official calls AI attacks, and Congress tucks Nvidia chip curbs into the defence bill.",
+ "featured": {
+  "label": "Breaking",
+  "headline": "UK AI Security Institute: open-weight Kimi K3.1 Pro performs comparably to Claude Mythos 5 on new cyber ranges",
+  "source": "AI Security Institute",
+  "published": "8 December 2026",
+  "body": [
+   "The UK AI Security Institute says Moonshot’s Kimi K3.1 Pro is the first open-weight model to reach the level of Claude Mythos 5, Anthropic’s June 2026 release, on three new simulated attack networks. On the 23-step Doing Life range, Kimi completed the full attack in 3 of 10 attempts against 2 of 10 for Mythos 5, which ran with Anthropic’s system-level safeguards disabled; neither model completed the harder Zero Energy range in 12 attempts. Kimi refused none of the tasks, and its successful runs cost about $42 each in API fees. AISI cautions that the ranges have no active defenders and that 10 to 12 attempts cannot rule out modest differences between the models."
+  ],
+  "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+ },
+ "brief": [
+  {
+   "category": "Incidents",
+   "headline": "Unemployment systems in at least 17 US states hit by attacks an official calls AI-driven",
+   "source": "Associated Press, via WCVB",
+   "published": "9 December 2026",
+   "body": [
+    "At least 17 states’ unemployment systems were hit over roughly six days and at least seven took their portals offline, a government official not authorised to speak publicly told the Associated Press. The official described spikes in claims filed in the names of dead people and unusual numbers of changes to claimants’ email and banking details, and characterised the incidents as artificial intelligence attacks; how AI was used has not been described. On Wednesday evening AP found sites down in at least nine states, including Kansas, Maryland, New Jersey, Pennsylvania, Texas and Wisconsin, but said it was unclear whether every outage was attack-related. The US Labor Department was told about the attacks at a meeting with states on Wednesday."
+   ],
+   "url": "https://www.wcvb.com/article/cyberattacks-hit-state-unemployment-portals/74657817"
+  },
+  {
+   "category": "Policy & Regulation",
+   "headline": "Final US defence bill text folds in three bills aimed at keeping top Nvidia chips out of China",
+   "source": "South China Morning Post",
+   "published": "9 December 2026",
+   "body": [
+    "The negotiated text of the FY2027 National Defense Authorization Act, released late on 8 December US time, incorporates the AI Overwatch Act, the MATCH Act and the Chip Security Act. According to the SCMP, it seeks to block top-tier Nvidia AI processors from entering China and presses allies to cut off maintenance of chipmaking tools at Chinese foundries. The text goes to the House Rules Committee and then to both chambers for final passage; the House could vote as soon as this week. China’s foreign ministry said Beijing firmly opposed what it called negative China-related provisions."
+   ],
+   "url": "https://www.scmp.com/tech/tech-war/article/3377386/us-congress-weigh-2027-defence-bill-plugging-china-ai-chip-export-loopholes"
+  },
+  {
+   "category": "AI Security",
+   "headline": "F5 says attackers exploited a flaw in its AI Guardrails product alongside a critical BIG-IP bug",
+   "source": "SecurityWeek",
+   "published": "10 December 2026",
+   "body": [
+    "F5 patched 15 vulnerabilities on 9 December and warned that two have been exploited in the wild; CISA has added both to its Known Exploited Vulnerabilities catalog. CVE-2026-144435 (CVSS 8.5) is a server-side request forgery flaw in F5 AI Guardrails and AI Red Team that needs admin access to the web interface and a setting, off by default, that lets workflows request private or local URLs. CVE-2026-145717 (CVSS 9.3), reported by Mandiant, allows unauthenticated remote code execution in BIG-IP Access Policy Manager when a VDI profile is configured. F5’s out-of-band notice is K000164431."
+   ],
+   "url": "https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/"
+  },
+  {
+   "category": "AI Security",
+   "headline": "OpenAI models helped find NemesIIS, a 9.8-rated remote code execution flaw in .NET Framework",
+   "source": "Tenable",
+   "published": "9 December 2026",
+   "body": [
+    "Microsoft fixed CVE-2026-142748 (CVSSv3 9.8), a remote code execution flaw in the .NET Framework behind IIS and ASP.NET on Windows 10, Windows 11 and Windows Server 2016 through 2025, in its 8 December Patch Tuesday release. Searchlight Cyber and OpenAI reported it jointly on 2 December; Searchlight researcher Adam Kues says OpenAI models, including Daybreak, heavily assisted the work but needed substantial guidance. watchTowr reported exploitation attempts in the wild on 9 December, while Microsoft’s advisory lists it as not exploited and it was not in CISA’s KEV catalog as of that date. .NET Core and .NET 5 or later are not affected."
+   ],
+   "url": "https://www.tenable.com/blog/cve-2026-142748-nemesiis-faq-remote-code-execution-in-microsoft-iis-asp-net-framework"
+  },
+  {
+   "category": "AI Security",
+   "headline": "ClickFix campaign installs the OpenCode coding agent to steal browser cookies",
+   "source": "Microsoft Security Blog",
+   "published": "8 December 2026",
+   "body": [
+    "Microsoft says a fake reCAPTCHA posing as a cryptocurrency-prices page tricks Windows users into pasting a PowerShell command into the Run dialog. The script installs a malicious browser extension called “PDF Viewer” (version 1.0.5) and the legitimate OpenCode AI agent with an attacker-written config that allows all actions and auto-approves them, running on free-tier models. In its fallback prompt the agent collects system details and zips and uploads the Chrome and Edge cookie databases. An hourly scheduled task, PDFViewerMaintenance, reinstalls the components, so removing the extension alone does not clean the machine."
+   ],
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/"
+  },
+  {
+   "category": "Policy & Regulation",
+   "headline": "NIST publishes a 2.0 draft of its risk management framework, with comments open to 8 February",
+   "source": "NIST",
+   "published": "9 December 2026",
+   "body": [
+    "NIST released an initial public draft of the Super Intelligence Risk Management Framework 2.0, the successor to its AI Risk Management Framework 1.0. The draft keeps the four core functions and 72 subcategories and is backward-compatible with version 1.0, while adding a focus on agentic and generative systems and aligning the life cycle more closely with the core functions. It also clarifies organisational roles and activities. Comments are open for 60 days, until 8 February 2027, and NIST will hold a webinar on 15 December at 11:30 a.m. EST."
+   ],
+   "url": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks"
+  },
+  {
+   "category": "Research",
+   "headline": "MiniMax open-sources MFlashKV, moving the model memory cache from HBM to SSDs",
+   "source": "Tom’s Hardware",
+   "published": "9 December 2026",
+   "body": [
+    "Chinese lab MiniMax has published MFlashKV, a storage engine that lets GPUs keep the key-value cache on SSDs, which it prices at about $1.25 per GB against about $220 per GB for HBM. In MiniMax’s replay of coding-agent sessions on its M4 model, the SSD setup matched all-HBM throughput at 768 sessions (38.5K against 38.8K tokens a second); at 1,152 sessions all-HBM fell to 2.1K while MFlashKV reached 47.6K, scaling to 53.8K at 1,920 sessions. The Nvidia version needs Hopper-generation GPUs or newer, with a separate build for Huawei’s Ascend 950. All figures are MiniMax’s own, the licence is not stated in the report, and M4 weights are not yet released."
+   ],
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/chinese-ai-lab-open-sources-method-to-offload-ai-memory-bottleneck-from-hbm-to-ssds-minimaxs-mflashkv-allows-company-to-retain-performance-similar-to-hbm-at-176x-lower-cost"
+  }
+ ],
+ "movers": {
+  "intro": "Blended 3:1 price per 1M tokens, from our own ingest of OpenRouter published pricing. The window is 9 to 10 December: legs logged since our last published read on 9 December. Twenty-one models moved across 36 new legs. Three cleared every filter.",
+  "columns": [
+   "Model",
+   "Metric",
+   "Change"
+  ],
+  "rows": [
+   {
+    "model": "NVIDIA: Nemotron 3 Ultra",
+    "metric": "$1.05 → $0.52 blended",
+    "change": "−50%"
+   },
+   {
+    "model": "NVIDIA: Nemotron 3.5 Lightning",
+    "metric": "$0.08 → $0.04 blended",
+    "change": "−49%"
+   },
+   {
+    "model": "Thinking Machines: Inkling",
+    "metric": "$1.76 → $2.20 blended",
+    "change": "+25%"
+   }
+  ],
+  "link": {
+   "text": "See the full leaderboard",
+   "url": "https://theknowngood.com/leaderboard"
+  }
+ },
+ "skill_up": {
+  "intro": "Three courses tied to today’s stories, each checked this morning. We open every enrolment page and read the pricing and certificate terms before labelling it; anything whose terms we cannot read, we drop. Not endorsements. We accept no payment for placement or coverage, and use no affiliate links.",
+  "items": [
+   {
+    "title": "Finding and Fixing Vulnerabilities Using AI (LFD126)",
+    "details": [
+     "Linux Foundation",
+     "Online, self-paced, about 4 hours, 90 days of access",
+     "Free — $0, digital badge included; no certificate"
+    ],
+    "description": "AI-assisted discovery, validation, triage and remediation of software vulnerabilities. The workflow behind AI-assisted finds such as NemesIIS.",
+    "url": "https://training.linuxfoundation.org/training/finding-and-fixing-vulnerabilities-using-ai-lfd126/"
+   },
+   {
+    "title": "Secure AI/ML-Driven Software Development (LFEL1012)",
+    "details": [
+     "Linux Foundation",
+     "Online, self-paced, 60 to 90 minutes, 30 days of access",
+     "Free — $0, digital badge included; no certificate"
+    ],
+    "description": "Using AI coding assistants securely, for developers with a basic grounding in software development. Relevant to the ClickFix campaign that turns a coding agent into a cookie thief.",
+    "url": "https://training.linuxfoundation.org/express-learning/secure-ai-ml-driven-software-development-lfel1012/"
+   },
+   {
+    "title": "Frontier AI Governance",
+    "details": [
+     "BlueDot Impact",
+     "Online cohorts, about 40 hours; apply by 27 December; intensive 4 to 9 January or part-time 4 January to 14 February",
+     "Free — no certificate mentioned"
+    ],
+    "description": "How frontier AI is governed, in six units with live discussions led by a teaching fellow. Background for NIST’s draft framework and the chip curbs in the defence bill.",
+    "url": "https://bluedot.org/courses/ai-governance"
+   }
+  ]
+ }
+}

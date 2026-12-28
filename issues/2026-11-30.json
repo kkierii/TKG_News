@@ -1,0 +1,132 @@
+{
+ "schema": "tkg-news-issue/1",
+ "date": "2026-11-30",
+ "edition": "Daily Edition",
+ "editor_note": "Three threads today: cryptographers brace for an AI codebreaking result nobody has published, Washington argues over whether its chip controls leak, and attackers’ AI tooling keeps turning up on exposed servers.",
+ "featured": {
+  "label": "Breaking",
+  "headline": "Cryptographers form a review group as rumours spread of AI lab cryptography breakthroughs",
+  "source": "CyberScoop",
+  "published": "29 November 2026",
+  "body": [
+   "Twenty-one academic and industry cryptographers have formed the Cryptography Incident Review Group to advise organisations on disclosing and planning for advances in breaking encryption, as rumours spread that frontier AI labs have made major cryptography findings. Steve Weis, who works at Anthropic and announced the group, said it is “an independent review group for cryptography work, not an Anthropic group.” Scott Aaronson wrote on his blog on 27 November that the labs will soon release a breakthrough in theoretical cryptanalysis that “will not lead to imminent danger for any currently deployed cryptosystems.” No lab has confirmed anything, and Coinbase said rumours of a polynomial-time factoring method were not confirmed by public information."
+  ],
+  "url": "https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/"
+ },
+ "brief": [
+  {
+   "category": "Policy & Regulation",
+   "headline": "White House adviser says chip controls must tighten if Nvidia’s newest chips reached China",
+   "source": "Newsmax via Yahoo News",
+   "published": "29 November 2026",
+   "body": [
+    "National Economic Council director Kevin Hassett told CNN’s State of the Union that if the newest chips reached “bad hands,” directly or through data centres, “absolutely that has to be tightened up if that’s true,” adding that such chips “are actually soon going to be outdated.” He denied that Commerce Secretary Lutnick had been slow to blacklist Megaspeed: “It absolutely hasn’t been slow-walked.” Rep. Jim Himes, expected to chair the House Intelligence Committee, called Hassett’s comments “absolute nonsense.” Nvidia chief executive Jensen Huang is due to testify to lawmakers on Tuesday and Thursday."
+   ],
+   "url": "https://www.yahoo.com/news/politics/articles/hassett-us-may-tighter-nvidia-184019772.html"
+  },
+  {
+   "category": "Incidents",
+   "headline": "Exposed ransomware server shows a Rhysida affiliate working with an AI coding agent",
+   "source": "CloudSEK",
+   "published": "29 November 2026",
+   "body": [
+    "CloudSEK says an exposed staging server held a Rhysida affiliate’s working environment: a custom command-and-control framework called Athena, encryptor builds, Russian-language notes, and saved prompts and task files for resuming sessions with the OpenCode AI agent. Victims were in the US, Europe, India, Brazil and Indonesia, and CloudSEK assesses “with high confidence” that this operator is the most likely route into Brazil’s Tribunal de Justiça de Minas Gerais. Its most productive campaign targeted Metabase CVE-2026-72898, a stacked SQL injection flaw, and CloudSEK says “every confirmed foothold came from leaked credentials, default passwords or an unpatched application.” The research does not name the model behind the agent."
+   ],
+   "url": "https://www.cloudsek.com/blog/rhysida-ransomware-ai-assisted-cyberattacks"
+  },
+  {
+   "category": "AI Security",
+   "headline": "Shadowserver counts 3,805 exposed AI attack-tool servers as ThreatBook pulls CyberStrikeAI",
+   "source": "The Hacker News",
+   "published": "30 November 2026",
+   "body": [
+    "ThreatBook, which acquired the open-source CyberStrikeAI tool in late September, is taking the project down; it had more than 1,300 forks and 7,400 stars, and independent forks remain online. ThreatBook has held the copyright to the ARTEX framework since October and plans paid “Pro” versions of both tools for verified enterprises. Shadowserver counted 4,262 exposed instances of these attack tools on 23 November and 3,805 on 29 November, nearly 61% of them ARTEX."
+   ],
+   "url": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html"
+  },
+  {
+   "category": "Policy & Regulation",
+   "headline": "South Korea’s president defends state support for chips after a US Section 301 finding",
+   "source": "The Korea Times",
+   "published": "29 November 2026",
+   "body": [
+    "A Section 301 report from the US Trade Representative found that Korean tax breaks and infrastructure support burden US commerce, citing a planned chip hub as a prime example of “structural overcapacity.” It proposes tariffs that would bring the total rate on Korean goods to 15%, rising to 25% if talks fail. President Lee Jae Myung said on 29 November: “We can’t survive in the global economy unless governments step up.” Korea’s Ministry of Trade, Industry and Resources disputed the overcapacity finding and said it will keep talking with Washington."
+   ],
+   "url": "https://www.koreatimes.co.kr/southkorea/politics/20261129/president-defends-state-backing-for-chip-industry-against-us-tariff-scheme"
+  },
+  {
+   "category": "Research",
+   "headline": "DeepMind’s Koray Kavukcuoglu says AI is now helping build Google’s next models",
+   "source": "Startup Fortune, citing the Financial Times",
+   "published": "30 November 2026",
+   "body": [
+    "Kavukcuoglu, a Google senior vice president, told the Financial Times that AI models are increasingly helping build later AI systems and are behind Google’s recent Gemini gains. Google released Gemini Argon on 13 October and Neon on 18 November. Google has not shown how much of the gain came from AI-run research, and The Next Web reports that its own Argon safety report found “no significant end-to-end acceleration of AI R&D, AI-driven or otherwise.”"
+   ],
+   "url": "https://startupfortune.com/google-deepmind-says-ai-is-speeding-up-gemini-but-hasnt-shown-how-much/"
+  },
+  {
+   "category": "Chips & Infrastructure",
+   "headline": "Belgian inspectors halt Google data-centre work; a Virginia judge halts another",
+   "source": "Fortune",
+   "published": "29 November 2026",
+   "body": [
+    "Inspectors from Wallonia’s regional government ordered about 300 workers off Google’s Farciennes site, saying construction continued after its amended permit was revoked in August over water and drought concerns; regional spokesperson Nicolas Yernaux called it a “major offence.” Google paused “pending additional guidance” and says its original air-cooled permit is still valid; the project is part of a €5 billion commitment to Belgian cloud and AI infrastructure. In Virginia, Judge Michael Doucette ruled on 23 November that Botetourt County supervisors violated the state’s Freedom of Information Act, voiding the county’s actions since June 2025, halting construction and ordering a new hearing before the Google agreement can be revived."
+   ],
+   "url": "https://fortune.com/2026/11/29/google-belgium-data-center-halt-us-europe-ai-policy/"
+  }
+ ],
+ "movers": {
+  "intro": "Blended 3:1 price per 1M tokens, from our own ingest of OpenRouter published pricing. The window is 29 to 30 November: legs logged since our last published read on 29 November. Eight models moved across 24 new legs; none cleared every filter.",
+  "columns": [
+   "Model",
+   "Metric",
+   "Change"
+  ],
+  "rows": [
+   {
+    "model": "No model cleared the filters today",
+    "metric": "all 8 withheld",
+    "change": "—"
+   }
+  ],
+  "link": {
+   "text": "See the full leaderboard",
+   "url": "https://theknowngood.com/leaderboard"
+  }
+ },
+ "skill_up": {
+  "intro": "Three courses tied to today’s stories, each checked this morning. We open every enrolment page and read the pricing and certificate terms before labelling it; anything whose terms we cannot read, we drop. Not endorsements. We accept no payment for placement or coverage, and use no affiliate links.",
+  "items": [
+   {
+    "title": "Introduction to cyber security: stay safe online",
+    "details": [
+     "The Open University (OpenLearn)",
+     "Online, self-paced, 24 hours",
+     "Free — free statement of participation and badge on completion (free sign-up)"
+    ],
+    "description": "An introductory course with a full week on cryptography: encryption keys, public key cryptography and encrypted connections. Useful grounding for following the codebreaking rumours in today’s lead.",
+    "url": "https://www.open.edu/openlearn/digital-computing/introduction-cyber-security-stay-safe-online"
+   },
+   {
+    "title": "SQL injection",
+    "details": [
+     "PortSwigger Web Security Academy",
+     "Online topic with interactive labs, self-paced",
+     "Free — the Academy is “100% free”; no certificate for this topic"
+    ],
+    "description": "How injection flaws work and how to find and fix them, with hands-on labs. The most productive campaign of the Rhysida affiliate CloudSEK exposed targeted a stacked SQL injection flaw in Metabase.",
+    "url": "https://portswigger.net/web-security/sql-injection"
+   },
+   {
+    "title": "MCP Course",
+    "details": [
+     "Hugging Face",
+     "Online, self-paced units, about 3–4 hours a week",
+     "Free — “the certification process is completely free”"
+    ],
+    "description": "How the Model Context Protocol connects AI agents to tools and data, built with Anthropic. Background for today’s stories on attackers putting AI agents and agentic frameworks to work.",
+    "url": "https://huggingface.co/learn/mcp-course"
+   }
+  ]
+ }
+}

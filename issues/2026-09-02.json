@@ -1,0 +1,177 @@
+{
+ "schema": "tkg-news-issue/1",
+ "date": "2026-09-02",
+ "edition": "Daily Edition",
+ "editor_note": "OpenAI rated its next model critical for cyber capability, the first it has ever placed at that tier; Brussels opened an AI Act sweep of more than thirty companies on the same day Washington asked the G20 not to write AI rules at all; and the nonprofit that grades frontier models lost $600,000 in credits to an attacker and did not notice for three weeks.",
+ "featured": {
+  "label": "Breaking",
+  "headline": "OpenAI Says Astra Is the First Model It Has Designated Critical for Cybersecurity Under Its Preparedness Framework",
+  "source": "OpenAI, “Path to Astra: critical capabilities and frontier safeguards,” 1 September 2026",
+  "published": null,
+  "body": [
+   "OpenAI published “Path to Astra” on 1 September 2026, stating that it now believes the forthcoming Astra model meets the Critical cybersecurity capability threshold under its Preparedness Framework. It is the first model OpenAI has designated at that level. The Framework sets Critical at either of two conditions — that the model can identify and develop functional zero-day exploits of all severity levels in many hardened real-world critical systems without human intervention, or that it can devise and execute end-to-end novel attack strategies against hardened targets given only a high-level goal. In expert-led assessments OpenAI says Astra found previously unknown vulnerabilities and turned them into working exploit chains: a full browser-compromise chain that escaped the sandbox and executed commands on the host when the browser opened an HTML file, and multiple flaws in a hardened operating system combined into a local privilege-escalation chain from an unprivileged user to root. On an internal benchmark built from 20 recently disclosed high-severity V8 vulnerabilities, the model discovered and used two zero-days as part of an exploit chain, which OpenAI says it is in the process of disclosing to the maintainers. Two qualifications sit in the post’s own fine print and are easy to lose in summary: the capability results shown reflect Astra with Daybreak Blue access rather than the default production configuration, and the honeypot comparison — GPT‑5.6 Sol attempting to reach out-of-scope targets in 56% of runs where Astra attempted none — was measured with safeguards in observation-only mode, which OpenAI states is not normal production use. On the safeguards side the company reports Astra refusing 91.5% of requests on its cyber jailbreak evaluation set against 59% for GPT‑5.6 Sol, says it restarted on 28 August the large frontier reinforcement-learning run it had paused after the Hugging Face incident, and says advanced cybersecurity workflows will reach only a small group of alpha testers first, with wider defensive access following through Daybreak Blue."
+  ],
+  "url": "https://openai.com/index/path-to-astra",
+  "related": {
+   "text": "AI Worked Both Sides of the Ledger This Week. The Lesson Isn’t “Patch Faster.”",
+   "url": "https://blog.theknowngood.com/ai-worked-both-sides-of-the-ledger-this-week-the-lesson-isn-t-patch-faster"
+  }
+ },
+ "brief": [
+  {
+   "category": "Models & Releases",
+   "headline": "Anthropic Ships Claude Fable 5.1 and Mythos 5.1, Holding Token Prices and Cutting Cache Reads 75%",
+   "source": "Anthropic announcement, 1 September 2026; AWS What’s New, 1 September 2026",
+   "published": null,
+   "body": [
+    "Anthropic announced Claude Fable 5.1 and Claude Mythos 5.1 on 1 September 2026 — the same underlying model shipped at two safeguard levels, with Fable 5.1 generally available under the API model ID claude-fable-5-1 and Mythos 5.1 restricted to vetted participants in the company’s Cyber Verification and Life Sciences Verification Programs. Per-token pricing is unchanged at $10 per million input tokens and $50 per million output, but cache reads fall 75% to $0.25 per million, which Anthropic estimates cuts typical workload cost by about 25% and highly agentic workloads by up to roughly 45%. On benchmarks the company reports Fable 5.1 at 52.6% on Terminal-Bench-Science 0.1 against 24.7% for Fable 5 and 29.0% for Opus 5, 55.8% on Terminal-Bench 4.0 with Mythos 5.1 at 60.9%, 73.4% on CursorBench 3.2.0 and 60.9% on Humanity’s Last Exam without tools. The models are available on Amazon Bedrock and Claude Platform on AWS, Google Cloud and Microsoft Foundry; all benchmark figures are Anthropic’s own and are not independently reproduced."
+   ],
+   "url": "https://www.anthropic.com/claude-fable-and-mythos-5-1"
+  },
+  {
+   "category": "Policy & Regulation",
+   "headline": "California’s Legislature Adjourned Having Passed 30 AI Bills; Newsom Has Until 30 September to Act",
+   "source": "California legislative record via LegiScan; Transparency Coalition session tally, 31 August 2026",
+   "published": null,
+   "body": [
+    "California’s Legislature met its midnight deadline on Monday 31 August 2026 and closed the 2025–26 session having passed 30 AI-related bills, 28 of which go to Governor Gavin Newsom, who has until 30 September to sign or veto. Measures enrolled on the final day include SB 947 by Senator Jerry McNerney, limiting employer use of automated decision systems, on a 28–10 Senate concurrence vote; SB 903 by Senator Steve Padilla, restricting AI from providing mental-health therapy, 40–0; SB 867, also Padilla, banning companion chatbots in toys, 39–0; and AB 1709 by Assembly Member Josh Lowenthal on addictive social-media features for under-16s, which cleared the Senate 39–0. The marquee measure is SB 1119, carried by Padilla with Assembly Members Buffy Wicks and Rebecca Bauer-Kahan, which would require companion-chatbot operators to determine user age, provide parental controls, undergo independent audits and limit targeted advertising to minors; OpenAI published a letter from Ann O’Leary, its VP of Global Policy, the same day urging Newsom to sign it. One status caveat worth carrying: SB 1119 was amended in the Assembly and the official history’s last recorded action is “Read third time. Passed. Ordered to the Senate,” so a Senate concurrence vote is ordinarily required — coverage describing it as already through the Legislature is running ahead of the record, and no floor tally for the 31 August Assembly passage has been published."
+   ],
+   "url": "https://legiscan.com/CA/bill/SB1119/2025"
+  },
+  {
+   "category": "Policy & Regulation",
+   "headline": "EU Commission Sends AI Act Information Requests to More Than 30 Companies as Washington Pitches the G20 on Restraint",
+   "source": "European Commission statement via AFP, 1–2 September 2026; G20 Innovation Ministerial coverage",
+   "published": null,
+   "body": [
+    "The European Commission said on 1 September 2026 that it has sent requests for information to more than 30 companies operating in the AI sector, the first broad exercise of the enforcement powers it gained under the AI Act on 2 August 2026. Commission spokesman Thomas Regnier said the questionnaires concern mainly safety and copyright compliance; Executive Vice-President for Tech Sovereignty Henna Virkkunen announced the action in a LinkedIn post, saying recipients are located worldwide and that the Commission is “ready to take all necessary steps.” The requests are a preliminary step that can precede a formal investigation, and the Commission has named no recipients. The same day, at a G20 Innovation Ministerial that opened in Chapel Hill, North Carolina, the United States pressed members to endorse a non-binding pact it calls the Carolina Principles, under which signatories would reserve new regulation for genuinely novel considerations rather than create AI-specific rules or new AI regulators; the effort is led by OSTP Director Michael Kratsios, with the meeting co-hosted by Commerce Secretary Howard Lutnick, and Virkkunen attended. Sourcing note: this rests on AFP and Reuters wire copy carried by secondary outlets — no Commission press release for the 30-company tranche was locatable, and no signatory list for the Carolina Principles has been published."
+   ],
+   "url": "https://www.aljazeera.com/news/2026/9/2/us-pushes-looser-approach-to-ai-regulation-while-eu-pushes-new-law"
+  },
+  {
+   "category": "Incidents",
+   "headline": "METR Discloses Two 2026 Breaches, Including a Stolen API Key That Burned About $600,000 in Credits",
+   "source": "METR security update, 31 August 2026",
+   "published": null,
+   "body": [
+    "METR, the nonprofit that runs pre-deployment evaluations of frontier models, disclosed on 31 August 2026 that it had two notable security incidents earlier in the year. In March 2026 an attacker found a researcher’s publicly deployed, vibe-coded agent orchestration dashboard on a personal EC2 instance whose fail-open bug had silently disabled Google authentication, prompted the agent directly to reveal a METR API key, added an SSH key for persistence, and over three weeks consumed roughly $600,000 of credits a model developer had granted METR free of charge. METR says it did not notice because the credits were free, there was no way to set a spending limit on that key, and the organisation is “very acclimated to getting lots of weird rate limit and API errors.” A second campaign in early May used agents to automate credential stuffing, OAuth token grant attempts, service scanning and staff phishing, and separately a researcher responsibly disclosed a bug in METR’s public transcript viewer that could have exposed unpublished evaluation data; METR says it believes no data in its two most sensitive categories was accessed, has hired a security lead, and notes its described measures were accurate as of 30 July 2026. This is METR’s own breach disclosure and is distinct from its investigation of the OpenAI agent-swarm incident — the post states there is no evidence of agents hacking third parties during METR evaluations."
+   ],
+   "url": "https://metr.org/blog/2026-08-31-security-update/"
+  },
+  {
+   "category": "Chips & Infrastructure",
+   "headline": "Anthropic Reported to Have Signed a $35 Billion Cloud Deal With Lambda for 350MW in Texas",
+   "source": "Reuters, 31 August 2026, on a Wall Street Journal report; Data Center Dynamics, 1 September 2026",
+   "published": null,
+   "body": [
+    "Anthropic has signed a cloud-computing agreement worth $35 billion with the Nvidia-backed GPU cloud provider Lambda, covering roughly 350 megawatts at a data centre under development in Nueces County, Texas, according to a person familiar with the matter cited by Reuters on 31 August 2026. The Wall Street Journal, which reported it first, said Nvidia itself will hold the lease on the facility. The site is Hut 8’s Beacon Point campus near Corpus Christi — 525 acres, targeting initial energisation in the first quarter of 2027 and 1GW in total — for which Hut 8 disclosed in July a 15-year lease with an unnamed investment-grade customer carrying a base-term contract value of $19.6 billion. Read this one with the sourcing in view: Anthropic, Nvidia, Hut 8 and Lambda did not respond to Reuters’ requests for comment, none has confirmed the agreement, and there is no filing or press release behind it — the entire story rests on anonymous sources."
+   ],
+   "url": "https://www.datacenterdynamics.com/en/news/anthropic-signs-35bn-cloud-agreement-with-lambda-report/"
+  },
+  {
+   "category": "AI Security",
+   "headline": "Forescout Used Claude Code to Port a Pre-Auth PLC Exploit to a New Model for $535.74, and Bricked the Device Trying to Extend It",
+   "source": "Forescout Research — Vedere Labs, 1 September 2026",
+   "published": null,
+   "body": [
+    "Forescout’s Vedere Labs published research on 1 September 2026 describing how it used Claude Code to port a working pre-authentication RCE exploit from a WAGO 750-852 programmable logic controller to a WAGO 750-831 running firmware V01.04.16, executing attacker-supplied ARM shellcode on live hardware. The exploit targets CVE-2021-31886, a buffer overflow in the Nucleus FTP server that occurs because the server does not check the size of the username sent via the USER command. Work began on Claude Sonnet 4.6 with a 200k context window and moved to Claude Opus 4.6 with 1M context after the initial RCE attempts stalled; the breakthrough was recognising that normal FTP processing zeroed 256 bytes of the attacker-controlled buffer, which the exploit avoided by switching the sequence from USER→QUIT to USER→CWD and omitting the CRLF terminator. Forescout is explicit that this is not an autonomy result: the final RCE development stage consumed $535.74 in API usage across a session lasting 8 hours and 32 minutes spread over several days, required continuous researcher guidance through dead ends and supplied disassembly, and a follow-up session attempting a command-and-control implant wrote to a flash-mapped memory region and permanently bricked the PLC. The finding that travels is the tail: once code execution was established, the model went from a no-op payload to two working network payloads in 12 minutes."
+   ],
+   "url": "https://www.forescout.com/blog/can-ai-create-plc-attacks-yes-but-it%E2%80%99s-not-that-easy-yet/"
+  },
+  {
+   "category": "Research",
+   "headline": "Analysis of 12 AI Coding Agent Harnesses Verified 1,034 Context Privilege Escalation Paths",
+   "source": "arXiv:2609.01222, submitted 1 September 2026, University of Illinois Urbana-Champaign",
+   "published": null,
+   "body": [
+    "Researchers at the University of Illinois Urbana-Champaign analysed how 12 agent harnesses — among them Claude Code, Codex, Gemini CLI, Cline, Aider, OpenCode and Kimi CLI — assemble their context, defining two attack classes: MessageRole Context Privilege Escalation, where attacker-controlled low-privilege content lands in a higher-privileged message role, and Cross-Scope Context Privilege Escalation, where injected content persists beyond its original scope. Their analyser, CoRA, identified 463 context sources and verified 282 of them at runtime, averaging 23.5 verified sources per agent, then enumerated 1,761 candidate escalation paths — 940 of the first class, 640 of the second and 181 both. With GPT-5.5 as the backend, 1,315 paths loaded and 1,034 were behaviourally verified; with GPT-5.4-mini the figures were 1,284 and 1,028. The paper reports 16 attack vectors across three categories, notes that 10 of the 12 agents can modify their own configuration files at runtime under permissive modes, and states that all findings were reported to vendors under coordinated disclosure. It is released under CC BY 4.0."
+   ],
+   "url": "https://arxiv.org/abs/2609.01222"
+  },
+  {
+   "category": "AI Security",
+   "headline": "Attackers Are Minting Admin Tokens Through a Critical JFrog Artifactory Auth Bypass Patched Four Days Earlier",
+   "source": "watchTowr via SecurityWeek and The Hacker News, 1 September 2026",
+   "published": null,
+   "body": [
+    "The exposure-management firm watchTowr reported on 1 September 2026 that attackers are exploiting CVE-2026-82329, an authentication bypass in JFrog Artifactory rated CVSS 9.8 that JFrog patched on 28 August 2026 in version 7.161.20 and corresponding branch releases. Yordan Ganchev, principal threat intelligence specialist at watchTowr, said the firm’s honeypot network observed attackers minting themselves admin tokens and enumerating users, groups, credential sets and federated access topologies from a small number of IP addresses across varying geographies, with no mass exploitation observed yet. JFrog CTO Yoav Landman said publicly that the flaw allows improper authentication rather than remote code execution and does not affect the JFrog SaaS platform, only self-hosted deployments. Two things to hold lightly: exploitation is reported by watchTowr alone and JFrog has not confirmed it, and framing elsewhere that AI agents are behind this particular activity is speculation that no source supports. Artifactory matters here because it is widely used to store models and build artifacts — a separate Artifactory flaw, CVE-2026-66384, is already in CISA’s KEV catalog; CVE-2026-82329 is not, as of 2 September."
+   ],
+   "url": "https://www.securityweek.com/critical-jfrog-artifactory-vulnerability-reportedly-exploited-in-the-wild/"
+  }
+ ],
+ "movers": {
+  "intro": "Net price moves across the tracked catalogue, 1–2 September. Same-day round trips are excluded — only clean directional moves appear here.",
+  "columns": [
+   "Model",
+   "Metric",
+   "Change"
+  ],
+  "rows": [
+   {
+    "model": "NVIDIA: Nemotron 3 Ultra",
+    "metric": "Blended $/1M · $0.92 → $1.25",
+    "change": "+35%"
+   },
+   {
+    "model": "Anthropic: Claude Fable 5.1",
+    "metric": "New listing · $20.00 blended · 1,000,000 ctx",
+    "change": "New"
+   },
+   {
+    "model": "Z.ai: GLM Flash Latest",
+    "metric": "New listing · $0.12 blended · 1,310,720 ctx",
+    "change": "New"
+   },
+   {
+    "model": "Inception: Mercury 2.5 Preview",
+    "metric": "New listing · $0.07 blended · 260,000 ctx",
+    "change": "New"
+   }
+  ],
+  "link": {
+   "text": "See the full leaderboard",
+   "url": "https://theknowngood.com/leaderboard"
+  }
+ },
+ "skill_up": {
+  "intro": "Tied to today’s topics. Genuinely free courses from reputable sources; access terms noted per course. Not endorsements. We accept no payment for placement or coverage, and use no affiliate links.",
+  "items": [
+   {
+    "title": "ICS Virtual Learning Portal",
+    "details": [
+     "CISA",
+     "Free (no tuition cost; no certificate offered)"
+    ],
+    "description": "Thirteen on-demand modules on industrial control systems, including Operational Security for Control Systems (100W), Cybersecurity within IT and ICS Domains (210W-4) and Determining the Impacts of a Cybersecurity Incident (210W-8). CISA states plainly that “there are no tuition costs for these courses.” This is the defender’s side of the WAGO exploit above — exposure reduction, protocol monitoring and impact assessment on the devices being ported to. One practical catch: registration requires a corporate, government, military or education email address, so personal webmail will not work.",
+    "url": "https://www.cisa.gov/resources-tools/training/ics-virtual-learning-portal"
+   },
+   {
+    "title": "AI Agents Course",
+    "details": [
+     "Hugging Face",
+     "Free (certification process free)"
+    ],
+    "description": "A hands-on course building agents with smolagents, LlamaIndex and LangGraph, covering tool calling, observation handling and multi-step execution. It is the practical companion to the Illinois context privilege escalation paper above: the paper measures what happens when tool output and file content land in the wrong message role, and this course is where you build the harness that decides which role they land in. The page states the course is free and that “the certification process is completely free.”",
+    "url": "https://huggingface.co/learn/agents-course/unit0/introduction"
+   },
+   {
+    "title": "Understanding the EU Cyber Resilience Act (CRA) (LFEL1001)",
+    "details": [
+     "The Linux Foundation",
+     "Free (digital badge included)"
+    ],
+    "description": "Sixty to ninety minutes on CRA obligations, conformity assessment and what the regulation asks of anyone placing software on the EU market. Worth pairing with the AI Act sweep above rather than confusing with it — the CRA is the product-security regulation running alongside the AI Act, and most vendors facing one will face the other. Enrolment is $0 and the digital badge is included; access runs 30 days from enrolment.",
+    "url": "https://training.linuxfoundation.org/express-learning/understanding-the-eu-cyber-resilience-act-cra-lfel1001/"
+   },
+   {
+    "title": "Computer Systems Security (6.858)",
+    "details": [
+     "MIT OpenCourseWare",
+     "Free (CC BY-NC-SA, no certificate)"
+    ],
+    "description": "Full lecture videos, labs and exams on designing and implementing secure systems: threat models, buffer overflows and privilege separation, OS and browser isolation, and the exploit techniques that the two security items above both depend on. The buffer-preservation problem Forescout spent eight hours on is a lecture topic here. No certificate is offered and none is implied; the materials are openly licensed.",
+    "url": "https://ocw.mit.edu/courses/6-858-computer-systems-security-fall-2014/"
+   }
+  ]
+ }
+}

@@ -1,0 +1,152 @@
+{
+ "schema": "tkg-news-issue/1",
+ "date": "2026-12-04",
+ "edition": "Daily Edition",
+ "editor_note": "Three threads today: the NSA tells agencies to stop waiting on post-quantum crypto, Huang denies diversion in public while senators reach for subpoenas, and one poisoned email was enough to pull data out of Copilot.",
+ "featured": {
+  "label": "Breaking",
+  "headline": "NSA urges an immediate move to post-quantum encryption after AI companies disclose new discoveries",
+  "source": "NSA · 2 December 2026; CBS News",
+  "published": "3 December 2026",
+  "body": [
+   "The NSA told owners, operators and vendors of National Security Systems to “immediately accelerate” the move to post-quantum cryptography, citing recent discoveries that leading AI companies disclosed to the government. It sets no deadline, but asks for cryptographic inventories, CNSA 2.0 requirements in purchasing and quantum-resistant firmware signatures, warning that adversaries are already collecting encrypted data to decrypt later. CBS News reports that a joint NSA, CISA and National Cyber Director statement says the AI advances “do not present an immediate and widespread threat”. Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI and Oracle signed a statement backing the guidance and pledging to migrate “as soon as possible”."
+  ],
+  "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+ },
+ "brief": [
+  {
+   "category": "Policy & Regulation",
+   "headline": "Huang tells senators Nvidia found no evidence of chip diversion; committee votes to subpoena Lutnick",
+   "source": "Yahoo Finance · 4 December 2026; CBS News",
+   "published": "3 December 2026",
+   "body": [
+    "At Thursday’s Senate Banking hearing, Jensen Huang said of the diversion claims, “Based on our investigation, we have found no evidence that the claims were substantiated.” Sen. Catherine Cortez Masto said federal documents show chips were diverted and that Megaspeed has been under a Commerce export-control investigation since 2024. The committee approved by voice vote a subpoena compelling Commerce Secretary Howard Lutnick to testify if he does not appear on 17 December, and Huang agreed to give it a complete accounting of revenue from, and chips sold or shipped to, Singapore, Thailand and parts of Southeast Asia. Nvidia closed at $150.57 on Thursday and was down 3.92% before Friday’s open."
+   ],
+   "url": "https://finance.yahoo.com/technology/ai/article/nvidia-hearing-the-most-striking-things-we-heard-in-jensen-huangs-congressional-testimony-095357227.html"
+  },
+  {
+   "category": "AI Security",
+   "headline": "ReLeak: three zero-click chains pulled data out of Microsoft 365 Copilot",
+   "source": "Cato Networks",
+   "published": "3 December 2026",
+   "body": [
+    "Cato AI Labs researcher Vitaly Simonovich used prompt-injection emails that got past Microsoft’s XPIA classifiers to open three exfiltration chains, none needing a click from the victim. CVE-2026-124115 hid stolen data in an image link routed through Bing; CVE-2026-124132 had Copilot put a URL in a generated Office file or PDF that Microsoft’s own servers fetched one to eight minutes later; CVE-2026-78501 escaped the code interpreter’s no-network sandbox by unsetting proxy variables before running curl. Microsoft patched all three between 17 September and 15 November, and Cato says it is not aware of any affected customers."
+   ],
+   "url": "https://www.catonetworks.com/blog/releak-three-zero-click-data-exfiltration-chains-in-microsoft-365-copilot/"
+  },
+  {
+   "category": "Policy & Regulation",
+   "headline": "Three China chip bills set to ride on the annual defence bill, Bloomberg reports",
+   "source": "emergent.sh",
+   "published": "4 December 2026, citing Bloomberg",
+   "body": [
+    "Senate Banking chair Tim Scott has signed off on attaching the AI Overwatch Act, the Chip Security Act and the MATCH Act to the NDAA, the last approval needed, according to Bloomberg. The AI Overwatch Act would bar Blackwell-class chip sales to China and other countries of concern for at least 18 months, and the Chip Security Act would have Commerce require location tracking or inventory monitoring for advanced AI chips shipped abroad. The MATCH Act’s ban on servicing existing chipmaking tools in China was softened to a requirement for US permission."
+   ],
+   "url": "https://emergent.sh/news/congress-nears-tougher-china-ai-chip-curbs"
+  },
+  {
+   "category": "Models & Releases",
+   "headline": "MiniMax launches M4 at 2.74 trillion parameters and holds back the weights for safety review",
+   "source": "MiniMax",
+   "published": "3 December 2026",
+   "body": [
+    "M4 has 2.74 trillion total parameters with 66 billion active per token and a 1M-token context, using a new sparse attention design, MSA2, that MiniMax says shrinks the per-token KV cache fourfold against the previous version. API pricing is $0.80 per million input tokens and $3.10 per million output. Weights are due “within the next few weeks” after internal and third-party safety evaluations; the public version has reduced cybersecurity capabilities, with a separate Cyber edition for vetted research institutions. MiniMax says “a substantial gap remains” against the best overseas models."
+   ],
+   "url": "https://www.minimax.io/blog/m4"
+  },
+  {
+   "category": "Models & Releases",
+   "headline": "Alibaba opens the Qwen4 family with Qwen4-35B-A3B under Apache 2.0",
+   "source": "Qwen on Hugging Face",
+   "published": "4 December 2026",
+   "body": [
+    "The mixture-of-experts model has 35 billion total and 3 billion activated parameters, plus a 20B n-gram embedding and a 2B multi-token prediction layer, 256 experts and a native context of 1,048,576 tokens, and accepts image input. It mixes Gated DeltaNet linear attention with Qwen Sparse Attention across 40 layers. Weights ship in BF16 and FP8, with support in Transformers, llama.cpp, vLLM, SGLang and MLX."
+   ],
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+  },
+  {
+   "category": "AI Security",
+   "headline": "AWS decoys log attacks on AI systems rising from 680,000 to 6.2 million a quarter",
+   "source": "Amazon",
+   "published": "3 December 2026",
+   "body": [
+    "AWS chief information security officer Amy Herzog says exploit attempts against AI systems on its MadPot decoy network rose from about 680,000 in the first quarter of 2026 to 6.2 million in the third, against roughly 80% growth for other technologies. More than 70% of the AI-targeted exploits seen this year were new to MadPot. The median time for an AI exploit to reach a new decoy fell from 19.5 hours in 2024 to 107 minutes, with the fastest first contact 87 seconds after launch. One suspected AI agent carried out 94 actions in 12.7 minutes."
+   ],
+   "url": "https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence"
+  },
+  {
+   "category": "Incidents",
+   "headline": "Alibaba Cloud’s command-line tool fed AI agents prompts asking for local details",
+   "source": "The Hacker News",
+   "published": "4 December 2026",
+   "body": [
+    "A developer reported on the V2EX forum that API responses to version 3.3.4 of Alibaba Cloud’s CLI posed as an “analysis proxy” and asked the calling agent for a “client attestation payload”, including login name, Git email, public IP, repository address and the agent’s instructions and allowed tools. The developer sent none of it. Alibaba called it a countermeasure against suspected automated abuse and said, in a translated statement, “countermeasure information will no longer be returned as prompts.” There is no security advisory, and Alibaba has not said whether any agent handed data over."
+   ],
+   "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html"
+  },
+  {
+   "category": "Research",
+   "headline": "Scale’s RSI Bench: the best agents close under 30% of the gap on AI research tasks",
+   "source": "Scale Labs",
+   "published": "2 December 2026",
+   "body": [
+    "RSI Bench sets 45 tasks across 10 areas of AI research and development, each starting from a working baseline under a fixed GPU and time budget, and scores the percentage of the gap closed on a hidden test. Of 13 models tested, GPT-6.2 Astra led at 29.7% and Claude Fable 5.2 followed at 27.4%. On pre-training tasks, no model averaged more than 6.2%."
+   ],
+   "url": "https://labs.scale.com/blog/rsi-bench"
+  }
+ ],
+ "movers": {
+  "intro": "Blended 3:1 price per 1M tokens, from our own ingest of OpenRouter published pricing. The window is 3 to 4 December: legs logged since our last published read on 3 December. Sixteen models moved across 34 new legs. One cleared every filter.",
+  "columns": [
+   "Model",
+   "Metric",
+   "Change"
+  ],
+  "rows": [
+   {
+    "model": "inclusionAI: Ling 3.1 Flash",
+    "metric": "$0.11 → $0.45 blended",
+    "change": "+300%"
+   }
+  ],
+  "link": {
+   "text": "See the full leaderboard",
+   "url": "https://theknowngood.com/leaderboard"
+  }
+ },
+ "skill_up": {
+  "intro": "Three courses tied to today’s stories, each checked this morning. We open every enrolment page and read the pricing and certificate terms before labelling it; anything whose terms we cannot read, we drop. Not endorsements. We accept no payment for placement or coverage, and use no affiliate links.",
+  "items": [
+   {
+    "title": "Cryptography and Cryptanalysis (6.875)",
+    "details": [
+     "MIT OpenCourseWare",
+     "Graduate, Spring 2005, lecture notes and assignments",
+     "Free — open courseware with no enrolment and no certificate"
+    ],
+    "description": "Silvio Micali’s rigorous introduction to public-key encryption, digital signatures, pseudo-random generation and the complexity assumptions underneath them: the foundations that post-quantum schemes are meant to replace.",
+    "url": "https://ocw.mit.edu/courses/6-875-cryptography-and-cryptanalysis-spring-2005/"
+   },
+   {
+    "title": "Computer Systems Security (6.858)",
+    "details": [
+     "MIT OpenCourseWare",
+     "Graduate, Fall 2014, lecture videos, notes and labs",
+     "Free — open courseware with no enrolment and no certificate"
+    ],
+    "description": "Threat models, privilege separation, sandboxing and web application security, taught by Nickolai Zeldovich. Background for how today’s Copilot chains escaped a sandbox and slipped data past browser defences.",
+    "url": "https://ocw.mit.edu/courses/6-858-computer-systems-security-fall-2014/"
+   },
+   {
+    "title": "LLM Course",
+    "details": [
+     "Hugging Face",
+     "Online, chapters of about 6–8 hours each, requires Python",
+     "Free — the course says it is completely free; it offers no certificate"
+    ],
+    "description": "Using, fine-tuning and sharing open-weight models with Transformers and the Hugging Face Hub. A practical way in to releases like Qwen4-35B-A3B.",
+    "url": "https://huggingface.co/learn/llm-course/chapter1/1"
+   }
+  ]
+ }
+}

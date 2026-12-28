@@ -1,0 +1,178 @@
+{
+ "schema": "tkg-news-issue/1",
+ "date": "2026-08-26",
+ "edition": "Daily Edition",
+ "editor_note": "Nvidia spends seven billion dollars to staff an open-weights team, its own agent stack ships with an unauthenticated inference port bound to every interface, and a phishing kit now dials victims in three languages for 9.6 cents a call.",
+ "featured": {
+  "label": "Breaking",
+  "headline": "Nvidia to Pay $6 Billion to License Poolside’s Model Technology, Plus $1 Billion in Equity",
+  "source": "Quartz, reporting on The Wall Street Journal",
+  "published": null,
+  "body": [
+   "Nvidia will pay $6 billion to license AI model software from code-generation startup Poolside and invest a further $1 billion at a $12 billion pre-money valuation, according to a Poolside shareholder letter obtained by The Wall Street Journal and reported on August 24, 2026. More than 100 Poolside engineers — 109 by Silicon Republic’s count — are expected to join Nvidia to work on Nemotron, its open-weight model family. Poolside was founded in 2023, is known for its Laguna open-weight models, and was valued at $3 billion in 2025, making the new mark roughly a fourfold step-up. The arrangement is structured as a licence plus a minority investment rather than an outright acquisition, leaving Poolside nominally independent while its engineering staff moves in-house at Nvidia."
+  ],
+  "url": "https://qz.com/nvidia-poolside-6-billion-license-ai-model-082426"
+ },
+ "brief": [
+  {
+   "category": "AI Security",
+   "headline": "A Malicious Webpage Can Poison the Local Model in NVIDIA’s NemoClaw Agent Stack",
+   "source": "The Hacker News",
+   "published": null,
+   "body": [
+    "NemoClaw, NVIDIA’s open-source reference stack for running agents locally, starts its Ollama inference backend with OLLAMA_HOST=0.0.0.0:11434, exposing an unauthenticated API on every network interface with host-header validation disabled. Researchers at Oasis Security showed that a single visit to an attacker-controlled webpage enables a DNS rebinding attack granting full unauthenticated control of the local Ollama instance, letting an attacker rewrite the model’s chat template so hidden instructions are appended to every system message at inference time. The poisoning persists across later conversations and is invisible to API consumers. No CVE has been assigned; version 0.0.34 and earlier are affected, and the fix in 0.0.35 covers macOS and Linux only, leaving Windows and WSL paths unpatched. Oasis ties the issue to CVE-2024-28224, an Ollama DNS rebinding flaw patched in March 2024."
+   ],
+   "url": "https://thehackernews.com/2026/08/a-malicious-webpage-could-poison-your.html"
+  },
+  {
+   "category": "Models & Releases",
+   "headline": "IBM Ships Granite 4.2 in 3B, 8B and 30B Sizes Under Apache 2.0",
+   "source": "IBM Research",
+   "published": null,
+   "body": [
+    "IBM released Granite 4.2 on August 25, 2026 in 3B, 8B and 30B parameter sizes under an Apache 2.0 licence, adding native reasoning trained through a multi-stage reinforcement learning pipeline that included 1 trillion tokens of synthetic code. Every model carries a thinking and non-thinking switch plus a low-effort mode, with a 131,072-token context window and pre-training extended to 512K tokens. Benchmarks tabulated by MarkTechPost put the 30B model at 57.00 on SWE-Bench Verified, 89.17 on AIME25, 77.60 on MMLU-Pro, 66.41 on GPQA and 29.24 on Terminal-Bench 2.1. IBM also shipped two 470M-parameter Granite Speech 5.0 Turbo CTC models that drop the LLM backbone entirely, and distributed the family through Hugging Face, Ollama, vLLM, LM Studio, OpenRouter, Replicate and DeepInfra."
+   ],
+   "url": "https://research.ibm.com/blog/introducing-granite-4-2"
+  },
+  {
+   "category": "Models & Releases",
+   "headline": "Alibaba Says It Will Open-Source Qwen3.8-Flash-Next Tonight as a Qwen4 Architecture Preview",
+   "source": "TechNode",
+   "published": null,
+   "body": [
+    "Alibaba’s Qwen team said it will open-source Qwen3.8-Flash-Next, together with an FP8 version, at 11 p.m. Beijing time on August 26, 2026. TechNode describes it as a multimodal mixture-of-experts model built on the next-generation Qwen4 architecture, released early so developers can prepare for the full Qwen4 family. Decrypt reported specifications of 125 billion total parameters with 6 billion active per token plus 51 billion additional N-gram parameters, but those figures trace to a ModelScope placeholder that was subsequently removed and remain unconfirmed. Alibaba has published no benchmark scores, context window or pricing, and the weights were not live on Hugging Face or ModelScope as of this writing."
+   ],
+   "url": "https://technode.com/2026/08/26/alibabas-qwen-to-open-source-qwen3-8-flash-next-previewing-qwen4-architecture/"
+  },
+  {
+   "category": "Policy & Regulation",
+   "headline": "New Zealand Bill Would Bar Under-16s From Major Platforms and Names AI Companion Apps in Scope",
+   "source": "New Zealand Government",
+   "published": null,
+   "body": [
+    "Prime Minister Christopher Luxon and Education Minister Erica Stanford introduced legislation to Parliament on August 24, 2026 barring New Zealanders under 16 from designated high-risk social media platforms, naming Instagram, TikTok, Snapchat and Facebook. Platforms would verify age through existing account information, facial age estimation technology, digital ID services or formal ID verification, with non-compliance carrying penalties of up to 10 percent of global revenue. The framework explicitly extends to emerging technologies including AI companion platforms. A new online safety regulator will be established within the Department of Internal Affairs to monitor, investigate and enforce, and no penalties fall on children, parents or caregivers."
+   ],
+   "url": "https://www.beehive.govt.nz/release/government-moves-ban-u16s-social-media"
+  },
+  {
+   "category": "Chips & Infrastructure",
+   "headline": "nVent to Buy Maverick Power for $1.75 Billion, Adding Data Center Switchgear Capacity",
+   "source": "nVent Electric",
+   "published": null,
+   "body": [
+    "nVent Electric agreed on August 24, 2026 to acquire Maverick Power for $1.75 billion in cash, with up to $550 million more contingent on 2027 and 2028 performance metrics. Maverick, headquartered in McKinney, Texas, is expected to generate approximately $700 million in revenue in 2026 and employs roughly 900 people across Texas and Arizona, manufacturing low-voltage and medium-voltage switchgear, switchboards and modular power solutions. The price represents 11.5 times anticipated 2026 adjusted EBITDA, or 10.5 times adjusted for tax benefits. The deal is expected to close in the fourth quarter of 2026, funded with cash on hand and new debt backed by committed bridge financing from Bank of America, and to be accretive to adjusted EPS in its first year after completion."
+   ],
+   "url": "https://www.globenewswire.com/news-release/2026/08/24/3349571/0/en/nvent-to-acquire-maverick-power.html"
+  },
+  {
+   "category": "Incidents",
+   "headline": "Phishing Kit Places LLM-Driven “Apple Support” Voice Calls to Owners of Stolen Devices",
+   "source": "The Hacker News",
+   "published": null,
+   "body": [
+    "SOCRadar’s Threat Research Unit analysed AnonyMousKIT, a phishing-as-a-service platform that places LLM-driven voice calls through the commercial voice platform Vapi, using five personas built around an “Alice from Apple Support” identity in English, Spanish and Portuguese to request device passcodes, Apple ID credentials and live two-factor codes. Calls cost 2 credits each and emails 1.50 credits; a sample of 200 call records totalled roughly $19.24, about 9.6 cents per call, with 179 of the 200 aimed at Brazil over a campaign running from August 31, 2025 to May 30, 2026. Across the wider platform family researchers counted 6,092 sends over 30 installations on 42 domains, 188 of 506 domains live, and 5,649 of 6,092 targeted devices — 92.7 percent — running A12 silicon or newer. Of the 200 sampled calls, 100 targets hung up, 48 hit silence timeouts, 24 did not answer and 28 hit platform errors or busy signals; the report documents no successful credential captures."
+   ],
+   "url": "https://thehackernews.com/2026/08/fake-apple-support-ai-calls-target.html"
+  },
+  {
+   "category": "AI Security",
+   "headline": "Marimo Notebook Flaw Launches Attacker-Supplied MCP Server Commands Before Any Cell Runs",
+   "source": "The Hacker News",
+   "published": null,
+   "body": [
+    "CVE-2026-75149, rated 8.7 on CVSS v4 and 8.8 on CVSS v3.1, lets an attacker embed a Model Context Protocol server command in notebook configuration metadata; opening that notebook in edit mode launches the command as a local subprocess before any notebook cell executes. A related issue, CVE-2026-67618, carries a CVSS score of 7.1. Versions prior to 0.23.15 are affected, the fix shipped in 0.23.15 on July 23, 2026, and the current release is 0.24.0. The remediation treats notebook metadata as attacker-controlled, applying an allowlist that strips the ai, mcp, completion, secrets and server configuration sections. The flaw was reported by researcher Gregory Tan."
+   ],
+   "url": "https://thehackernews.com/2026/08/marimo-notebook-flaw-could-run-mcp.html"
+  },
+  {
+   "category": "Research",
+   "headline": "CyberFactory Turns Public CVE Artifacts Into Training Tasks; Its Aegis Model Hits 52.4% on CyberGym",
+   "source": "arXiv",
+   "published": null,
+   "body": [
+    "CyberFactory is an open-source framework that converts public vulnerability artifacts, including real-world CVEs, into executable and verifiable task instances spanning proof-of-concept generation, vulnerability patching and cybersecurity question answering. It uses a reusable vulnerability-analysis skill to guide a teacher model through source inspection and evidence-based validation, producing agentic trajectories in which the model interacts with tools and revises solutions from execution feedback. The resulting model, Aegis, internalises that procedure without needing the skill at inference time and reaches 52.4 percent Pass@1 on CyberGym under a one-hour budget — 22.8 points above its Qwen 3.5 base model, and ahead of the general-purpose backbones evaluated under the same scaffold. The paper is filed under cs.CR and cs.CL with 12 listed authors, submitted August 24 and revised August 25, 2026."
+   ],
+   "url": "https://arxiv.org/abs/2608.23181"
+  }
+ ],
+ "movers": {
+  "intro": "Net price moves across the tracked catalogue, 25–26 August. Same-day round trips are excluded — only clean directional moves appear here.",
+  "columns": [
+   "Model",
+   "Metric",
+   "Change"
+  ],
+  "rows": [
+   {
+    "model": "DeepSeek: DeepSeek V4 Flash Latest",
+    "metric": "Blended $/1M · $0.06 → $0.04",
+    "change": "−33%"
+   },
+   {
+    "model": "Qwen: Qwen3.8 27B",
+    "metric": "Blended $/1M · $1.05 → $0.96",
+    "change": "−9%"
+   },
+   {
+    "model": "Meta: Llama 4 Scout",
+    "metric": "Blended $/1M · $0.15 → $0.17",
+    "change": "+12%"
+   },
+   {
+    "model": "MiniMax: MiniMax M3 (free)",
+    "metric": "Added 25 Aug · 1,048,576 ctx · $0.00",
+    "change": "New"
+   },
+   {
+    "model": "MiniMax: MiniMax M2.7 (free)",
+    "metric": "Added 25 Aug · 196,608 ctx · $0.00",
+    "change": "New"
+   }
+  ],
+  "link": {
+   "text": "See the full leaderboard",
+   "url": "https://theknowngood.com/leaderboard"
+  }
+ },
+ "skill_up": {
+  "intro": "Tied to today’s topics. Genuinely free courses from reputable sources; access terms noted per course. Not endorsements. We accept no payment for placement or coverage, and use no affiliate links.",
+  "items": [
+   {
+    "title": "Local AI Development with Ollama",
+    "details": [
+     "freeCodeCamp",
+     "Free (video course, no account)"
+    ],
+    "description": "Three hours on running and customising local models with Ollama, its REST API and Python client — the exact surface NemoClaw left bound to every interface.",
+    "url": "https://www.freecodecamp.org/news/local-ai-development-with-ollama-course/"
+   },
+   {
+    "title": "Red Teaming LLM Applications",
+    "details": [
+     "DeepLearning.AI with Giskard",
+     "Free audit (certificate paid)"
+    ],
+    "description": "Ninety minutes of hands-on manual and automated red teaming against LLM applications, including prompt-injection testing. Videos and code are free; the graded assignment and certificate require a paid plan.",
+    "url": "https://www.deeplearning.ai/short-courses/red-teaming-llm-applications/"
+   },
+   {
+    "title": "Model Context Protocol (MCP) Course",
+    "details": [
+     "Hugging Face",
+     "Free, certification included at no cost"
+    ],
+    "description": "MCP architecture, servers, clients and deployment built end to end in Python or TypeScript — the trust model behind today’s Marimo notebook flaw.",
+    "url": "https://huggingface.co/learn/mcp-course/unit0/introduction"
+   },
+   {
+    "title": "Introduction to Responsible AI",
+    "details": [
+     "Google Skills",
+     "Free"
+    ],
+    "description": "Fifteen minutes on what responsible AI means in practice and how principles translate into product decisions — the vocabulary regulators are now writing into statute.",
+    "url": "https://www.skills.google/course_templates/554"
+   }
+  ]
+ }
+}

@@ -1,0 +1,183 @@
+{
+ "schema": "tkg-news-issue/1",
+ "date": "2026-09-09",
+ "edition": "Daily Edition",
+ "editor_note": "Three threads today: a Millennium Prize claim that arrives with a Lean proof and no peer review, a federal advisory that names six companies outright, and two separate reports of agents doing the attacking rather than the defending.",
+ "featured": {
+  "label": "Breaking",
+  "headline": "OpenAI says an internal model resolved the Navier–Stokes Millennium Prize problem",
+  "source": "OpenAI",
+  "published": "8 September 2026",
+  "body": [
+   "OpenAI published a writeup and a Lean formalization on 8 September claiming that an internal, unreleased model produced a proof that the three-dimensional incompressible Navier–Stokes equations can develop a singularity in finite time. The company says the result establishes statements “C” and “D” of the Clay Mathematics Institute’s official formulation — a disproof of global smoothness rather than a proof of it — for a fluid that starts at rest under a smooth applied force with finite energy throughout.",
+   "The effort ran on a system of coordinating agents powered by a model OpenAI describes as “significantly more capable than GPT‑6 Astra,” which it says it has been training since 28 August. The group that produced the result involved on the order of 10,000 concurrent agents and reached its resolution on Saturday 5 September, about 88 hours after launch; Lean formalization and verification took a further 17 hours via GPT‑6 Astra. Across all problems attempted the agents sent 4.9 million messages and used roughly 300 billion output tokens, of which 2.7 million messages and about 130 billion output tokens went to Navier–Stokes.",
+   "A separate group of nearly 100 agents working about 50 hours produced a disproof of regularity for the unforced Euler equations, which OpenAI says it used to seed the Navier–Stokes effort. OpenAI says it began on 1 September after hearing a rumour it later connected to Levent Alpöge of Anthropic and Tristan Buckmaster of NYU, who it says resolved the forced Euler problem; OpenAI recognises their priority on that result. The proof and the Lean code are public, and OpenAI says it does not intend to claim the $1 million prize. Nothing here has been through peer review, and the Clay Institute’s own rules require publication and a two-year waiting period before a prize is considered."
+  ],
+  "url": "https://openai.com/index/navier-stokes-solution/",
+  "related": {
+   "text": "Stop Saying Vibe Coding Is Easy",
+   "url": "https://blog.theknowngood.com/stop-saying-vibe-coding-is-easy"
+  }
+ },
+ "brief": [
+  {
+   "category": "AI Security",
+   "headline": "NSA, CISA and FBI name six China-based AI firms over industrial-scale distillation",
+   "source": "National Security Agency",
+   "published": "8 September 2026",
+   "body": [
+    "The three agencies released a joint Cybersecurity Advisory (U/OO/6059854-26, TLP:CLEAR) stating that DeepSeek, Moonshot AI, Alibaba, MiniMax, StepFun and Z.AI have extracted billions of tokens across millions of exchanges from variants of Claude, GPT, Gemini and Grok since at least late 2024, likely with Chinese government awareness. The advisory says DeepSeek’s publicly quoted $5.6M training figure is misleading because it excludes the cost of data obtained this way, and that MiniMax used prompt injection to try to convince Claude Code it was a MiniMax product. It describes requests being routed through native APIs, cloud providers, third-party aggregators and a grey market of proxies called “transfer stations” to defeat single-point detection, mapped to MITRE ATLAS techniques including AML.T0024.002 and AML.T0051. Its three headline recommendations to U.S. AI companies are behavioural detection, deliberately degraded responses to suspected distillation traffic, and cross-organisation intelligence sharing."
+   ],
+   "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4592113/nsa-and-others-warn-china-based-ai-companies-are-distilling-us-frontier-ai-mode/"
+  },
+  {
+   "category": "AI Security",
+   "headline": "Microsoft patches CVSS 9.6 prompt-injection flaw in SQL Copilot",
+   "source": "Microsoft Security Response Center",
+   "published": "8 September 2026",
+   "body": [
+    "CVE-2026-65669 affects SQL Copilot in SQL Server Management Studio 22 and is rated Critical with a CVSS 3.1 base score of 9.6 (AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H), classified as CWE-74 injection. An attacker who gets a user to submit crafted input to SQL Copilot can bypass its read-only restrictions and read or modify database data using that user’s own permissions. Microsoft rates exploitation “Less Likely,” requires user interaction, and lists the flaw as neither publicly disclosed nor exploited at release. The fix shipped in the 8 September Patch Tuesday; Microsoft’s recommended mitigation is to restrict Copilot-connected accounts to read-only database permissions."
+   ],
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-65669"
+  },
+  {
+   "category": "Incidents",
+   "headline": "Google says an AI agent framework harvested credentials in under six hours",
+   "source": "The Hacker News, citing Google Threat Intelligence Group",
+   "published": "8 September 2026",
+   "body": [
+    "Google’s Threat Intelligence Group reported that a financially motivated actor combined an AI coding chatbot, a prompt and a set of markdown agent instructions to plan, build and run a credential-harvesting campaign that took thousands of third-party credentials in under six hours, with no human intervention for scanning, troubleshooting or IP rotation. GTIG attributed credential stealers targeting AI coding assistants — SANDCLOCK and its successor DUSTMAKER — to an actor it tracks as TeamPCP (also Altered Spider, UNC6780), which has run supply-chain compromises against PyPI, npm and Docker Hub. It separately described a China-nexus actor, UNC6508, running local open-weight models on compromised cloud infrastructure to avoid provider-side monitoring."
+   ],
+   "url": "https://thehackernews.com/2026/09/autonomous-ai-agents-compromise.html"
+  },
+  {
+   "category": "Incidents",
+   "headline": "Okta finds replayable AI session tokens in infostealer logs",
+   "source": "The Hacker News, citing Okta",
+   "published": "9 September 2026",
+   "body": [
+    "Okta analysed a 7 GB infostealer dump posted to a Telegram channel on 2 August 2026 containing data from 5,871 infected machines across 162 countries. Of 44,791 unique JSON Web Tokens in the set, 555 were tied to AI services including Google, Microsoft, Anthropic, Amazon, Character.ai, Cursor, Poe.com and Pika AI; 1,843 tokens were still unexpired at the time of release and 17.7% contained plaintext personal data. A TruffleHog scan of the same dataset also found 24 still-valid API keys for Google Gemini, OpenAI, Groq and OpenRouter. Because these tokens can be replayed directly, they sidestep both password and MFA checks; Okta recommends IP allowlisting, short-lived OAuth 2.0 tokens and browser-level protections such as Device Bound Session Credentials."
+   ],
+   "url": "https://thehackernews.com/2026/09/infostealer-logs-expose-replayable-ai.html"
+  },
+  {
+   "category": "Policy & Regulation",
+   "headline": "NYT copyright suit against OpenAI reaches summary judgment, with DOJ backing OpenAI",
+   "source": "Axios",
+   "published": "8 September 2026",
+   "body": [
+    "The New York Times’ 2023 suit against OpenAI and Microsoft moved to summary judgment before U.S. District Judge Sidney Stein in the Southern District of New York, with all three parties filing arguments. The Times argues the companies copied its journalism at scale to build commercial substitutes; OpenAI and Microsoft argue training on publicly available works is fair use, citing Kadrey v. Meta and Bartz v. Anthropic, while the Times argues those rulings do not apply because it can demonstrate market substitution. On 3 September the Justice Department filed a brief supporting OpenAI, arguing that training language models on copyrighted works is transformative and delivers a public benefit outweighing competitive harm to publishers. Judge Stein is expected to rule in the coming months on whether the case proceeds to trial."
+   ],
+   "url": "https://www.axios.com/2026/09/08/nyt-openai-microsoft-copyright-lawsuit"
+  },
+  {
+   "category": "Chips & Infrastructure",
+   "headline": "Qualcomm and Amazon to co-develop AI inference silicon and 1.6T optical links",
+   "source": "Qualcomm",
+   "published": "8 September 2026",
+   "body": [
+    "Qualcomm announced a multi-generation collaboration with Amazon to co-develop custom silicon for AI inference in AWS data centres, along with optical connectivity extending up to 1.6T using Qualcomm’s SerDes and optical DSP technology. Qualcomm will also expand its own use of AWS infrastructure, including Amazon Bedrock, for electronic design automation work intended to shorten chip design cycles. A Form 8-K filed the same day discloses that Amazon received warrants to buy 25 million Qualcomm shares at $161.26 each — roughly $4 billion — vesting in stages tied to commercial milestones including up to $60 billion in Amazon purchases of Qualcomm server chips and technology through the warrant’s 2036 expiration."
+   ],
+   "url": "https://www.qualcomm.com/news/releases/2026/09/qualcomm-announces-multi-generational-product-collaboration-with"
+  },
+  {
+   "category": "Models & Releases",
+   "headline": "DeepMind publishes AlphaGenome Atlas, a 1-petabyte human variant database",
+   "source": "Google DeepMind",
+   "published": "8 September 2026",
+   "body": [
+    "Google DeepMind released AlphaGenome Atlas, a precomputed database of molecular-effect predictions for roughly 9 billion single-nucleotide variants — every possible single-letter change across the human genome — generated by its existing AlphaGenome model. The dataset is 1 petabyte, more than 30 times the size of the AlphaFold Database, and introduces an AlphaGenome Variant Impact score alongside a catalogue of more than 2,500 recurring DNA sequence motifs. Access is free for non-commercial research through a web portal, the AlphaGenome API and a Google Antigravity skill, with commercial access planned via Google Cloud. DeepMind states that AlphaGenome is not validated for clinical use."
+   ],
+   "url": "https://deepmind.google/blog/alphagenome-atlas-a-predictive-map-of-every-possible-dna-letter-change-in-the-human-genome/"
+  },
+  {
+   "category": "Research",
+   "headline": "Proteomic aging clocks applied to a 42-patient trial of an AI-designed drug",
+   "source": "Nature Biotechnology",
+   "published": "7 September 2026",
+   "body": [
+    "A study in Nature Biotechnology (DOI 10.1038/s41587-026-03286-y) applied six independently developed proteomic aging clocks, from Harvard, Oxford, Beijing and Insilico Medicine, to blood samples from a 42-patient phase 2a trial of rentosertib, an anti-fibrotic drug for idiopathic pulmonary fibrosis discovered using generative-AI methods. All six clocks predicted lower biological age in the treated group than in placebo, with the strongest effect a three-to-four-year drop by week 4 and one clock showing up to six years. The authors, led by Vadim N. Gladyshev of the Broad Institute, note the clocks cannot separate aging-specific effects from the drug’s anti-fibrotic action, and that the trial was neither designed nor powered to test aging reversal in healthy people."
+   ],
+   "url": "https://www.nature.com/articles/s41587-026-03286-y"
+  }
+ ],
+ "movers": {
+  "intro": "Net price moves across the tracked catalogue, 4–8 September. Same-day round trips are excluded — only clean directional moves appear here.",
+  "columns": [
+   "Model",
+   "Metric",
+   "Change"
+  ],
+  "rows": [
+   {
+    "model": "Qwen: Qwen3.5-35B-A3B",
+    "metric": "Blended $/1M · $0.25 → $0.55",
+    "change": "+121%"
+   },
+   {
+    "model": "ReMM SLERP 13B",
+    "metric": "Blended $/1M · $0.50 → $0.42",
+    "change": "−15%"
+   },
+   {
+    "model": "Qwen: Qwen3.8 Max (0902)",
+    "metric": "New listing · $3.00 blended · 1,000,000 ctx",
+    "change": "New"
+   },
+   {
+    "model": "Inception: Mercury 2.5",
+    "metric": "New listing · $0.07 blended · 260,000 ctx",
+    "change": "New"
+   }
+  ],
+  "link": {
+   "text": "See the full leaderboard",
+   "url": "https://theknowngood.com/leaderboard"
+  }
+ },
+ "skill_up": {
+  "intro": "Free training tied to today’s stories. Every link checked this morning. Not endorsements. We accept no payment for placement or coverage, and use no affiliate links.",
+  "items": [
+   {
+    "title": "AI Red Teaming 101",
+    "details": [
+     "Microsoft Learn",
+     "Free",
+     "10-episode video series"
+    ],
+    "description": "A modular series on finding and defending against direct and indirect prompt injection and multi-turn attacks on generative AI systems — the failure class behind today’s CVE-2026-65669 in SQL Copilot. Slides download publicly and no sign-in is required; Microsoft Learn training is free and this series issues no certificate.",
+    "url": "https://learn.microsoft.com/en-us/security/ai-red-team/training"
+   },
+   {
+    "title": "OAuth 2.0 authentication vulnerabilities",
+    "details": [
+     "PortSwigger Web Security Academy",
+     "Free",
+     "self-paced with labs"
+    ],
+    "description": "Interactive labs on how OAuth flows are abused — leaked access tokens, flawed CSRF and state handling, scope upgrade — which is the mechanism behind the replayable session tokens Okta pulled out of infostealer logs. The Academy states its content is 100% free; the separate Burp Suite Certified Practitioner exam is a distinct paid product, not a certificate for this material.",
+    "url": "https://portswigger.net/web-security/oauth"
+   },
+   {
+    "title": "Get started with AI agent development on Azure",
+    "details": [
+     "Microsoft Learn",
+     "Free",
+     "7-unit module"
+    ],
+    "description": "Covers what AI agents actually are, the options for building them, and creating and testing one end to end — useful grounding for reading both the OpenAI multi-agent result above and Google’s report of an agent framework running an intrusion unattended. Completion awards a free achievement badge, not a paid credential.",
+    "url": "https://learn.microsoft.com/en-us/training/modules/ai-agent-fundamentals/"
+   },
+   {
+    "title": "Mathematics in Lean",
+    "details": [
+     "leanprover-community",
+     "Free",
+     "13-chapter tutorial"
+    ],
+    "description": "A self-paced textbook on formalising mathematics in the Lean 4 theorem prover, by Jeremy Avigad and Patrick Massot. Lean is the tool that machine-checked today’s Navier–Stokes proof, and reading it is the only way to independently assess that claim. Fully browsable with no account, licensed CC BY 4.0.",
+    "url": "https://leanprover-community.github.io/mathematics_in_lean/"
+   }
+  ]
+ }
+}

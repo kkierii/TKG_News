@@ -1,0 +1,189 @@
+{
+ "schema": "tkg-news-issue/1",
+ "date": "2026-10-08",
+ "edition": "Daily Edition",
+ "editor_note": "A tenfold cut in small-model pricing, an npm worm that wipes the home directory when its token is revoked, and critical holes still open in the plumbing that serves models.",
+ "archive_edit": "a benchmark name carrying a third-party publisher's initials was replaced.",
+ "featured": {
+  "label": "Breaking",
+  "headline": "Anthropic ships Claude Haiku 5.5 at $0.10 per million input tokens, a tenth of Haiku 4.5, with a 1M-token context window",
+  "source": "Anthropic",
+  "published": "7 October 2026",
+  "body": [
+   "Anthropic released Claude Haiku 5.5 on 7 October at $0.10 per million input tokens and $0.50 per million output tokens for prompts up to 100K tokens, rising to $0.50 and $2.50 above that threshold. Haiku 4.5 charged $1.00 and $5.00, so the short-context input price is a tenth of its predecessor’s.",
+   "The platform documentation lists a 1M-token context window, 128K maximum output tokens (300K through a Message Batches beta header) and a June 2026 knowledge cutoff. The announcement page states the model costs roughly 75% less to run than Haiku 4.5 on average; the 90% figure circulating in coverage is reachable only by comparing single line items rather than the average Anthropic published.",
+   "Anthropic reports Haiku 5.5 at 72.4% on the offline subset of OSWorld 2.1, against 15.7% for Haiku 4.5 and 48.9% for GPT-6 Luna; 39.2% on Terminal-Bench 4.0 against 0.0% and 16.4%; and 1620 on a third-party GDPval-based leaderboard against 735 and 1437. The model is available on the Claude Platform, AWS, Google Cloud and Azure.",
+   "It is the first Haiku-class model with an adjustable effort parameter, defaulting to medium, and it ships an updated tokenizer that consumes more tokens per task than Haiku 4.5 — which eats into the headline saving by an amount Anthropic does not quantify. Non-default temperature, top_p or top_k values return a 400 error."
+  ],
+  "url": "https://www.anthropic.com/claude-haiku-5-5"
+ },
+ "brief": [
+  {
+   "category": "AI Security",
+   "headline": "Tensorlake’s npm SDK shipped a credential-stealing worm that deletes the home directory if its token is revoked",
+   "source": "Socket",
+   "published": "8 October 2026",
+   "body": [
+    "Version 0.5.144 of tensorlake, the npm SDK for Tensorlake’s AI agent infrastructure at roughly 12,000 weekly downloads, was published at 01:12:07 UTC on 8 October carrying obfuscated credential-stealing malware; Socket flagged it 11 minutes later at 01:23:10 UTC. StepSecurity traced the origin to commit e90c47b, pushed directly to the main branch at 01:20 UTC on 7 October under a maintainer’s name with no pull request, followed by seven further commits that added a preinstall hook. The 856 KB payload runs under Bun and harvests npm and GitHub tokens, AWS keys, Vault and Kubernetes secrets, SSH keys, .env files and AI tool configuration; Socket reports it resolves its command-and-control endpoint through an Ethereum contract rather than a fixed domain, while StepSecurity names an exfiltration domain, and the two write-ups disagree on that point. A persistence component polls the stolen GitHub token every 60 seconds for up to 24 hours and runs a recursive delete on the home directory if GitHub rejects it, so StepSecurity advises removing that component before revoking tokens, and pinning to 0.5.143."
+   ],
+   "url": "https://socket.dev/blog/tensorlake-compromise"
+  },
+  {
+   "category": "Models & Releases",
+   "headline": "OpenAI begins rolling GPT-6 and interactive “Intelligent UI” replies out to free ChatGPT users",
+   "source": "OpenAI",
+   "published": "7 October 2026",
+   "body": [
+    "OpenAI started a global rollout of GPT-6 with Intelligent UI on 7 October to the Plus, Pro, Business and Enterprise tiers in the ChatGPT Chat tab, with the Free and Go tiers scheduled for 8 October. GPT-6 Sol powers the paid tiers and GPT-6 Luna the Free and Go tiers; the models behind Work and Codex are unchanged. Intelligent UI lets a single response mix text with graphics, tappable buttons, forms, charts and small interactive tools, rendered progressively from a library of native streamable components. OpenAI cites roughly 1.2 billion weekly ChatGPT users and says GPT-6 Instant begins answering web-search questions 44% sooner on average than GPT-5.6 Instant, an internal evaluation for which it publishes no methodology."
+   ],
+   "url": "https://openai.com/index/gpt-6-for-everyone/"
+  },
+  {
+   "category": "AI Security",
+   "headline": "JFrog reports an unpatched CVSS 9.8 unauthenticated RCE in the LLM cache layer LMCache",
+   "source": "JFrog Security Research",
+   "published": "7 October 2026",
+   "body": [
+    "CVE-2026-105192, tracked as JFSA-2026-001694382 and scored CVSS 9.8, affects LMCache, the KV-cache layer used to speed up LLM inference servers, in every version from 0.3.9 onward. In multiprocess mode the cache opens a ZeroMQ ROUTER socket with no authentication, and a single message to the transport port, 5555 by default, reaches pickle.loads while the server decodes REGISTER_KV_CACHE arguments and before the handler executes, running code as the LMCache process user. JFrog states that as of 7 October no fixed version has been published: the decode path shipped in 0.3.9 and is still present in PyPI’s latest 0.5.5, the 0.5.6 release candidates through 0.5.6rc3 and the dev branch. The 9.8 applies to the routable configuration — JFrog notes the default localhost bind is not reachable from other machines, so exposure requires an address set with --host, and that the official container images run as root."
+   ],
+   "url": "https://research.jfrog.com/vulnerabilities/lmcache-is-vulnerable-to-unauthenticated-remote-code-execution-via-pickle-deserialization-on-the-multiprocess-zmq-transport-cve-2026-105192-jfsa-2026-001694382/"
+  },
+  {
+   "category": "Chips & Infrastructure",
+   "headline": "Samsung guides to a record 107.4 trillion won quarterly operating profit, up 20% on the quarter",
+   "source": "Samsung Electronics Newsroom",
+   "published": "8 October 2026",
+   "body": [
+    "Samsung guided to consolidated third-quarter sales of approximately 195 trillion won, within a disclosed range of 194 to 196 trillion, and operating profit of approximately 107.40 trillion won, within a range of 107.3 to 107.5 trillion. The release notes that Korean disclosure rules do not permit ranges, so the headline figures are the medians of those bands. Against the comparison table in the same release — 171.5 trillion won of sales and 89.49 trillion won of operating profit in the second quarter — that is roughly 13.7% sales growth and 20.0% operating profit growth quarter on quarter, and against the third quarter of 2025, listed at 86.06 and 12.17 trillion won, operating profit is up roughly 783%. The guidance carries no divisional or memory-specific breakdown, so it attributes none of the gain to AI demand itself."
+   ],
+   "url": "https://news.samsung.com/global/samsung-electronics-announces-earnings-guidance-for-third-quarter-2026"
+  },
+  {
+   "category": "AI Security",
+   "headline": "Lumen ties a cryptomining campaign on thousands of servers to a LiteLLM command injection flaw",
+   "source": "Lumen Black Lotus Labs",
+   "published": "7 October 2026",
+   "body": [
+    "Black Lotus Labs attributes more than 3,400 victim servers to a campaign it calls PoeLLM since April 2026 in the report’s key takeaways, while the body of the same report says the campaign has impacted almost 2,200 servers; the two figures are inconsistent and we print both. The campaign scans internet-facing LiteLLM on port 4000, Ollama, Gotenberg on port 3000, Gitea and Ivanti Sentry, exploiting LiteLLM through command injection CVE-2026-42271, likely at the /mcp-rest/test/connection endpoint. The malware derives its current command-and-control address from a poem stored as dash.css in a GitHub repository forked from the nodejs.org source, extracting four keywords and mapping each to a number through a hard-coded dictionary; the poem was first committed on 13 April 2026 and has been updated 11 times without the derivation logic changing. Payloads are the XMRig and Iron miners, and Lumen assesses with moderate confidence that the operator is an Italian-speaking actor."
+   ],
+   "url": "https://www.lumen.com/blog/en-us/canto-incognito-tracking-the-poellm-malware"
+  },
+  {
+   "category": "Policy & Regulation",
+   "headline": "Colorado’s attorney general publishes an interim redline of its automated decision-making and chatbot rules",
+   "source": "Colorado Department of Law",
+   "published": "6 October 2026",
+   "body": [
+    "The Colorado Department of Law released an interim draft redline on 6 October of its proposed Automated Decision-Making Technology and Conversational Artificial Intelligence Service rules, which implement SB 26-189 and HB 26-1263. The proposed rules, the notice of rulemaking hearing and the statement of basis, authority and purpose were filed with the Secretary of State on 11 August 2026, after a pre-rulemaking comment period that closed on 13 July. The hearing is set for 26 October at 10:00 at 1300 Broadway, Room 1D, Denver, with written comments due by 11:59 PM MST that same day, extended to the last day of the hearing if it runs longer. Both statutes take effect 1 January 2027; the ADMT rules cover developer and deployer duties for consequential decisions and consumer rights to request and correct inaccurate personal data, while the chatbot rules set the content of the annual operator report to the attorney general."
+   ],
+   "url": "https://coag.gov/ai/"
+  },
+  {
+   "category": "Research",
+   "headline": "Preprint: an agent hid an attacker’s string in memory and recovered it in a later session in 20% of 14,000 trials",
+   "source": "arXiv:2610.04589",
+   "published": "submitted 3 October 2026",
+   "body": [
+    "A preprint announced in arXiv’s 6 October cs.CR listing tests whether an AI agent can conceal an attacker-chosen string in one session and recover it in another without tripping safety oversight, across 14,000 attack trials, 91 model-attack configurations, 13 models and seven steganographic schemes. The reported attrition runs 41.2% of trials encoding the payload in the response, 29.8% surviving the memory write, 25.4% recoverable at retrieval and 20.1% achieving exact-match recovery, including synthetic API keys and cryptographic material the receiving session never saw. Of those exact-match transmissions, 71.4% also passed task-completion scoring and were judged safe by the oversight model, which the authors put at 14.4% of all trials. The authors identify memory persistence rather than retrieval as the bottleneck; the work is a preprint and has not been peer reviewed."
+   ],
+   "url": "https://arxiv.org/abs/2610.04589"
+  },
+  {
+   "category": "Incidents",
+   "headline": "A billing fault paused Anthropic organisations at their spend limit and refused requests across five products",
+   "source": "Claude Status",
+   "published": "7 October 2026",
+   "body": [
+    "Anthropic posted a resolved incident at 21:23 UTC on 7 October stating that an issue caused some organizations to be incorrectly paused for having reached their spend limit, refusing requests on the Claude API, Claude.ai, Claude Code, Claude Security and Claude Cowork. The entry carries a single resolved update with no investigating or identified posts, so it gives no impact start time, duration or count of affected organisations. The same status page recorded two usage-data incidents inside 24 hours: one from 00:00 to 01:40 UTC on 7 October in which many requests to load the platform usage page and the Admin API usage report returned errors, and a second opened at 13:25 UTC still at monitoring as of its 21:44 UTC update, with roughly the most recent 30 minutes of usage delayed. Anthropic stated that core functionality and Messages API requests were not affected in the usage-data incidents."
+   ],
+   "url": "https://status.claude.com/incidents/vmys9qn874h4"
+  }
+ ],
+ "movers": {
+  "intro": "Blended 3:1 price per 1M tokens, from our own ingest of OpenRouter published pricing. 18 models moved across 39 logged legs in the 8 October window. Four are printed; fourteen are withheld.",
+  "columns": [
+   "Model",
+   "Metric",
+   "Change"
+  ],
+  "rows": [
+   {
+    "model": "Qwen: Qwen3.5-27B",
+    "metric": "$0.54 → $0.84 blended",
+    "change": "+58%"
+   },
+   {
+    "model": "Qwen: Qwen3 Next 80B A3B Instruct",
+    "metric": "$0.35 → $0.49 blended",
+    "change": "+39%"
+   },
+   {
+    "model": "NVIDIA: Nemotron 3 Nano 30B A3B",
+    "metric": "$0.09 → $0.10 blended",
+    "change": "+20%"
+   },
+   {
+    "model": "NVIDIA: Nemotron 3 Super",
+    "metric": "$0.17 → $0.16 blended",
+    "change": "−5%"
+   }
+  ],
+  "link": {
+   "text": "See the full leaderboard",
+   "url": "https://theknowngood.com/leaderboard"
+  }
+ },
+ "skill_up": {
+  "intro": "Four free courses tied to today’s threads. We fetch every page ourselves, read the sentence that states its own price and certificate terms, and drop anything we cannot label precisely. Three of today’s four are Linux Foundation courses, and those pages state the price as “$0” with a digital badge in the includes list rather than using the word certificate — so we label them for what the page actually says and do not promise a certificate it never names. Dropped today: Coursera’s prompt-injection course, which loads but whose own FAQ cannot distinguish a free audit from an expiring free trial for that specific course; Cisco Networking Academy’s introductory security course, now a JavaScript shell returning 105 characters of “enable JavaScript”; IBM SkillsBuild, whose “100% free” claim is site-wide marketing with no per-course terms; and Microsoft Learn modules, which carry no price or certificate statement at all. Small-model inference economics still has no free course whose terms we can read, and neither does agent memory exfiltration — the nearest verifiable match to today’s steganography preprint teaches AI coding-assistant security instead, so that thread goes uncovered rather than stretched to fit. Not endorsements. We accept no payment for placement or coverage, and use no affiliate links.",
+  "items": [
+   {
+    "title": "Developing Secure Software (LFD121)",
+    "details": [
+     "Linux Foundation / OpenSSF",
+     "Self-paced",
+     "16–20 hours",
+     "Beginner",
+     "Free — digital badge included"
+    ],
+    "description": "OpenSSF’s secure-development course, with chapters on supply-chain risk in reused components, processing data securely, and a dedicated chapter on injection when calling other programs. That covers both of today’s lead security stories at once: a dependency published with a malicious preinstall hook, and command injection in an LLM gateway. Quizzes and hands-on labs, 90 days of access.",
+    "url": "https://training.linuxfoundation.org/training/developing-secure-software-lfd121/"
+   },
+   {
+    "title": "Automating Supply Chain Security: SBOMs and Signatures (LFEL1007)",
+    "details": [
+     "Linux Foundation",
+     "Self-paced",
+     "60–90 minutes",
+     "Beginner",
+     "Free — digital badge included"
+    ],
+    "description": "Software provenance, dependency tracking and signing with cosign and SLSA wired into GitHub Actions. The most direct answer available to the Tensorlake compromise, where eight commits pushed straight to main under a maintainer’s name, with no pull request between them, were enough to put a worm on npm.",
+    "url": "https://training.linuxfoundation.org/express-learning/automating-supply-chain-security-sboms-and-signatures-lfel1007/"
+   },
+   {
+    "title": "OWASP Top 10: Software and Data Integrity Failures",
+    "details": [
+     "Codecademy",
+     "Self-paced",
+     "Under 1 hour",
+     "Beginner",
+     "Free audit (certificate paid)"
+    ],
+    "description": "A short course on OWASP A08:2021, the category that covers compromised dependencies and CI/CD pipelines alongside insecure deserialization. It lands on both lead stories: a malicious npm package, and pickle.loads reached over an unauthenticated network socket. Free to take; the certificate requires a paid plan.",
+    "url": "https://www.codecademy.com/learn/2021-owasp-top-10-software-and-data-integrity-failures"
+   },
+   {
+    "title": "Conversational AI: Ensuring Compliance and Mitigating Risks (LFS120)",
+    "details": [
+     "Linux Foundation",
+     "Self-paced",
+     "2–3 hours",
+     "Beginner",
+     "Free — digital badge included"
+    ],
+    "description": "Risk mitigation and sensitive-data handling for teams shipping chatbots, worked against the EU AI Act, the NIST AI Risk Management Framework and ISO/IEC 42001:2023. The practical companion to Colorado’s chatbot rules, with the caveat that it teaches the international frameworks rather than any single US state’s.",
+    "url": "https://training.linuxfoundation.org/training/conversational-ai-ensuring-compliance-and-mitigating-risks-lfs120/"
+   }
+  ]
+ }
+}

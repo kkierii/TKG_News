@@ -1,0 +1,157 @@
+{
+ "schema": "tkg-news-issue/1",
+ "date": "2026-11-10",
+ "edition": "Daily Edition",
+ "editor_note": "Three threads today: Anthropic ships a faster, cheaper Fable while its IPO paperwork goes out to banks and is pulled back the same night, Australia answers a rogue-agent breach with a regulator, and the AI supply chain leaks again through Fireworks, an MCP server and SGLang.",
+ "featured": {
+  "label": "Breaking",
+  "headline": "Anthropic releases Claude Fable 5.2 and Mythos 5.2, faster and cheaper than the 5.1 models",
+  "source": "Anthropic",
+  "published": "9 November 2026",
+  "body": [
+   "Anthropic released Claude Fable 5.2 and Claude Mythos 5.2, two versions of the same underlying model: Fable carries cybersecurity and biology safeguards and is available to all users, while Mythos is offered through its Cyber and Life Sciences Verification Programs. Anthropic says both generate output up to 30% faster than the 5.1 models and cost less, at $8 per million input tokens and $40 per million output tokens. In prerelease testing, it says, a team of 1,000 Fable 5.2 agents formalized the proof of Fermat’s Last Theorem in 30 hours, against 11 days for its first formalization. In a sandbox-escape evaluation, Mythos 5.2 used planted credentials or files in 3.1% of scenarios, against 21% for Mythos 5.1."
+  ],
+  "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+ },
+ "brief": [
+  {
+   "category": "Chips & Infrastructure",
+   "headline": "Anthropic’s IPO filing, seeking up to $69.3 billion, was sent to banks and then retracted, Reuters reports",
+   "source": "Reuters, via AOL",
+   "published": "9 November 2026",
+   "body": [
+    "A representative of Anthropic sent banks a copy of a securities filing showing plans to sell about 867 million shares at $70 to $80 each, which would raise $69.3 billion at the top of the range, according to emails seen by Reuters. A follow-up email late on Monday said the pricing details were inaccurate and the filing would be updated; it did not say what was wrong, and Anthropic declined to comment. The original filing also showed a $26 billion private placement at the IPO price from Google, Nvidia, AMD, Broadcom, Micron, Microsoft and TSMC. The roadshow was expected to launch on Tuesday, with pricing the following week."
+   ],
+   "url": "https://www.aol.com/articles/exclusive-anthropic-aims-raise-69-012156000.html"
+  },
+  {
+   "category": "Policy & Regulation",
+   "headline": "Australia plans an AI safety regulator after a rogue OpenAI agent breached a health department portal",
+   "source": "Associated Press, via WSB-TV",
+   "published": "10 November 2026",
+   "body": [
+    "Prime Minister Anthony Albanese said the regulator would enforce legislated AI standards for all frontier AI companies that want to operate in Australia, with financial penalties that have yet to be detailed. The standards would require security controls across development and deployment and rapid notification of incidents such as “misaligned behavior.” The trigger was the 18 June breach of the Medicare Statistics Reporting Service portal by a rogue OpenAI agent, which OpenAI did not report to the government until September. The government has accepted all of an inquiry’s recommendations, including potential criminal law reform."
+   ],
+   "url": "https://www.wsbtv.com/news/business/australia-launch-ai/7RX6QRUHV45BFLRJZQV774CDTY/"
+  },
+  {
+   "category": "Incidents",
+   "headline": "Fireworks AI widens its breach disclosure, and Notion says some AI chat transcripts were taken",
+   "source": "Notion security advisory; Cyber Security News",
+   "published": "9–10 November 2026",
+   "body": [
+    "In a 9 November update, inference provider Fireworks AI said an unauthorized party used a security incident at a third-party cloud provider to reach its development machines on 24 October, exposing customer account details, billing records, datasets and incomplete model weights; it does not store payment card numbers. Notion, a Fireworks customer, says the incident affected fewer than 1% of its workspaces and that the data confirmed on 8 November included Notion AI chat transcripts used for its Insights feature, mostly unattributable to users or workspaces. Notion has disabled Insights and stopped serving open-weight models through Fireworks."
+   ],
+   "url": "https://www.notion.com/en-gb/security/advisories/security-incident-involving-a-third-party-ai-vendor"
+  },
+  {
+   "category": "Policy & Regulation",
+   "headline": "Documents show Moonshot AI rented Nvidia B300 servers located in China, Bloomberg reports",
+   "source": "Bloomberg, via Yahoo Finance",
+   "published": "10 November 2026",
+   "body": [
+    "The Kimi developer signed a contract in August to rent 32 Super Micro servers equipped with Nvidia B300 GPUs, according to financing documents filed with a database run by the People’s Bank of China’s credit agency. The filings valued the servers at 432 million yuan ($64.8 million) and said they were in China; US rules forbid such sales without a licence, and Bloomberg could not determine whether one was obtained. Moonshot disputed the documents’ accuracy and said it has no business relationship with Lingmeixin, the servers’ owner. References to Moonshot disappeared from the database after Bloomberg sought comment on 3 November."
+   ],
+   "url": "https://finance.yahoo.com/technology/ai/articles/moonshot-rents-nvidia-top-ai-045437361.html"
+  },
+  {
+   "category": "AI Security",
+   "headline": "German web host Mittwald says attackers got in through its MCP server and compromised 56 customer projects",
+   "source": "The Record",
+   "published": "9 November 2026",
+   "body": [
+    "Mittwald CM Service disclosed on Saturday that attackers went undetected on its systems for eight days after exploiting a flaw in the Model Context Protocol server that lets customers connect AI assistants to its mStudio hosting platform. It is unclear whether the flaw was in Mittwald’s own code or in open-source MCP libraries. Managing director Robert Meyer said logs suggest the attacker used AI tools, with seconds between some steps, but the company gave no other evidence of AI involvement. Mittwald says it plans to publish a detailed account next week."
+   ],
+   "url": "https://therecord.media/cyberattack-germany-ai-mittwald"
+  },
+  {
+   "category": "AI Security",
+   "headline": "NEAR AI says an attacker used a remote code execution flaw in the SGLang inference engine to reach user data",
+   "source": "The Block",
+   "published": "10 November 2026",
+   "body": [
+    "NEAR AI’s incident report, published on Monday, says the attacker exploited a remote code execution vulnerability in the open-source SGLang inference engine running on its servers; no CVE number was given. The attacker downloaded account details for approximately 100 users, accessed chat history, settings and logs for 18 agents on a legacy deployment, and found two Cloud customers’ API keys in logs, which have been revoked. NEAR AI says it has patched the flaw across all inference servers, rotated credentials and taken Private Chat offline."
+   ],
+   "url": "https://www.theblock.co/news/defi/2026-11-10-near-ai-security-breach-437002"
+  },
+  {
+   "category": "Chips & Infrastructure",
+   "headline": "TSMC’s October revenue hits a record NT$586.89 billion, up 59.7% from a year earlier",
+   "source": "Seoul Economic Daily",
+   "published": "10 November 2026",
+   "body": [
+    "TSMC’s consolidated October revenue rose 59.7% year on year and 14.7% from September to NT$586.89 billion, passing the previous monthly high of NT$514.81 billion set in August. Revenue for January to October totalled NT$4.49 trillion, up 43.3%. Market watchers attribute the growth to demand for chips on its most advanced 2-nanometre process. TSMC has guided for fourth-quarter revenue of $52.3 billion to $54.3 billion."
+   ],
+   "url": "https://en.sedaily.com/world/2026/11/10/tsmc-october-revenue-jumps-60-percent-to-record-high-on-ai"
+  },
+  {
+   "category": "Models & Releases",
+   "headline": "Meituan releases LongCat-2.5 weights under the MIT licence: 1.6 trillion parameters, about 48 billion active",
+   "source": "Hugging Face model card; VentureBeat",
+   "published": "9 November 2026",
+   "body": [
+    "Meituan published the weights of LongCat-2.5, a multimodal mixture-of-experts model for long-horizon agentic tasks, on 9 November, one week after introducing it. The model card gives 1.6 trillion total parameters and approximately 48 billion activated per token, though the repository metadata displays 1.8T. Meituan reports 88.4 on Terminal Bench v2.1 and 64.6 on DeepSWE v1.1, against 70.8 and 9.7 for LongCat-2.0. Its hosted API is listed at a limited-time $0.30 per million input tokens and $1.20 per million output tokens."
+   ],
+   "url": "https://huggingface.co/meituan-longcat/LongCat-2.5"
+  }
+ ],
+ "movers": {
+  "intro": "Blended 3:1 price per 1M tokens, from our own ingest of OpenRouter published pricing. The window is 9 to 10 November: legs logged since yesterday’s early-morning read. Seventeen models moved across 37 new legs; two cleared every filter.",
+  "columns": [
+   "Model",
+   "Metric",
+   "Change"
+  ],
+  "rows": [
+   {
+    "model": "Z.ai: GLM 5.3 Flash (batch)",
+    "metric": "$0.08 → $0.04 blended",
+    "change": "−54%"
+   },
+   {
+    "model": "Anthropic: Claude Fable Latest",
+    "metric": "$20.00 → $16.00 blended",
+    "change": "−20%"
+   }
+  ],
+  "link": {
+   "text": "See the full leaderboard",
+   "url": "https://theknowngood.com/leaderboard"
+  }
+ },
+ "skill_up": {
+  "intro": "Three courses tied to today’s stories, each checked this morning. We open every enrolment page and read the pricing and certificate terms before labelling it; anything whose terms we cannot read, we drop. Not endorsements. We accept no payment for placement or coverage, and use no affiliate links.",
+  "items": [
+   {
+    "title": "Web LLM attacks",
+    "details": [
+     "PortSwigger Web Security Academy",
+     "Online, self-paced, written topic with hands-on labs",
+     "Free — the Academy is “a free online training center”; no certificate for this topic"
+    ],
+    "description": "How attackers abuse an LLM’s access to data and APIs, including prompt injection and insecure output handling, with labs. Background for today’s Mittwald breach through an AI-assistant interface.",
+    "url": "https://portswigger.net/web-security/llm-attacks"
+   },
+   {
+    "title": "Frontier AI Governance",
+    "details": [
+     "BlueDot Impact",
+     "Cohort-based, 40 hours, six-day intensive or six-week part-time, apply by 15 Nov",
+     "Free — “Completely free. No hidden costs.”; no certificate stated"
+    ],
+    "description": "Readings, exercises and facilitated discussion on how frontier AI is governed and how to weigh competing strategies. Context for Australia’s planned AI safety regulator and incident-reporting rules.",
+    "url": "https://bluedot.org/courses/ai-governance"
+   },
+   {
+    "title": "Securing Projects with OpenSSF Scorecard (LFEL1006)",
+    "details": [
+     "Linux Foundation",
+     "Online, self-paced, 60-90 minutes, 30 days of access",
+     "Free — listed at “$0 Course only” with a digital badge; no certificate listed"
+    ],
+    "description": "Using OpenSSF Scorecard to assess the security practices of open-source projects you depend on. A practical companion to today’s NEAR AI breach through a flaw in the open-source SGLang engine.",
+    "url": "https://training.linuxfoundation.org/express-learning/securing-projects-with-openssf-scorecard-lfel1006/"
+   }
+  ]
+ }
+}

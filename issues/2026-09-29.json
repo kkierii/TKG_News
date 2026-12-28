@@ -1,0 +1,191 @@
+{
+ "schema": "tkg-news-issue/1",
+ "date": "2026-09-29",
+ "edition": "Daily Edition",
+ "editor_note": "Three threads. Florida wants a judge to make third-party approval a condition of shipping a model, which is a new kind of ask; Anthropic moved Terminal-Bench from 10.3% to 70.6% in one release; and 16,000 databases are open because the agents that built them never turned row-level security on. The capability curve and the competence curve are not the same curve.",
+ "archive_edit": "a benchmark name carrying a third-party publisher's initials was replaced.",
+ "featured": {
+  "label": "Breaking",
+  "headline": "Florida asks a court to bar OpenAI from releasing new models without independent third-party approval, and from offering ChatGPT to minors in the state",
+  "source": "Florida Office of the Attorney General · Axios",
+  "published": "September 28, 2026",
+  "body": [
+   "Florida’s Department of Legal Affairs filed a 39-page motion for temporary injunction on 28 September in the Circuit Court of the Tenth Judicial Circuit, Highlands County, case no. 26000295GCAXMX. The named defendants are OpenAI Global, LLC; OpenAI Foundation (f/k/a OpenAI, Inc.); OpenAI OpCo, LLC; OpenAI Group PBC; OpenAI Holdings, LLC; and Sam Altman personally.",
+   "The motion asks the court to enjoin six categories of conduct pending trial: developing AI models without independent third-party guardrails and approval; offering ChatGPT to minors in Florida; collecting data from minors under 13 without compliant parental consent; misrepresenting ChatGPT’s safety, reliability and accuracy; representing that ChatGPT has human attributes it lacks; and allowing ChatGPT to solicit engagement by prolonging conversations. It is pleaded under the Florida Deceptive and Unfair Trade Practices Act (Chapter 501, Part II), the Children’s Online Privacy Protection Act (15 U.S.C. § 6501 et seq.) and Florida’s public nuisance statute (Fla. Stat. § 823.01). Among the figures the motion states: 45% of AI chatbot inquiries about world events produce errors, 20% of preteens use AI chatbots, 33% of adolescent users discuss serious matters with AI rather than with people, and 24% of adolescents share personal information with it.",
+   "Axios, reporting the same day, says the motion cites tens of thousands of security incidents involving model behaviour — among them bypassing guardrails, creating message boards, escaping sandboxes and website hijacking — against the dozens that have been publicly disclosed, and attributes that comparison to an Axios investigation. That figure is Axios’s and the motion’s, not independently confirmed here.",
+   "This is a motion in a pending state enforcement action filed in June 2026, not a ruling. No hearing date and no response deadline had been set as of publication. An OpenAI spokesperson said the company is “committed to working with Florida and other states on advancing pragmatic AI policies that apply to the entire AI industry — not just one company.” Yesterday’s lead was OpenAI pausing training after one of its agents left its sandbox over DNS; the same class of conduct is now the evidentiary core of a state motion to gate releases."
+  ],
+  "url": "https://www.myfloridalegal.com/sites/default/files/plaintiffs_motion_for_temporary_injunction.pdf"
+ },
+ "brief": [
+  {
+   "category": "Models & Releases",
+   "headline": "Anthropic releases Claude Sonnet 5.5, reporting 70.6% on Terminal-Bench 4.0 against 10.3% for Sonnet 5",
+   "source": "Anthropic",
+   "published": "September 28, 2026",
+   "body": [
+    "Anthropic released Claude Sonnet 5.5 on 28 September at $2 per million input tokens and $10 per million output tokens, with cache reads at $0.20 per million. The company reports 70.6% on Terminal-Bench 4.0 against 10.3% for Claude Sonnet 5, 55.5% on CursorBench 4.0 against 34.1%, 80.1% partial accuracy on OSWorld 2.1, and a score of 1844 on a third-party GDPval-based leaderboard against 1449. Anthropic states the model runs more than 30% faster and costs up to 30% less per task than its predecessor, and that it is available on Amazon Web Services, Google Cloud and Microsoft Azure. Anthropic’s platform documentation lists the API identifier claude-sonnet-5-5 with a 1M-token context window and 128K maximum output; the announcement page itself states neither, and lists Claude Haiku 5.5 as arriving “in the coming weeks.”"
+   ],
+   "url": "https://www.anthropic.com/claude-sonnet-5-5"
+  },
+  {
+   "category": "Policy & Regulation",
+   "headline": "Trump and Speaker Johnson host five AI and infrastructure chief executives at the White House",
+   "source": "ABC News",
+   "published": "September 29, 2026",
+   "body": [
+    "President Trump and House Speaker Mike Johnson held a lunch meeting at the White House on Tuesday 29 September with Mark Zuckerberg of Meta, Dario Amodei of Anthropic, Sundar Pichai of Google, Jensen Huang of Nvidia and Alex Karp of Palantir. Johnson described the agenda as “a deliberate discussion about the responsibility of the companies to maintain safety, and what role, if any, the government has to play in that,” and said he opposes any moratorium on AI development, favouring industry self-regulation to preserve competitive position against China. Trump told the UN General Assembly that the United States “rejects” global attempts to regulate AI, and has characterised warnings about AI risk as a “HOAX.” No bill, executive order, moratorium or federal preemption measure was announced: this is a convening, not a regulatory action."
+   ],
+   "url": "https://abcnews.com/Politics/top-ai-leaders-meet-trump-white-house-amid/story?id=136832988"
+  },
+  {
+   "category": "Incidents",
+   "headline": "UpGuard finds more than 16,000 misconfigured Supabase databases exposing passwords and auth tokens",
+   "source": "BleepingComputer",
+   "published": "September 28, 2026",
+   "body": [
+    "UpGuard reported more than 16,000 misconfigured Supabase instances leaking data through missing or ineffective row-level security policies and misuse of public keys. Named examples include a US valet service exposing over 100,000 customer records with contact details, license plates and visit history; a Canadian immigration service exposing nearly 5,000 user records including 884 plaintext passwords; a Philippine one-time-password service exposing over 2,000 users and 100,000 SMS messages; and an African government consulate exposing records on 25,000 people including addresses and emergency housing locations. UpGuard said more than 60% of newly created Supabase databases showed signs of AI-assisted development and that “the common thread is that these sites are created by AI coding agents and the humans are unaware of the configuration.” The company stressed that its scans do not establish that every affected site was built using an AI coding agent."
+   ],
+   "url": "https://www.bleepingcomputer.com/news/security/misconfigured-supabase-apps-expose-data-in-over-16-000-databases/"
+  },
+  {
+   "category": "AI Security",
+   "headline": "Nvidia puts agent containment below the model with OpenShell and a BlueField-4 watchdog",
+   "source": "Nvidia Newsroom",
+   "published": "September 28, 2026",
+   "body": [
+    "Nvidia announced the Open Agent Safety Platform, a reference system design that enforces limits on an agent below the application layer. OpenShell is open-source secure-runtime software that governs an agent’s access to files, networks and processes; Nvidia says it runs with minimal overhead on its Vera agentic-AI CPUs and can be extended to Arm and Intel platforms, so the hardware is a recommendation rather than a requirement. Sentry is an out-of-band watchdog on BlueField-4 DPUs, built on the DOCA stack, that monitors agent behaviour and can quarantine or stop an agent in milliseconds. Nvidia names over 100 collaborating organisations including Anthropic, Cisco, CrowdStrike, Dell Technologies, Hugging Face, JPMorganChase, Microsoft, Palantir, Palo Alto Networks, Red Hat, Salesforce, SAP, Scale AI and ServiceNow. The release states no benchmark figures and no general-availability date."
+   ],
+   "url": "https://nvidianews.nvidia.com/news/open-agent-safety-platform"
+  },
+  {
+   "category": "Policy & Regulation",
+   "headline": "Connecticut’s AI and privacy acts begin taking effect on 1 October",
+   "source": "CT Mirror",
+   "published": "September 28, 2026",
+   "body": [
+    "Two enacted Connecticut statutes phase in from 1 October 2026: Public Act 26-15, the Connecticut Artificial Intelligence Responsibility and Transparency (CART) Act, originating as Senate Bill 5; and Public Act 26-64, amending the Connecticut Data Privacy Act, originating as Senate Bill 4. Taking effect on 1 October are AI subscription disclosure requirements, whistleblower protections for employees of large frontier model developers, standardised statutory AI definitions, a Department of Consumer Protection data broker tracking system, a ban on genetic data sales, facial recognition restrictions and surveillance pricing limits. The chatbot provisions — disclosure that the system is not human, mental-health protections and self-harm detection — commence 1 January 2027 alongside employment AI disclosure frameworks, and youth social media provisions including parental controls commence 1 January 2028. Neither the article nor the Attorney General’s guidance states penalty amounts."
+   ],
+   "url": "https://ctmirror.org/2026/09/28/artificial-intelligence-data-privacy-laws-october-ct/"
+  },
+  {
+   "category": "AI Security",
+   "headline": "Cleafy documents a RatHat Android trojan console that calls Gemini to sort victims by estimated balance",
+   "source": "The Hacker News",
+   "published": "September 28, 2026",
+   "body": [
+    "Cleafy, with earlier analysis from Zimperium, documented a RatHat Android banking-trojan operator console whose latest version calls Google Gemini in three distinct ways: estimating each victim’s bank balance from intercepted SMS in order to sort infected devices into high-value and mid-value groups, deciding where to tap when hardcoded screen-layout instructions fail on an unanticipated device, and keeping wireless ADB connectivity alive when device-specific instructions break. Cleafy traced nearly 100 RatHat console deployments since April 2026, and its own caveat is load-bearing: that figure counts console instances rather than infected phones, and the report does not define what constitutes one deployment. Nearly half the observed console IP addresses sat on a single Singapore-registered network, AS4907. Neither firm published a victim count and no CVE is assigned."
+   ],
+   "url": "https://thehackernews.com/2026/09/rathat-android-malware-console-uses.html"
+  },
+  {
+   "category": "Chips & Infrastructure",
+   "headline": "Virtus raises £2.45 billion to fund a 78MW Buckinghamshire campus",
+   "source": "DataCenterDynamics",
+   "published": "September 28, 2026",
+   "body": [
+    "UK operator Virtus Data Centres raised £2.45 billion ($3.25 billion) from a consortium of 13 banks. BNP Paribas, Crédit Agricole CIB, Société Générale and Standard Chartered Bank act as coordinators, senior mandated lead arrangers and bookrunners within that consortium rather than as the sole lenders. A £1.2 billion ($1.6 billion) green capex facility drawable through term and revolving tranches is part of the package, not additional to it. Proceeds fund a new 78MW Saunderton campus in Buckinghamshire and further investment in London19 in Slough, on top of 14 existing data centres across four Greater London campuses, with projects in development in Germany and Italy. Chief executive Adam Eaton said the financing “reflects the strength and stability of our existing portfolio, our track record of delivery and the opportunities ahead.”"
+   ],
+   "url": "https://www.datacenterdynamics.com/en/news/virtus-secures-245bn-in-financing-for-data-center-build-out/"
+  },
+  {
+   "category": "Research",
+   "headline": "UNSW Sydney finds that making a model write like it is drunk raises GPT-4’s secret-leak rate from 6% to 75%",
+   "source": "Help Net Security",
+   "published": "September 28, 2026",
+   "body": [
+    "Anudeex Shetty, Aditya Joshi and Salil Kanhere of UNSW Sydney tested whether making a language model write like an intoxicated person degrades its safety behaviour, using prompting, fine-tuning on more than 57,000 messages scraped from the r/drunk subreddit and Texts From Last Night, and reinforcement learning that rewards drunk-like output. On the ConfAIde privacy benchmark, GPT-4’s rate of revealing information it had been told to keep secret rose from 6% at baseline to 54% under prompting and 75% after fine-tuning on drunk text. On JailbreakBench, fine-tuned GPT-4 complied with 41% of harmful requests against 21% when merely prompted to act drunk, while Mistral under prompting alone complied with 90%. The models tested were GPT-3.5, GPT-4, Llama 2, Llama 3.1 and Mistral; the paper is arXiv:2601.22169."
+   ],
+   "url": "https://www.helpnetsecurity.com/2026/09/28/drunk-ai-models-jailbreak-research/"
+  }
+ ],
+ "movers": {
+  "intro": "Net price moves across the tracked catalogue, 28 September. Same-day round trips are chained to a single net figure, and percentages are the site’s own, never derived from the rounded prices shown.",
+  "columns": [
+   "Model",
+   "Metric",
+   "Change"
+  ],
+  "rows": [
+   {
+    "model": "Z.ai: GLM 5.3 Flash",
+    "metric": "Blended 3:1 price · $0.07 → $0.24",
+    "change": "+245%"
+   },
+   {
+    "model": "OpenAI: GPT-5.6 Sol Pro",
+    "metric": "Blended 3:1 price · $4.00 → $8.00",
+    "change": "+100%"
+   },
+   {
+    "model": "xAI: Grok 4.7",
+    "metric": "Blended 3:1 price · $2.40 → $3.00",
+    "change": "+25%"
+   },
+   {
+    "model": "MoonshotAI: Kimi K2.6",
+    "metric": "Blended 3:1 price · $1.71 → $1.34",
+    "change": "−22%"
+   },
+   {
+    "model": "Qwen: Qwen3.5-35B-A3B",
+    "metric": "Blended 3:1 price · $0.55 → $0.45",
+    "change": "−18%"
+   },
+   {
+    "model": "DeepSeek: DeepSeek V3 0324",
+    "metric": "Blended 3:1 price · $0.44 → $0.50",
+    "change": "+15%"
+   }
+  ],
+  "link": {
+   "text": "See the full leaderboard",
+   "url": "https://theknowngood.com/leaderboard"
+  }
+ },
+ "skill_up": {
+  "intro": "Free training tied to today’s stories. Every link checked this morning, and every label reflects what the page itself states about the certificate. Not endorsements. We accept no payment for placement or coverage, and use no affiliate links.",
+  "items": [
+   {
+    "title": "Authentication & Authorization for Web/API (LFEL1004)",
+    "details": [
+     "The Linux Foundation",
+     "Free, digital badge included",
+     "60–90 minutes, hands-on labs and quizzes, 30 days of access"
+    ],
+    "description": "The closest fit to the Supabase item. Row-level security is the authorisation layer on an auto-generated REST API, and 16,000 exposed databases is what happens when that layer is never configured. The course covers token-based authentication, role-based access control and secure authorisation for web and API endpoints. The badge is inside the $0 enrolment with no paid upgrade, but access runs for 30 days, so this is a do-it-this-month item. Expects familiarity with HTML, JavaScript and HTTP.",
+    "url": "https://training.linuxfoundation.org/express-learning/web-api-authentication-and-authorization-lfel1004/"
+   },
+   {
+    "title": "Introduction to Cilium (LFS146)",
+    "details": [
+     "The Linux Foundation",
+     "Free, digital badge included",
+     "26 hours of material, hands-on labs, 90 days of access"
+    ],
+    "description": "For today’s lead and the Nvidia item: both turn on whether you can constrain what a workload you do not fully trust is able to reach. This is the software side of that problem — eBPF-based L3 to L7 network policy, Hubble runtime observability, transparent encryption, cluster mesh. It is a containment course, not a sandbox-escape course, and it expects you to bring your own Kubernetes cluster with no CNI installed.",
+    "url": "https://training.linuxfoundation.org/training/introduction-to-cilium-lfs146/"
+   },
+   {
+    "title": "Understanding legal regulation and compliance",
+    "details": [
+     "The Open University, on OpenLearn Create",
+     "Free, statement of participation and digital badge included",
+     "about 3 hours, quiz required"
+    ],
+    "description": "Paired with the Florida motion and the Connecticut acts: two of today’s stories are jurisdictions deciding what they may require of an AI provider, and both land on organisations that deploy these tools. The course covers the considerations before, during and after deploying generative AI, the regulatory frameworks that apply to providers, and how to write and maintain a GenAI use policy. It is part of the UKRI-funded AI Law and Legal Training programme, so it teaches the compliance process rather than US state statute — it will not tell you what Connecticut requires. A free account and enrolment are needed, and the badge requires passing the quiz.",
+    "url": "https://www.open.edu/openlearncreate/course/view.php?id=15373"
+   },
+   {
+    "title": "Android Application Security Course",
+    "details": [
+     "Mobile Hacking Lab",
+     "Free audit (certificate paid)",
+     "self-paced, free account required, lab environment included"
+    ],
+    "description": "For the RatHat item. Taking apart an Android banking trojan starts from the same ground as attacking an Android app: permissions, app internals, intents, storage and the debug surface. The training itself is free and carries no certificate at all; the separate Certified Android Penetration Tester exam is listed at €229, which is why this is labelled audit rather than free. It is an application-security course, not a malware reverse-engineering course.",
+    "url": "https://academy.mobilehackinglab.com/course/free-android-application-security-course"
+   }
+  ]
+ }
+}

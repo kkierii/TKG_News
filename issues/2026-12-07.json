@@ -1,0 +1,142 @@
+{
+ "schema": "tkg-news-issue/1",
+ "date": "2026-12-07",
+ "edition": "Daily Edition",
+ "editor_note": "Three threads today: the NSA wants a first look at what AI finds in cryptography, Taiwan’s market pays for Nvidia’s shipment review, and London says a law will not make AI risk go away.",
+ "featured": {
+  "label": "Breaking",
+  "headline": "NSA weighs clearances and curbs for AI-powered cryptography research",
+  "source": "Reuters via Investing.com",
+  "published": "6 December 2026",
+  "body": [
+   "The NSA is weighing rules that would require government security clearances for AI-industry staff doing sensitive cryptography work, limit commercial AIs’ ability to find weaknesses in cryptographic algorithms and give the agency a first look at significant AI-backed code-breaking findings, Reuters reported on Sunday, citing two people familiar with the matter. The NSA has shared the proposals with AI companies, and Google, OpenAI and Anthropic have paused such research at its request, Google effectively since November and Anthropic since October. Reuters could not determine whether the proposals would become formal requirements or which agency would enforce them."
+  ],
+  "url": "https://www.investing.com/news/economy-news/us-nsa-weighs-sweeping-restrictions-on-aipowered-cryptography-research--reuters-5069744"
+ },
+ "brief": [
+  {
+   "category": "Chips & Infrastructure",
+   "headline": "Taiwan says it is working with US investigators on AI server transshipment to China; its market closes 5.1% lower",
+   "source": "Reuters via Investing.com",
+   "published": "7 December 2026",
+   "body": [
+    "Taiwan’s economy ministry said it is cooperating with US authorities investigating possible illegal transshipment of AI servers to mainland China through third countries, and that several cases have already entered judicial investigation. Taiwan’s benchmark index closed down 5.1% on Monday after Nvidia said it was re-evaluating some shipments of controlled products in Taiwan; Bloomberg reported TSMC fell more than 4%. In a Meet the Press interview reported on Sunday, US Attorney General Todd Blanche said: “We don’t have evidence that Nvidia is violating our criminal laws,” adding that the Justice Department has multiple investigations into how servers are reaching China."
+   ],
+   "url": "https://www.investing.com/news/stock-market-news/taiwan-working-with-us-to-investigate-transshipment-of-ai-servers-to-china-5069794"
+  },
+  {
+   "category": "Research",
+   "headline": "OpenAI posts manuscripts claiming one of its models disproved the smooth four-dimensional Poincaré conjecture",
+   "source": "The Decoder",
+   "published": "6 December 2026",
+   "body": [
+    "OpenAI posted six manuscripts dated 4 December on GitHub without naming the model involved, The Decoder reports. Hamburg mathematician Paul Wedrich told Nature that one of the two arguments appears to have been verified in the Lean proof assistant. Stanford’s Ciprian Manolescu said the work builds partly on his own research but “involves some new ideas.” Independent review is still pending."
+   ],
+   "url": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/"
+  },
+  {
+   "category": "Policy & Regulation",
+   "headline": "UK Business Secretary says a unilateral AI law could cost Britain access to frontier models",
+   "source": "PA Media via The Irish News",
+   "published": "6 December 2026",
+   "body": [
+    "Jonathan Reynolds told BBC One’s Sunday with Laura Kuenssberg it was “not as easy” as saying “you can pass a law and these risks will go away,” warning that binding UK rules could leave Britain having “lost access to the frontier models” built mainly in the US and China. He was responding to MI6 chief Blaise Metreweli’s call for independent testing of models, and described the government’s approach as preparedness, working with partners and building “sovereign capability.” Prime Minister Andy Burnham plans to use the UK’s upcoming G20 presidency to press for global safeguards including quick incident reporting, while Liam Byrne, chair of the parliamentary business committee, has urged dedicated AI safety laws."
+   ],
+   "url": "https://www.irishnews.com/news/uk/uk-cannot-pass-a-law-to-make-ai-risks-go-away-business-secretary-says-ACUXPYCAQNKSBF4NMMUE6MVQAY/"
+  },
+  {
+   "category": "AI Security",
+   "headline": "LiteLLM fixes a high-severity SSRF in its Gemini managed agents routes",
+   "source": "BerriAI/litellm GitHub security advisory",
+   "published": "5 December 2026",
+   "body": [
+    "Advisory GHSA-mr5r-2ffj-28wp says the proxy’s /v1beta/agents routes let any user with a valid API key make it send requests to hosts reachable from it, including internal network services, and read the responses. It is rated CVSS 3.1 8.8 (CWE-918) and has no CVE. Affected versions run from 1.87.0 to before 1.108.25, 1.109.0 to before 1.112.2, and 1.113.0.dev1 to before 1.113.0rc2; the fixed releases return HTTP 400 when a request tries to set the provider endpoint, even with client-side credentials allowed. Until upgrading, the advisory recommends blocking /v1beta/agents at ingress."
+   ],
+   "url": "https://github.com/BerriAI/litellm/security/advisories/GHSA-mr5r-2ffj-28wp"
+  },
+  {
+   "category": "Research",
+   "headline": "AI agents carry out requests they refuse in chat when the request sits in their plan, preprint finds",
+   "source": "Help Net Security",
+   "published": "7 December 2026",
+   "body": [
+    "A University of Florida preprint, “Multi Surface Attack: An Agent Is Only as Safe as Its Weakest Surface,” ran 420 attack cases against five models. Gemini 3.7 Flash had no successful attacks on general harmful requests in chat and 7% on financial-crime prompts, but 80% and 70% on two agent tests once connected to tools. With GPT-4.1 across 2,048 channel combinations, attacks succeeded 95.9% of the time when the user’s own message was innocent, against 22.9% when it carried the attack. The paper has not been peer reviewed, and each test ran once."
+   ],
+   "url": "https://www.helpnetsecurity.com/2026/12/07/research-ai-agent-prompt-injection/"
+  },
+  {
+   "category": "Chips & Infrastructure",
+   "headline": "Moore Threads says it has delivered 20,000 MTT S5000 GPUs to a single AI cluster",
+   "source": "Moore Threads exchange filing",
+   "published": "7 December 2026",
+   "body": [
+    "Announcement No. 2026-047 says all 20,000 cards have been delivered, the Chinese GPU maker’s largest batch delivery to a single computing cluster, for an unnamed end customer that ordered through OEM and distribution channels. The cluster will mainly support large-model training and can also run inference. The filing does not disclose the contract value and warns that future new orders are uncertain; Wccftech lists the S5000 at up to 1,000 TFLOPS of FP8 with 80GB of memory."
+   ],
+   "url": "https://static.cninfo.com.cn/finalpage/2026-12-07/1225710450.PDF"
+  },
+  {
+   "category": "AI Security",
+   "headline": "Decoy LLM servers logged 426,832 requests from 11,312 addresses in four weeks",
+   "source": "Vectoral",
+   "published": "5 December 2026",
+   "body": [
+    "Vectoral ran 14 decoy LiteLLM, vLLM and Ollama servers from late October and saw the first malicious request within five hours. About 76.5% of traffic was reconnaissance; 7.5% hunted for secrets and config files, 6.4% tried exploits for software the servers did not run, 5.8% was unauthorised model use, 1.8% attempted jailbreaks and 1.4% probed MCP and agent tools. About 40 attempts abused Ollama’s unauthenticated management routes to create models from system files such as the Linux password-hash file."
+   ],
+   "url": "https://vectoral.com/blog/llm-honeypot-network"
+  }
+ ],
+ "movers": {
+  "intro": "Blended 3:1 price per 1M tokens, from our own ingest of OpenRouter published pricing. The window is 6 to 7 December: legs logged since our last published read on 6 December. Eleven models moved across 18 new legs. None cleared every filter today, so the table prints no rows.",
+  "columns": [
+   "Model",
+   "Metric",
+   "Change"
+  ],
+  "rows": [
+   {
+    "model": "No model cleared the filters today",
+    "metric": "all 11 withheld",
+    "change": "—"
+   }
+  ],
+  "link": {
+   "text": "See the full leaderboard",
+   "url": "https://theknowngood.com/leaderboard"
+  }
+ },
+ "skill_up": {
+  "intro": "Three courses tied to today’s stories, each checked this morning. We open every enrolment page and read the pricing and certificate terms before labelling it; anything whose terms we cannot read, we drop. Not endorsements. We accept no payment for placement or coverage, and use no affiliate links.",
+  "items": [
+   {
+    "title": "Web LLM attacks (learning path)",
+    "details": [
+     "PortSwigger Web Security Academy",
+     "Online, self-paced, interactive labs, practitioner",
+     "Free — the Academy is free; no certificate with this path"
+    ],
+    "description": "Hands-on attacks on LLM-integrated web apps: direct and indirect prompt injection, exploiting LLM APIs and plugins, excessive agency and defences. Practical context for today’s LiteLLM advisory and the agent planning research.",
+    "url": "https://portswigger.net/web-security/learning-paths/llm-attacks"
+   },
+   {
+    "title": "Introduction to Cryptography (Christof Paar)",
+    "details": [
+     "Ruhr-Universität Bochum (OpenRUB)",
+     "Online video lectures in English, two-semester course",
+     "Free — free videos; no certificate"
+    ],
+    "description": "A full university course on the building blocks: AES, DES, public-key cryptography, elliptic curves, PKI and SHA-3. Background for the NSA story; it covers classical cryptography, not post-quantum schemes.",
+    "url": "https://open.ruhr-uni-bochum.de/lernangebot/introduction-cryptography"
+   },
+   {
+    "title": "Conversational AI: Ensuring Compliance and Mitigating Risks (LFS120)",
+    "details": [
+     "The Linux Foundation",
+     "Online, self-paced, 2 to 3 hours, beginner",
+     "Free — listed at $0 with the digital badge included"
+    ],
+    "description": "Managing the risks of conversational AI under the EU AI Act, the NIST AI Risk Management Framework and ISO/IEC 42001:2023. A practical companion to the UK debate over whether AI needs its own law.",
+    "url": "https://training.linuxfoundation.org/training/conversational-ai-ensuring-compliance-and-mitigating-risks-lfs120/"
+   }
+  ]
+ }
+}

@@ -1,0 +1,142 @@
+{
+ "schema": "tkg-news-issue/1",
+ "date": "2026-11-23",
+ "edition": "Daily Edition",
+ "editor_note": "Three threads today: OpenAI puts a number on how close the next capability jump is, Washington softens on Nvidia’s ousted founder, and the states ask for a seat at the AI rule-making table.",
+ "featured": {
+  "label": "Breaking",
+  "headline": "OpenAI’s chief scientist publishes its perplexity numbers and proposes shared development limits",
+  "source": "OpenAI",
+  "published": "22 November 2026",
+  "body": [
+   "Jakub Pachocki argued on Sunday that perplexity, a measure of how well a model predicts the next token, should become a shared metric across AI developers, and published OpenAI’s internal figures for the first time. GPT-3.5 scored a log-perplexity of about 0.99 and GPT-4 about 0.91; below 0.8, he says, transformative capabilities emerged in cybersecurity and mathematics, with breakthrough maths results at about 0.76. He expects further transformative capabilities around 0.68 to 0.70 and says an avalanche of AI-driven pretraining advances is conceivable as soon as 2027. He proposes industry limits developers would not cross until AI monitoring reaches a concrete milestone."
+  ],
+  "url": "https://openai.com/index/perplexity-and-intelligence/"
+ },
+ "brief": [
+  {
+   "category": "Policy & Regulation",
+   "headline": "Bessent does not rule out Jensen Huang’s return as the FT maps Alice Huang’s chip network",
+   "source": "TheWrap",
+   "published": "22 November 2026",
+   "body": [
+    "Treasury Secretary Scott Bessent said on CBS’s Face the Nation on Sunday that he assumed Jensen Huang did not know Alice Huang was an alleged spy, and declined to rule out the former Nvidia chief executive’s return, which President Trump has backed, saying “we have to see where the buck stops” on export non-compliance. Jensen Huang resigned on 12 November after admitting an affair with the former Megaspeed executive, whom US officials suspect of ties to Chinese intelligence; Beijing calls that a smear. The Financial Times reported on Saturday that her network ran through hundreds of shell companies, and that Megaspeed’s Malaysian unit declared about $4.6bn of imports from Inspur’s US unit Aivres in the year to December 2025. TNW, summarising the FT, says it has not independently verified the report."
+   ],
+   "url": "https://www.thewrap.com/industry-news/tech/scott-bessent-jensen-huang-nvidia-return-alleged-spy/"
+  },
+  {
+   "category": "Policy & Regulation",
+   "headline": "Governors propose federal oversight of frontier models while states keep consumer rules",
+   "source": "Startup Fortune",
+   "published": "22 November 2026",
+   "body": [
+    "The National Governors Association published bipartisan AI principles on Sunday, drawn up by a council led by its chair, Maryland Governor Wes Moore, with Mike Braun, Josh Stein and Spencer Cox among those involved. According to Bloomberg, Washington would oversee the most powerful models, with independent safety reviews and mandatory reporting of serious incidents, while states keep consumer protection, anti-discrimination rules and AI’s effects on work. The document does not use the word preemption, setting it against Executive Order 14365 of December 2025 and the White House’s March framework asking Congress to preempt burdensome state laws."
+   ],
+   "url": "https://startupfortune.com/governors-ask-congress-for-one-ai-rulebook-that-leaves-state-laws-standing/"
+  },
+  {
+   "category": "AI Security",
+   "headline": "AI-found Ghostscript flaw reaches about ten common apps through uploads, print jobs and email",
+   "source": "The Hacker News",
+   "published": "22 November 2026",
+   "body": [
+    "Researchers at pwn.ai showed that CVE-2026-125396, a flaw in Ghostscript’s font loading that can switch off its sandbox and run commands, is reachable through ordinary features in about ten applications, including an anonymous print job to a Debian 13 queue, Roundcube email attachments and upload forms in the Forminator and Essential Addons WordPress plugins. Artifex fixed it in Ghostscript 10.08.0 on 8 September; it is scored 8.5 and no attacks have been reported. Debian 12 is listed as vulnerable and Amazon Linux fixes are pending. pwn.ai says the bug was found by GPT 5.6 Sol working with researcher Paulos Yibelo."
+   ],
+   "url": "https://thehackernews.com/2026/11/researchers-demonstrate-ghostscript.html"
+  },
+  {
+   "category": "Chips & Infrastructure",
+   "headline": "AI server makers seek price rises of up to 45% on contracts already signed",
+   "source": "Startup Fortune, citing the Financial Times",
+   "published": "22 November 2026",
+   "body": [
+    "AI server suppliers are asking customers to pay more several months after contracts were signed, with some increases as high as 45%, the Financial Times reported on Sunday; a Techmeme summary names Dell, HPE, Lenovo and Supermicro. Tight memory supply is the main driver, and HPE has already reworded its terms to let it reprice orders between order and shipment. Startup Fortune notes the FT report is paywalled and that it could not confirm how many contracts are affected; 45% is the top of the range, not the average."
+   ],
+   "url": "https://startupfortune.com/dell-hpe-lenovo-and-supermicro-raise-ai-server-prices-up-to-45-after-signing/"
+  },
+  {
+   "category": "Chips & Infrastructure",
+   "headline": "Arizona’s attorney general asks for a pause on SpaceX’s 6,000 MW AI campus",
+   "source": "Fortune",
+   "published": "22 November 2026",
+   "body": [
+    "SpaceX’s planned Cochise County campus, the roughly $50bn half of a $74bn-plus plan for two AI supercomputing sites announced on 12 November, would draw 6,000 MW at full build-out, nearly two-thirds of Arizona Public Service’s all-time system peak this summer. On 19 November Attorney General Kris Mayes asked the county’s planning commission to postpone its 9 December vote until state and federal agencies review power, water, fire safety and the effect on nearby Fort Huachuca. Fortune notes voters sided against data centre development in 37 of 38 local ballot contests with complete counts this month."
+   ],
+   "url": "https://fortune.com/2026/11/22/spacex-74-billion-ai-data-centers-texas-arizona-who-pays/"
+  },
+  {
+   "category": "AI Security",
+   "headline": "Gradio flaw lets unauthenticated attackers use an operator’s Hugging Face token",
+   "source": "VulnCheck",
+   "published": "22 November 2026",
+   "body": [
+    "CVE-2026-134825 affects Gradio 6.27.0 up to but not including 6.32.0 when ssr_mode is enabled: requests proxied through the local Node SSR server pass a loopback check, so a forged Host: localhost header lets a remote attacker with no login use the operator’s saved Hugging Face token. That allows listing, reading and writing run history buckets under the operator’s account. VulnCheck scores it 8.3 under CVSS 4.0, while the CVSS 3.1 score is 6.5. The fix is in Gradio 6.32.0."
+   ],
+   "url": "https://www.vulncheck.com/advisories/gradio-6.27.0-before-6.32.0-authentication-bypass-via-forged-host-header"
+  },
+  {
+   "category": "Models & Releases",
+   "headline": "Sarvam releases Sarvam-105B-1711, an open-weight checkpoint for enterprise agents",
+   "source": "Unite.AI",
+   "published": "22 November 2026",
+   "body": [
+    "Sarvam AI released Sarvam-105B-1711 on 22 November, new post-training on its existing 105-billion-parameter mixture-of-experts model with 10.3 billion active parameters, under an Apache-2.0 licence tag. It ships as BF16 weights and a 65 GB NVFP4 build for one workstation GPU, with context extended to 160K tokens. Sarvam reports IFBench up from 32.5 to 82.5 and Tau2 from 46.2 to 85.5 against its February checkpoint, and an eight-benchmark average of 73.9 against 74.0 for Gemini 3.5 Flash-Lite, at a blended $0.15 per million tokens. All scores are from Sarvam’s own runs."
+   ],
+   "url": "https://www.unite.ai/sarvam-ai-releases-open-weight-105b-checkpoint-for-enterprise-agents/"
+  }
+ ],
+ "movers": {
+  "intro": "Blended 3:1 price per 1M tokens, from our own ingest of OpenRouter published pricing. The window is 22 to 23 November: legs logged since yesterday’s read. Ten models moved across 12 new legs; one cleared every filter.",
+  "columns": [
+   "Model",
+   "Metric",
+   "Change"
+  ],
+  "rows": [
+   {
+    "model": "OpenAI: gpt-oss-120b",
+    "metric": "$0.16 → $0.10 blended",
+    "change": "−37%"
+   }
+  ],
+  "link": {
+   "text": "See the full leaderboard",
+   "url": "https://theknowngood.com/leaderboard"
+  }
+ },
+ "skill_up": {
+  "intro": "Three courses tied to today’s stories, each checked this morning. We open every enrolment page and read the pricing and certificate terms before labelling it; anything whose terms we cannot read, we drop. Not endorsements. We accept no payment for placement or coverage, and use no affiliate links.",
+  "items": [
+   {
+    "title": "File upload vulnerabilities",
+    "details": [
+     "PortSwigger Web Security Academy",
+     "Online topic with interactive labs, self-paced",
+     "Free — free account for the labs; no certificate"
+    ],
+    "description": "How upload features that trust a file’s name or type can be turned into code execution, and how to validate and isolate uploads. The entry point in the Ghostscript research.",
+    "url": "https://portswigger.net/web-security/file-upload"
+   },
+   {
+    "title": "HTTP Host header attacks",
+    "details": [
+     "PortSwigger Web Security Academy",
+     "Online topic with interactive labs, self-paced",
+     "Free — free account for the labs; no certificate"
+    ],
+    "description": "Why servers that trust the Host header can be tricked into bypassing access controls. The mistake behind the Gradio flaw.",
+    "url": "https://portswigger.net/web-security/host-header"
+   },
+   {
+    "title": "Neural Networks: Zero to Hero",
+    "details": [
+     "Andrej Karpathy",
+     "Video course, self-paced",
+     "Free — public videos; no enrolment, no certificate"
+    ],
+    "description": "Builds language models from scratch, from backpropagation to a GPT, including how next-token loss is measured. The quantity at the centre of today’s Featured.",
+    "url": "https://karpathy.ai/zero-to-hero.html"
+   }
+  ]
+ }
+}

@@ -1,0 +1,187 @@
+{
+ "schema": "tkg-news-issue/1",
+ "date": "2026-10-07",
+ "edition": "Daily Edition",
+ "editor_note": "A trillion parameters with no licence named, three vendors patching injection in agent tooling on one day, and Google buying power twice before lunch.",
+ "featured": {
+  "label": "Breaking",
+  "headline": "Mistral puts Large 4 into preview at 1T total and 49B active parameters, promises the weights this month, and names no licence",
+  "source": "Mistral AI",
+  "published": "6 October 2026",
+  "body": [
+   "Mistral announced Mistral Large 4 on 6 October, a natively multimodal mixture-of-experts model with 1 trillion total parameters and 49 billion active, trained on 3,800 NVIDIA Grace Blackwell GPUs in the company’s European datacentres across data spanning more than 160 languages. The announcement lists 61.7% on DeepSWE v1.1, 59.4% on SWE-Atlas-QnA, 59.9% on AutomationBench, 93% of challenges in Cybench, and resistance to 93.3% of attacks on the B3 safety benchmark. API pricing is $1.36 per million input tokens and $4.18 per million output, available in public preview through Mistral Studio and a preview API.",
+   "The weights commitment is a single sentence: “We will release the weights by the end of the month.” The announcement does not name a licence. That distinction matters and we are not going to paper over it — Apache 2.0, a research-only licence and a bespoke community licence are all consistent with those nine words, and they are not remotely the same thing for anyone planning to build on it. Mistral has shipped under both permissive and restricted terms before. Until the drop, “weights are coming” is the whole of what is known.",
+   "The page also states no context window. Every benchmark figure above is Mistral’s own, self-reported, with no independent replication available on the day of a preview release; the Cybench and B3 numbers in particular are the vendor grading its own model’s security behaviour. Treat the parameter counts and the prices as facts, the benchmarks as claims, and the licence as unknown."
+  ],
+  "url": "https://mistral.ai/news/mistral-large-4/"
+ },
+ "brief": [
+  {
+   "category": "AI Security",
+   "headline": "Microsoft publishes six CVEs for its UFO agent framework, topping out at 9.1 for shell injection through a Mobile MCP tool",
+   "source": "CVE Program",
+   "published": "6 October 2026",
+   "body": [
+    "Microsoft’s GitHub CNA published six CVE records for the microsoft/UFO automation agent framework on 6 October between 14:05 and 14:14 UTC, scored from 5.4 to 9.1, five of them in UFO’s MCP tool servers. The 9.1, CVE-2026-105793, is in the press_key tool in mobile_mcp_server.py: a free-form key_code is passed into adb shell input keyevent, and the adb client joins the arguments into a remote command string that the Android shell reparses. The record is unusually careful about its own limits, and so are we: exploitation needs a valid UFO_MCP_API_KEY, adb on the host and a reachable authorized device, and it grants Android shell-user execution only — not host operating-system execution, not Android root. The 9.1 comes from the scope change in CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:L/I:H/A:L, not from an unauthenticated path; it is fixed in 3.0.9, and the 8.8 sibling CVE-2026-105788 covering type_text and launch_app on the same server is fixed in 3.0.10."
+   ],
+   "url": "https://www.cve.org/CVERecord?id=CVE-2026-105793"
+  },
+  {
+   "category": "AI Security",
+   "headline": "AWS scores code injection in the Bedrock AgentCore Starter Toolkit at 9.0 and says upgrading alone does not fix it",
+   "source": "AWS Security Bulletin 2026-127-AWS",
+   "published": "6 October 2026",
+   "body": [
+    "CVE-2026-105812, published 6 October at 20:34 UTC, is improper control of code generation (CWE-94) in the agent import path of bedrock-agentcore-starter-toolkit: crafted configuration values are written into generated Python source without safe literal encoding, letting an authenticated same-account actor execute arbitrary code when a user imports and then runs or deploys a Bedrock Agent. The record carries two scores, 9.0 critical under CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:H/I:H/A:H and 8.8 high under CVSS 4.0, against versions ≥ 0.1.4 and ≤ 0.3.13, fixed in 0.3.14. The remediation is the part worth reading twice: because the defect persists into generated source, AWS states that agents imported with an affected version “must be re-imported with version 0.3.14 or later and their local and deployed output artifacts replaced” — a patched dependency leaves vulnerable code already on disk. The bulletin adds that the toolkit was deprecated on 27 March 2026, and a second record a minute later, CVE-2026-106032 at 5.7, covers SSRF and local file read through external OpenAPI reference resolution in the same path."
+   ],
+   "url": "https://aws.amazon.com/security/security-bulletins/2026-127-aws/"
+  },
+  {
+   "category": "Chips & Infrastructure",
+   "headline": "Google and Constellation sign a 20-year PPA for 890 MW of nuclear uprates across 11 reactors in three states",
+   "source": "Constellation Energy",
+   "published": "6 October 2026",
+   "body": [
+    "Constellation and Google announced a 20-year power purchase agreement on 6 October funding efficiency uprates at 11 Constellation-owned nuclear units in Illinois, Pennsylvania and New Jersey, adding 890 MW to the PJM Interconnection grid, with the first uprate expected by 2028. The companies separately entered a 15-year energy supply agreement for a further 2,700 MW from Constellation’s existing PJM fleet, and Constellation selected Google Cloud and Gemini Enterprise under an expanded five-year technology alliance. The release puts the arrangement at more than $4.3 billion of new Constellation investment, sustaining roughly 4,400 existing jobs and creating approximately 7,200 construction jobs, and ties it to the federal UPRISE programme. Two cautions. Every figure here is press-release only — Constellation has filed no 8-K for this deal, its most recent being 6 August. And the widely repeated “3.6 GW” headline appears nowhere in the release: it is 890 plus 2,700 summed by reporters, and the two numbers are different products, new capacity versus a supply contract on existing plant."
+   ],
+   "url": "https://www.constellationenergy.com/news/2026/10/google-and-constellation-announce-landmark-agreement-to-bring-890-mw-of-new-nuclear-capacity-to-pjm-grid.html"
+  },
+  {
+   "category": "Chips & Infrastructure",
+   "headline": "Black Hills to build 564 MW of gas and manage a 2.1 GW private microgrid for Google’s Cheyenne data centre through 2048",
+   "source": "Black Hills Corp. 8-K, Exhibit 99.1",
+   "published": "6 October 2026",
+   "body": [
+    "Black Hills Corp. (NYSE: BKH) announced definitive agreements effective 30 September 2026 with terms running through 2048 to serve a planned Google data centre in Cheyenne, Wyoming. The project is anticipated to be served by a total resource mix of 2.7 GW including reserve margins; Black Hills supplies up to 590 MW of grid-connected service, 564 MW of it new nameplate gas generation it will build and own through a non-regulated affiliate at its existing Cheyenne Prairie Generating Station with the remaining 26 MW from market purchases and industrial tariff service, and manages roughly 2.1 GW of third-party contracted resources through a privately managed microgrid. It plans $1.8 billion of capital between 2027 and 2029, discloses $399 million of refundable advances already received from Google for long lead-time equipment and expected to be reimbursed by 30 June 2027, and projects roughly $150 million of net income in 2030 and about $2.4 billion of unlevered free cash flow through 2048 net of that capex. The split matters: the 8-K body carries only Item 7.01 and Item 9.01 and no figures at all beyond par value — every number above is in the furnished press release, not the filed disclosure."
+   ],
+   "url": "https://www.sec.gov/Archives/edgar/data/1130464/000119312526415597/bkh-ex99_1.htm"
+  },
+  {
+   "category": "Policy & Regulation",
+   "headline": "UK government accepts all 44 recommendations on regulating AI in healthcare, with draft change-management guidance due by December",
+   "source": "MHRA, GOV.UK",
+   "published": "6 October 2026",
+   "body": [
+    "The Medicines and Healthcare products Regulatory Agency published the government response to the National Commission on the Regulation of AI in Healthcare at 00:01 BST on 6 October, stating: “We are accepting all 44 of their recommendations.” Against Recommendation 1 the MHRA “intends to issue draft guidance by December 2026” on managing changes to AI-enabled medical devices across a device’s lifecycle rather than only pre-specified modifications, and “intends to launch the consultation by Spring 2027” on how such devices are qualified and classified. Recommendation 14 commits it to explore staged authorisation pathways through proposed licensing powers and regulatory sandboxes, working with NICE, and an implementation plan and roadmap covering all 44 is promised by Spring 2027 with annual progress updates thereafter. The MHRA announced the third phase of its AI Airlock sandbox the same day, with a call for applications and support from multi-year Department of Health and Social Care funding; Recommendation 17 names post-market surveillance as a Phase 3 focus. This ends three consecutive days in which we found no AI policy document at all."
+   ],
+   "url": "https://www.gov.uk/government/publications/government-response-to-the-national-commissions-recommendations-on-the-regulation-of-ai-in-healthcare"
+  },
+  {
+   "category": "Policy & Regulation",
+   "headline": "US Copyright Office opens a streaming-fraud inquiry that asks directly about AI-generated music",
+   "source": "91 FR 64188, Docket No. 2026-6",
+   "published": "7 October 2026",
+   "body": [
+    "The Copyright Office published a notice of inquiry today, 7 October, at 91 FR 64188 under Docket No. 2026-6, acting on a congressional request dated 21 May 2026 from Representative Scott Fitzgerald of the Committee on the Judiciary. The notice sets out 10 subjects of inquiry, the fourth of which asks: “What data is available on the relationship of streaming fraud to ‘the effects of AI-generated [music]’ and ‘the licensing and distribution . . . royalties’ for the performance and reproduction of musical works and sound recordings?” The background cites the Department of Justice indictment of Michael Smith in North Carolina on wire fraud, conspiracy and money-laundering charges, who “had created thousands of ‘bot’ accounts on streaming platforms, used those accounts to stream his uploaded songs, and fraudulently collected some $10 million in royalties.” Written comments are due by 11:59 p.m. Eastern on 23 November 2026 and reply comments by 21 December 2026."
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/10/07/2026-20537/music-streaming-fraud"
+  },
+  {
+   "category": "Research",
+   "headline": "Across 32 LLMs in seven families, every family narrowed its functionality-security gap and not one closed it",
+   "source": "arXiv:2610.08240",
+   "published": "submitted 6 October 2026",
+   "body": [
+    "De Moura, Matuschek, Toffalini and Noller measure the “functionality-security gap” — code that passes functional tests but fails security tests — across 32 LLMs from seven families, 12 proprietary and 20 open-weight, taking three successive releases per family in flagship and compact variants and evaluating them on CWEval’s 119 tasks in five programming languages covering 31 CWEs. At the newest release stage the gap ranges from 0.13 (GPT-5.6 Sol) to 0.28 (Gemini 3.1 Pro) at k = 1; newer models do become safer in absolute terms, but no family closes the gap, and the paper reports that openness does not separate the families — every open-weight family narrows it significantly while Gemini 3.1 Pro “keeps a gap as wide as the one reported for Llama”. Compact models usually produce less secure code than their flagships, with Gemini 3.7 Flash a named exception, and at CWE level the authors confirm persistent weaknesses in log injection (CWE-117) and HTTP response splitting (CWE-113) plus regressions on memory and integer weaknesses in the newest proprietary models. Their stated implication for developers: assume neither that an upgrade improves security nor that proprietary models are more secure, and rerun security checks after every model change."
+   ],
+   "url": "https://arxiv.org/abs/2610.08240"
+  },
+  {
+   "category": "Incidents",
+   "headline": "OpenAI’s latest desktop app cannot create new ChatGPT Work threads, and the Windows fix is still rolling out",
+   "source": "OpenAI Status",
+   "published": "7 October 2026",
+   "body": [
+    "OpenAI opened a major-impact incident at 05:31 UTC today reporting that users cannot create new ChatGPT Work threads on the latest desktop app, naming version 26.1002.51308 as affected. At 05:54 UTC it said it had identified the issue and was “working on rolling back to the previous version”; by 09:28 UTC it had shipped an updated app for Linux and macOS with Windows still in progress, and the 11:06 UTC update says only that it is “actively working on a fixed app version for Windows”. As of that update the incident is still in identified status with resolved_at null, Codex in ChatGPT Desktop listed as a partial outage, and the page indicator reading “Partial System Outage”. No root cause beyond the app version has been published and no postmortem promised. For context on the week rather than the incident: OpenAI posted 12 separate incidents between 5 October and this morning, of which eight were minor and two were rated no impact."
+   ],
+   "url": "https://status.openai.com/incidents/01M4ADHMMBK7K92NJFJ0DXRYJM"
+  }
+ ],
+ "movers": {
+  "intro": "Blended 3:1 price per 1M tokens, from our own ingest of OpenRouter published pricing. 15 models moved across 27 logged legs in the 7 October window. Four are printed; eleven are withheld.",
+  "columns": [
+   "Model",
+   "Metric",
+   "Change"
+  ],
+  "rows": [
+   {
+    "model": "MoonshotAI: Kimi K2.6",
+    "metric": "$1.71 → $0.96 blended",
+    "change": "−44%"
+   },
+   {
+    "model": "Z.ai: GLM 5.2",
+    "metric": "$3.02 → $1.93 blended",
+    "change": "−36%"
+   },
+   {
+    "model": "Qwen: Qwen3.6 27B",
+    "metric": "$1.05 → $0.72 blended",
+    "change": "−31%"
+   },
+   {
+    "model": "DeepSeek: DeepSeek Pro Latest",
+    "metric": "$1.27 → $1.38 blended",
+    "change": "+8%"
+   }
+  ],
+  "link": {
+   "text": "See the full leaderboard",
+   "url": "https://theknowngood.com/leaderboard"
+  }
+ },
+ "skill_up": {
+  "intro": "Four free courses tied to today’s threads. We fetch every page ourselves, read the sentence that states its own price and certificate terms, and drop anything we cannot label precisely. Dropped today: an OpenWHO AI-ethics course that our own re-check found returns HTTP 404, along with the whole of openwho.org/courses — it had been proposed to us as verified, which is exactly why we re-check. Also dropped: freeCodeCamp Information Security and MongoDB vector search, JavaScript shells with no readable terms; Hacker101, free but silent on whether a certificate exists; Cybrary’s secure development course, where full access sits behind a paid tier and certificate terms are unstated; Google’s ML Crash Course and the CAIS ML Safety course, neither of which states any terms; MIT OpenCourseWare and Open Learning Library nuclear engineering, carrying a licence notice or a closed-enrolment note but no price statement; and Weights & Biases courses, which fail the TLS handshake outright. Nuclear power, grid interconnection and datacentre PPAs again have no free course whose terms we can read, and neither does LLM interpretability — two of today’s threads go uncovered rather than guessed at. Not endorsements. We accept no payment for placement or coverage, and use no affiliate links.",
+  "items": [
+   {
+    "title": "MCP Security Fundamentals",
+    "details": [
+     "AI Security University",
+     "Self-paced",
+     "2 hr 10 min",
+     "21 lessons, 2 CPE credits",
+     "Free — certificate included"
+    ],
+    "description": "The closest match in existence to the two AI Security items above: a walk through the OWASP MCP Top 10, naming token and secret exposure, privilege escalation, tool poisoning, supply-chain tampering, command injection and shadow servers. The page prints its price as a single word, “Free”, beside the runtime and CPE credits, and the certificate section states it is “issued by AI Security University with its own public verification page” with no fee named anywhere on the page — we grepped the raw HTML for a currency symbol and found none. Disclosure, because the page makes it visible and you should weigh it: this is vendor-adjacent AI-security training with a named industry instructor, not an academic course. There is no upsell on the page, and we are paid nothing for listing it.",
+    "url": "https://aisec.university/courses/mcp-security-fundamentals"
+   },
+   {
+    "title": "OWASP Top 10: Injection Attacks",
+    "details": [
+     "Codecademy",
+     "Self-paced",
+     "1 hour",
+     "Intermediate",
+     "Free audit (certificate paid)"
+    ],
+    "description": "Shell injection, email header injection and SQL injection with a hands-on project — shell injection is CWE-78, the exact class behind both the Microsoft UFO and Progress DataDirect records this week, and the paper in Research finds injection weaknesses persisting across every model family it tested. The page badges itself “Free Course” and states “Certificate of completion available with Plus or Pro”, which is why the label reads as it does. One honest note on the URL: the slug says 2021 while the printed title carries no year, so the content may predate the current OWASP list — the injection mechanics it teaches have not changed, but do not treat it as a current Top 10 reference.",
+    "url": "https://www.codecademy.com/learn/2021-owasp-top-10-injection-attacks"
+   },
+   {
+    "title": "Introduction to RAG",
+    "details": [
+     "Great Learning Academy",
+     "Self-paced",
+     "1.5 hours",
+     "Beginner",
+     "Free audit (certificate paid)"
+    ],
+    "description": "Embeddings, vector stores and retrieval mechanisms, at an introductory level — the plumbing behind both the multimodal embedding releases of this week and the document-parsing libraries that keep drawing CVEs. The FAQ states the terms twice and unambiguously: “you may enroll in the course and access the course content for free. However, if you wish to obtain a certificate upon completion, a non-refundable fee is applicable.” We flag that the same page elsewhere markets itself as free without qualification, which is marketing copy sitting next to its own contradiction. We label from the explicit FAQ answer and tell you the rest is there.",
+    "url": "https://www.mygreatlearning.com/academy/learn-for-free/courses/introduction-to-rag"
+   },
+   {
+    "title": "CS406: Information Security",
+    "details": [
+     "Saylor Academy",
+     "Self-paced",
+     "46 hours",
+     "4.6 CEUs",
+     "Free — free certificate"
+    ],
+    "description": "The clearest terms of anything we checked today: the course page prints “Time: 46 hours”, “CEUs: 4.6” and “Free Certificate” on its own outline, with a free final exam and no paid tier anywhere. And a plain statement of what it is not: its units are cryptography, access control, network and operating-system security, intrusion detection and privacy law. There is no secure-coding unit and nothing about AI. It is here because the authorization failures in this week’s agent-framework advisories are access-control problems wearing AI clothing, and because a 46-hour course with genuinely free credentialing is rarer than it should be — not because it covers today’s headlines.",
+    "url": "https://learn.saylor.org/course/view.php?id=453"
+   }
+  ]
+ }
+}

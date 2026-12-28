@@ -1,0 +1,193 @@
+{
+ "schema": "tkg-news-issue/1",
+ "date": "2026-10-06",
+ "edition": "Daily Edition",
+ "editor_note": "Three threads. Model Context Protocol plumbing is where this week’s critical bugs live — Langflow shipped a 9.9 that runs an attacker’s shell command with no account needed on its documented default, and Grafana and Dify filed their own MCP file-read and SSRF records the same day; Reflection AI announced a 501B-parameter Apache-2.0 model whose weights do not exist publicly yet; and two papers landed on the same afternoon arguing that the benchmarks used to clear frontier models cannot separate memorised advisories from real capability, and that roughly 60% of correct vulnerability verdicts come wrapped in fabricated reasoning. For the third day in a row no AI-specific policy document published anywhere we check. Our own Movers table printed four rows of seventeen.",
+ "featured": {
+  "label": "Breaking",
+  "headline": "Langflow scores 9.9 for OS command injection through MCP server config, reachable with no account on its documented default",
+  "source": "CVE-2026-105697, GitHub as CNA",
+  "published": "published 5 October 2026, 20:16 UTC",
+  "body": [
+   "CVE-2026-105697 was published on 5 October 2026 at 20:16 UTC with GitHub as the assigning CNA, scored 9.9 critical on CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H and classified CWE-78, OS command injection. Before Langflow 1.10.3, the MCP stdio transport launched whatever command and arguments a user placed in an MCP server configuration — no allowlist, and wrapped in bash -c \"exec {command} ...\". The record states the command runs on the Langflow host as the Langflow process user as soon as Langflow tries to connect to that server, which includes merely listing servers or loading tools, and that it runs even when the interface then reports that the stdio server failed to start. Affected are langflow from 1.1.2 to before 1.10.3, langflow-base from 0.1.2 to before 0.10.3, and lfx before 1.10.3; the fixes are 1.10.3, 0.10.3 and 1.10.3.",
+   "The default configuration removes the authentication requirement entirely. The CVSS vector says PR:L, privileges required — and the record then explains why that understates it: “With the default LANGFLOW_AUTO_LOGIN=true, GET /api/v1/auto_login hands out a token without credentials, so on an exposed instance running the default configuration this is reachable without an account.” Langflow documents AUTO_LOGIN as a development-only setting. With it disabled, the record says any authenticated non-admin user can still exploit it. Two reachable paths are named: the MCP server settings screen, including POST and PATCH to /api/v2/mcp/servers/{server_name}, and building a flow with the MCP Tools component.",
+   "One of five Langflow records published within forty minutes, and two of them conflict. CVE-2026-105740 carries the same 9.9 score and the same vector, describes the same bash -c path, and says it is fixed in 1.9.0 — affecting versions before 1.9.0 only. CVE-2026-105697 says versions up to 1.10.2 are affected. Both cite pull request 12290; 105697 also cites pull request 14036. The straightforward reading is that 1.9.0 fixed one route and the component route survived to 1.10.3, but neither record says that, and as filed the two give different answers to which version is safe. Also published that evening: CVE-2026-105741, an X-Forwarded-For spoof that defeats the local-only check on the MCP install endpoint and writes a client config file to disk (7.1, versions 1.5.0 to before 1.10.3), plus CVE-2026-105699 and CVE-2026-105698 at 7.1 and 5.4.",
+   "Two more MCP records the same day, from two other vendors. Grafana published CVE-2026-89039 against mcp-k6 at 6.5 (CWE-22 and CWE-424): a caller who can invoke the convert_playwright_script prompt passes a bare file path and receives any file the server user can read, with SSH keys and cloud credentials named in the advisory, and the working-directory restriction on @-prefixed paths defeated by a symlink. Affected 0.3.0 to 0.7.0, finder credited as bebold6133. And CVE-2026-105762 assigned an unauthenticated SSRF in Dify’s /console/api/remote-files/upload at 8.3 — though see the Brief below, because that one is not new.",
+   "What none of these records says. No exploitation in the wild is reported for any of them, and no record carries a solutions, timeline or credits field except Grafana’s finder credit. The Langflow GitHub advisory page itself shows a publication date of 28 September, ahead of the 5 October CVE records. We did not run any proof of concept, and the 9.9 and the auto-login description are the CNA’s own characterisation, read from the CVE record rather than reproduced by us."
+  ],
+  "url": "https://github.com/langflow-ai/langflow/security/advisories/GHSA-w794-rj3p-xv45",
+  "related": {
+   "text": "I Handed Claude Code the Keys. Turns Out I’m Not the Only One Using Them",
+   "url": "https://blog.theknowngood.com/i-handed-claude-code-the-keys-turns-out-i-m-not-the-only-one-using-them"
+  }
+ },
+ "brief": [
+  {
+   "category": "Models & Releases",
+   "headline": "Reflection AI announces Beam at 501B total and 23B active parameters, Apache 2.0, with weights still to come",
+   "source": "Reflection AI",
+   "published": "5 October 2026",
+   "body": [
+    "Reflection AI published a post on 5 October announcing Beam, described as a sparse mixture-of-experts model with 501 billion total and 23 billion active parameters, with context extended to 1M tokens during midtraining. The post states pretraining on 23.8 trillion tokens of web and proprietary licensed data using 6,144 NVIDIA GB300 NVL72 GPUs in under four weeks, and a reinforcement learning phase on 10.5K GB300 GPUs over four weeks across more than 100 million rollouts. The benchmark table reads SWE-Bench Verified 80.9, Terminal Bench v2.1 80.1, SWE Bench Pro v2-Hard 77.2, SWE Bench Pro v1 65.5, SWEBench Multilingual 78.0, SWE Atlas Codebase QnA 34.6 and DeepSWE v1.1 44.4, with GLM-5.2 and Qwen 3.8-Max among the comparisons. Weights, a technical report, a model card and developer artifacts are promised under Apache 2.0 “later this month”.\n\nThis is an announcement, not a release. We searched Hugging Face for a Reflection AI repo and found none, and the post carries no weights location, no pricing, no API rates and no Hugging Face link. Every benchmark figure above is Reflection’s own, self-reported, with no independent evaluation available. Access today is a signup form."
+   ],
+   "url": "https://reflection.ai/blog/introducing-beam"
+  },
+  {
+   "category": "AI Security",
+   "headline": "Grafana assigns a CVE to an MCP prompt that returns any file the server can read, including SSH keys",
+   "source": "Grafana Labs security advisory, CVE-2026-89039",
+   "published": "published 5 October 2026",
+   "body": [
+    "Grafana, acting as its own CNA, published CVE-2026-89039 against mcp-k6 on 5 October at 14:52 UTC, scored 6.5 medium on CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N. A caller able to invoke the convert_playwright_script prompt can pass a bare file path as the playwright_script argument and receive the contents of any file readable by the user running the server; the advisory names SSH keys and cloud credentials in that user’s home directory. The working-directory restriction that applies to @-prefixed paths can be bypassed with a symbolic link inside the working directory pointing outside it. The affected range is 0.3.0 to 0.7.0, the finder is credited as bebold6133 (Researcher), and the weaknesses are listed as CWE-22 and CWE-424.\n\nThe record is thinner than the score suggests. It carries no workaround and an empty solutions field, so the fixed version comes from the advisory page rather than the CVE record. CWE-424 appears as a bare identifier with no description text. No in-the-wild exploitation is stated anywhere in the record; the “Exploitation: none” reading in circulation is CISA’s own SSVC assessment as of 5 October, not Grafana’s finding."
+   ],
+   "url": "https://grafana.com/security/security-advisories/cve-2026-89039"
+  },
+  {
+   "category": "Research",
+   "headline": "Preprint: public vulnerability benchmarks cannot separate prior exposure from capability, authors test on undisclosed bugs",
+   "source": "arXiv 2610.06584 (Heldt, Turk, Landolt, Fritz)",
+   "published": "submitted 5 October 2026, 16:00 UTC",
+   "body": [
+    "The abstract argues that release decisions for frontier AI systems increasingly rely on cyber capability benchmarks, while public vulnerability benchmarks can expose agents to already-published advisories, exploits and fixes — making prior exposure indistinguishable from capability. The authors evaluate open-weight and proprietary models on exploit generation, vulnerability repair and subsequent attacks in five nonpublic software environments, including vulnerabilities they say they privately disclosed while those remained unpatched, and state that deterministic graders developed and reviewed by researchers, not LLM judges, set the task scores. Repair scores exceed attack scores in two of the five nonpublic environments and fall below them in three. After an initial exploit is stopped, another exploit succeeds in 92 of 524 defender test intervals.\n\nWhat is not established. This is an 8-page preprint with one figure and no peer-review status shown, the experiments are the authors’ own, and we read the arXiv API record and abstract rather than the paper. The abstract does not name a single model tested, so the “substantial variation across systems” it reports cannot be attributed to any vendor. The authors describe the 524 intervals as non-independent, so that figure is not 524 separate trials."
+   ],
+   "url": "https://arxiv.org/abs/2610.06584"
+  },
+  {
+   "category": "Chips & Infrastructure",
+   "headline": "TeraWulf doubles contracted power at its Kentucky AI campus to 1 GW and pulls the second phase into 2029",
+   "source": "TeraWulf Inc., Form 8-K Item 8.01 and Exhibit 99.1",
+   "published": "filed 5 October 2026",
+   "body": [
+    "TeraWulf disclosed that its wholly-owned subsidiary DB Long Hunts Data LLC entered into amended and restated agreements with Kentucky Power, an American Electric Power company, raising contracted power capacity at the Muskie Data Campus in eastern Kentucky from 500 MW to 1 GW. The amendment moves planned delivery of the second 500 MW phase from 2030 to 2029, subject to Kentucky Public Service Commission approval and Kentucky Power’s construction schedule; the first 500 MW phase remains targeted to begin ramping in 2028. The agreements were executed 1 October and announced 5 October. In the same filing, TeraWulf says it intends to upsize its existing senior secured revolving credit facility and is seeking additional senior secured debt to support letter-of-credit needs tied to its utility power partnerships.\n\nWhat the filing does not say. No term length, price or tariff for the Kentucky Power agreements, and no dollar size, lender or rate for either the revolver upsize or the new debt — the 8-K adds that there is no assurance the financing is obtained. No tenant or customer is named; the chief executive refers only to “prospective customers”. The 2 GW figure in circulation is a potential the company “continues to evaluate”, not contracted capacity. The 8-K calls them “transmission infrastructure and energy service agreements” while the press release describes a single “electric service agreement”."
+   ],
+   "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026064757/wulf-20261001.htm"
+  },
+  {
+   "category": "Research",
+   "headline": "Preprint: twenty deepfake detectors fall from 99.5% to 76% accuracy against newer generators, and below 2% under attack",
+   "source": "arXiv 2610.05870 (Hashmi, Elsayed, Alam, Poppi, Lukas)",
+   "published": "submitted 5 October 2026, 06:36 UTC",
+   "body": [
+    "The authors evaluate twenty deepfake detectors against ten generators released over the last four years and report accuracy decreasing over that span, from a near-perfect 99.5% to 76%. Adversarial perturbations reduce every baseline detector to below 2% accuracy, which the abstract describes as effectively inverting the detector’s assigned label. Their argument is that content alone cannot reveal provenance, because a generator can reproduce authentic content exactly through memorisation; they instead propose a calibrated prediction of whether authenticity is plausibly deniable, where a faithful reconstruction by any known generator establishes deniability. At a calibration admitting at most 1% of generated content wrongly certified, they report most baselines reach near-zero recall, including the strongest at 93% accuracy. Of 3,000 Reddit images, 1,116 resist reproduction by a 2022 generator but only 55 to 79 resist 2024 generators.\n\nWhat is not established. A preprint with no peer-review status shown; the experiments are the authors’ own and we read the abstract rather than the paper. The authors themselves bound the robustness claim to the evaluated bounded-perturbation attack space and state it does not cover arbitrary adversarial transformations. The abstract names none of the twenty detectors or ten generators, and does not say how the 3,000 Reddit images were selected or labelled."
+   ],
+   "url": "https://arxiv.org/abs/2610.05870"
+  },
+  {
+   "category": "Chips & Infrastructure",
+   "headline": "Flex sells $2.0bn of convertible preferred in Axiom, its spin-off power unit, with a 115% redemption backstop",
+   "source": "Flex Ltd., Form 8-K Items 1.01, 2.03, 3.02 and 8.01",
+   "published": "filed 5 October 2026",
+   "body": [
+    "Flex disclosed that on 2 October it, Axiom Solutions International, GC Venture XIII (ASI), L.P. (“General Catalyst”) and other investors entered a Series A Convertible Preferred Stock Investment Agreement, under which the investors will buy 200,000 shares at $10,000 each, $2,000,000,000 in total, in a private placement. Axiom is Flex’s Cloud and Power Infrastructure business, which Flex intends to separate as an independent public company in the first quarter of 2027. The money is tied to the pending acquisition of EPC Power Corp., under a stock purchase agreement dated 3 September 2026 and expected to close in Q4 2026. If the spin-off is not consummated by 31 December 2027, Flex guarantees redemption at 115% of the purchase price in cash or 125% in Flex ordinary shares, with any unpaid portion accruing interest at 12% a year.\n\nWhat is in the press release but not the 8-K. The $37.5bn enterprise value for Axiom and the co-investor Koch Equity Development appear in Exhibit 99.1; the 8-K body names only General Catalyst and “other investors”. The dividend rate and conversion price sit in Exhibit 10.1, which we did not open, and the EPC Power purchase price is not in the sections we read. Closing is conditional on Hart-Scott-Rodino expiry and other regulatory approval. Nothing in the filing names a GPU, a chip or a specific data-centre build."
+   ],
+   "url": "https://www.sec.gov/Archives/edgar/data/866374/000119312526413173/d123485d8k.htm"
+  },
+  {
+   "category": "Research",
+   "headline": "Preprint: a manual audit finds roughly 60% of correct LLM vulnerability verdicts carry fabricated or unverifiable claims",
+   "source": "arXiv 2610.06366 (Hu, Ahir, Ni, Jia)",
+   "published": "submitted 5 October 2026, 14:03 UTC",
+   "body": [
+    "The abstract reports that the authors’ manual audit found approximately 60% of correct vulnerability verdicts accompanied by fabricated or unverifiable claims, and that free-form chain-of-thought explanations let reasoning errors evade LLM-as-a-judge evaluation. Their framework, VERA, has the model emit a Structured Reasoning Record encoding tracked pointers, memory operations and state transitions in machine-readable fields, which a multi-stage judge audits against eight reasoning failure modes using deterministic checks, reserving model calls for semantic interpretation. They report that reasoning flaws occur in correct verdicts just as frequently as in incorrect ones, and that VERA exposes 87% of reasoning errors that free-form LLM-as-judge systematically misses.\n\nWhat is not established, and the 60% needs care. The abstract says “approximately”, so it is not a precise figure, and it gives no sample size, no model names and no dataset for the manual audit that produced it. This is a preprint with no peer-review status shown and no page count in its arXiv record, the experiments are the authors’ own, and we read the abstract rather than the paper."
+   ],
+   "url": "https://arxiv.org/abs/2610.06366"
+  },
+  {
+   "category": "AI Security",
+   "headline": "A CVE published 5 October for an unauthenticated SSRF in Dify turns out to describe a May advisory, patched in May",
+   "source": "CVE-2026-105762, GitHub as CNA",
+   "published": "CVE published 5 October 2026; advisory published 19 May 2026",
+   "body": [
+    "CVE-2026-105762 was published on 5 October 2026 at 23:04 UTC, scored 8.3 high on CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:L and classified CWE-918, server-side request forgery. It describes the /console/api/remote-files/upload endpoint in Dify accepting an attacker-controlled URL without authentication and causing the server to retrieve it, allowing requests to internal services or cloud metadata endpoints and use of the server as a network pivot. Affected versions are before 1.13.0 and the fix is 1.13.0. The reporter is credited as Wat4rFlow, and the advisory page carries a proof-of-concept request.\n\nThe CVE is five days old; the vulnerability is five months old. The GitHub advisory page shows a publication date of 19 May 2026, with a maintainer note dated 22 June 2026 correcting the patched version. So this is a late CVE assignment to an already-disclosed and already-patched issue, not a fresh exposure — and we are flagging it precisely because the October CVE date is what feeds vulnerability trackers and will read as new in every one of them. Anyone on 1.13.0 or later has been fixed since spring. No exploitation in the wild is stated, and the CVE record carries no credits, solutions or timeline fields."
+   ],
+   "url": "https://github.com/langgenius/dify/security/advisories/GHSA-8235-vv5j-mmvg"
+  }
+ ],
+ "movers": {
+  "intro": "Blended 3:1 price per 1M tokens, from our own ingest of OpenRouter published pricing. 17 models moved across 32 logged legs in the 6 October window. Four are printed; thirteen are withheld.",
+  "columns": [
+   "Model",
+   "Metric",
+   "Change"
+  ],
+  "rows": [
+   {
+    "model": "Qwen: Qwen3 235B A22B Instruct 2507",
+    "metric": "$0.15 → $0.20 blended",
+    "change": "+34%"
+   },
+   {
+    "model": "Qwen: Qwen3.5-35B-A3B",
+    "metric": "$0.36 → $0.25 blended",
+    "change": "−32%"
+   },
+   {
+    "model": "Qwen: Qwen3.5 397B A17B",
+    "metric": "$1.29 → $1.09 blended",
+    "change": "−16%"
+   },
+   {
+    "model": "DeepSeek: DeepSeek V3.2",
+    "metric": "$0.30 → $0.32 blended",
+    "change": "+5%"
+   }
+  ],
+  "link": {
+   "text": "See the full leaderboard",
+   "url": "https://theknowngood.com/leaderboard"
+  }
+ },
+ "skill_up": {
+  "intro": "Four free courses tied to today’s threads. We check that every page loads and states its own terms before it goes in, and drop anything that does not. Dropped today: Schneider Electric University’s data-centre power courses, whose individual pages redirect to the home page so no per-course terms can be read; Cisco Skills for All and Google skills.google, both JavaScript shells or silent on cost; Coursera’s prompt-injection course, whose audit terms are ambiguous; and Fortinet and Microsoft Learn, where we could not find a page stating its own terms. Deepfake detection and datacentre power have no verifiable free course today — the only deepfake results were paid. Not endorsements. We accept no payment for placement or coverage, and use no affiliate links.",
+  "items": [
+   {
+    "title": "Web Security Academy — SSRF, file path traversal, OS command injection and Web LLM attacks",
+    "details": [
+     "PortSwigger",
+     "Self-paced with interactive labs",
+     "No fixed duration",
+     "Beginner to advanced",
+     "Free — no course certificate offered (a separate paid certification exam exists)"
+    ],
+    "description": "The single closest match to today’s issue: four of its topic tracks are exactly the defect classes in the Featured block and the Brief — OS command injection (Langflow), file path traversal (Grafana mcp-k6), SSRF (Dify) and a Web LLM attacks track covering prompt injection and excessive agency. The site states “The Web Security Academy is a free online training center for web application security… You can access everything (for free).” There is no completion certificate; the Burp Suite Certified Practitioner credential is a separate purchased exam that also requires a Burp Suite Professional subscription, which is why we label it this way rather than “certificate included”. It does not cover MCP specifically.",
+    "url": "https://portswigger.net/web-security"
+   },
+   {
+    "title": "Securing Large Language Models (LLMs)",
+    "details": [
+     "Alison",
+     "Self-paced",
+     "1.5–3 hours",
+     "Beginner",
+     "Free audit (certificate paid)"
+    ],
+    "description": "Covers LLM vulnerabilities, adversarial attacks, defences and privacy, at an introductory level. One honest caveat on the label: the course page itself states no certificate price, only that the course is CPD-accredited. The label above comes from Alison’s own site-wide policy page, which states that after completing a course and passing the assessment “you can purchase a Digital or Printed Certificate, but this is optional.” We would normally drop a course whose own page is silent on terms; we are including this one because the provider states the policy explicitly elsewhere, and telling you where the label came from. It is not specific to agent frameworks or MCP.",
+    "url": "https://alison.com/course/securing-large-language-models-llms"
+   },
+   {
+    "title": "Model Context Protocol (MCP) Course",
+    "details": [
+     "Hugging Face, in partnership with Anthropic",
+     "Self-paced",
+     "5 chapters, about 3–4 hours a week",
+     "Beginner",
+     "Free"
+    ],
+    "description": "Three of today’s five security records are MCP plumbing — a stdio transport that executes an arbitrary command, an install endpoint that trusts a spoofed header, a prompt that reads arbitrary files. This teaches how MCP servers and clients actually work, which is the prerequisite for reading those advisories rather than just counting them. It is not a security course and does not teach the defects above; the fit is background, not remediation. The page states “This free course, built in partnership with Anthropic…” and offers audit mode or two certificates, with no fee named anywhere on the page.",
+    "url": "https://huggingface.co/learn/mcp-course/unit0/introduction"
+   },
+   {
+    "title": "Security for Software Development Managers (LFD125)",
+    "details": [
+     "Linux Foundation",
+     "Online, self-paced",
+     "1–2 hours, 90 days’ access",
+     "Beginner",
+     "Free, digital badge included"
+    ],
+    "description": "The enrolment panel reads “$0” and lists the quizzes, 90 days of access and the digital badge as included, which is why this one labels cleanly as free including its credential. The fit is loose and we would rather say so: it is secure development from a management perspective, with nothing specific to AI, agent frameworks or MCP. It is here because the day’s actual lesson — five advisories from three vendors, two of them disagreeing about which version is fixed — is a release-process problem as much as a code problem.",
+    "url": "https://training.linuxfoundation.org/training/security-for-software-development-managers-lfd125/"
+   }
+  ]
+ }
+}

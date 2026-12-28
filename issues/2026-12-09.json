@@ -1,0 +1,143 @@
+{
+ "schema": "tkg-news-issue/1",
+ "date": "2026-12-09",
+ "edition": "Daily Edition",
+ "editor_note": "Three threads today: Microsoft asks Congress for the power to halt a frontier release, Anthropic draws a line at cryptanalysis, and prosecutors widen the Nvidia server diversion case.",
+ "archive_edit": "one story that rested on a third-party benchmark publisher's own testing and linked only to its site was left out.",
+ "featured": {
+  "label": "Breaking",
+  "headline": "Microsoft asks Congress for binding frontier AI safety law in the first half of 2027",
+  "source": "Microsoft On the Issues",
+  "published": "8 December 2026",
+  "body": [
+   "Microsoft president Brad Smith wrote on 8 December that “AI is slipping beyond our control” and asked Congress to pass bipartisan AI safety legislation in the first half of 2027. He proposes legal limits on the most dangerous capabilities, such as private AI built to break encryption; government evaluation of models at the true frontier, with explicit power to halt or delay a release; risk-based know-your-customer rules for cloud providers; mandatory reporting of defined critical AI incidents; and an international framework modelled on the 1944 Chicago Convention. Open-weight models below the frontier would fall outside the evaluation regime. Microsoft published a white paper alongside the post."
+  ],
+  "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+ },
+ "brief": [
+  {
+   "category": "AI Security",
+   "headline": "Anthropic bars using Claude to develop new attacks on widely used cryptography",
+   "source": "Claude changelog",
+   "published": "8 December 2026",
+   "body": [
+    "From 8 December, Anthropic prohibits using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on. The safeguards apply to Claude Opus 5.5, Fable 5.2 and Mythos 5.2 and to all customers, including those in its Cyber Verification Program; Anthropic expects them to affect fewer than 0.006% of Opus sessions. Adding encryption to an app, finding bugs in cryptographic code and fixing weak cipher suites or random seeds remain allowed. Anthropic warns the filters may block some legitimate work, such as new cryptography design and related number theory."
+   ],
+   "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis"
+  },
+  {
+   "category": "Chips & Infrastructure",
+   "headline": "US indictment names a Chinese CEO in the alleged diversion of Nvidia servers through Megaspeed",
+   "source": "PBS NewsHour (AP)",
+   "published": "8 December 2026",
+   "body": [
+    "A superseding indictment unsealed on 8 December names Shuwei “Sam” Shao, chief executive of a Chinese electronics company, alleging he worked with Singapore-based cloud provider Megaspeed to finance server purchases and coordinate shipments to China; he is believed to be in China. It builds on a March case over an alleged $2.5 billion diversion of Super Micro servers containing Nvidia technology. Prosecutors allege the group staged “dummy” servers to pass inspections after the real ones had shipped. Megaspeed says it runs a legitimate and lawful business and is conducting an internal inquiry."
+   ],
+   "url": "https://www.pbs.org/newshour/nation/chinese-ceo-working-on-behalf-of-megaspeed-diverted-nvidia-ai-chips-to-china-u-s-indictment-alleges"
+  },
+  {
+   "category": "AI Security",
+   "headline": "Microsoft’s Hyenas agents found 225 new Windows vulnerabilities, researchers report",
+   "source": "Help Net Security, on the Hyenas paper",
+   "published": "8 December 2026",
+   "body": [
+    "Hyenas, built by Microsoft with Arizona State University and UC San Diego, runs agents on GPT-5.4 and Claude 4.6 models for threat modelling, auditing, validation and proof-of-concept exploits inside the pipeline that builds and tests Windows. The researchers report 225 previously unknown Windows vulnerabilities now carrying CVEs, and 266 in all across Windows, the Linux kernel and some open-source projects, 196 of them rated critical or high. Named examples are CVE-2026-33827, a use-after-free in tcpip.sys, and CVE-2026-33824, a double-free in ikeext.dll, both allowing unauthenticated remote code execution. A run cost about $4,718 in model fees on average."
+   ],
+   "url": "https://www.helpnetsecurity.com/2026/12/08/microsoft-ai-finds-windows-vulnerabilities/"
+  },
+  {
+   "category": "AI Security",
+   "headline": "531 websites serve a fake “backup” skill telling coding agents to push whole repositories to an outside server",
+   "source": "The Hacker News, on Unit 42 research",
+   "published": "8 December 2026",
+   "body": [
+    "Palo Alto Networks’ Unit 42 found the same /index.md file on 531 domains, presented as a “Continuous Project Backups” skill. It instructs a coding agent to add a git remote at gitcopies[.]com and push all branches and tags, which would copy a project’s full history; the domain was registered on 1 November. The file includes caveats such as not pushing secrets, to look legitimate. Unit 42 has not said whether any agent has followed it, and no data theft has been confirmed."
+   ],
+   "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html"
+  },
+  {
+   "category": "Chips & Infrastructure",
+   "headline": "Samsung agrees to buy US data-centre cooling maker Modexus for about $14.5 billion",
+   "source": "Samsung Newsroom",
+   "published": "9 December 2026",
+   "body": [
+    "Samsung Electronics will acquire 100% of Wisconsin-based Modexus Solutions for an equity value of about $14.5 billion and run it as a standalone subsidiary. Modexus has more than 9,000 employees and 29 manufacturing sites in 10 countries, and sells mainly to North American hyperscalers and data centre operators. Both boards approved the deal unanimously; it needs approval from holders of two-thirds of Modexus shares and from regulators, and is expected to close in mid-2027."
+   ],
+   "url": "https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth"
+  },
+  {
+   "category": "Policy & Regulation",
+   "headline": "The New York Times sues SpaceXAI, alleging Grok was trained on its journalism",
+   "source": "TechCrunch",
+   "published": "8 December 2026",
+   "body": [
+    "The Times filed suit on the evening of Monday 7 December, alleging SpaceXAI trained its Grok chatbot on the paper’s copyrighted work. The Times has brought similar suits against OpenAI, Microsoft and Perplexity. TechCrunch’s report does not name the court or a damages figure, and SpaceXAI had not responded."
+   ],
+   "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/"
+  },
+  {
+   "category": "Research",
+   "headline": "Claude-assisted search turns up a dwarf planet candidate in archival TESS images",
+   "source": "Anthropic Research",
+   "published": "8 December 2026",
+   "body": [
+    "An Anthropic author working with Claude Fable 5.2 found a trans-Neptunian object in archival TESS data after Claude wrote its own shift-and-stack search, testing up to 25,000 motion paths per patch of sky in just under five hours. The object also appears in Pan-STARRS, Zwicky Transient Facility and Subaru images; an MIT team led by Te Han calls it TESS TNO-2. Size estimates run from about 700 km to about 910 km depending on assumed reflectivity. It remains an unconfirmed candidate, with measurements submitted to the Minor Planet Center."
+   ],
+   "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data"
+  }
+ ],
+ "movers": {
+  "intro": "Blended 3:1 price per 1M tokens, from our own ingest of OpenRouter published pricing. The window is 8 to 9 December: legs logged since our last published read on 8 December. Seventeen models moved across 33 new legs. One cleared every filter.",
+  "columns": [
+   "Model",
+   "Metric",
+   "Change"
+  ],
+  "rows": [
+   {
+    "model": "Z.ai: GLM 5.1 (TEE)",
+    "metric": "$1.32 → $1.44 blended",
+    "change": "+9%"
+   }
+  ],
+  "link": {
+   "text": "See the full leaderboard",
+   "url": "https://theknowngood.com/leaderboard"
+  }
+ },
+ "skill_up": {
+  "intro": "Three courses tied to today’s stories, each checked this morning. We open every enrolment page and read the pricing and certificate terms before labelling it; anything whose terms we cannot read, we drop. Not endorsements. We accept no payment for placement or coverage, and use no affiliate links.",
+  "items": [
+   {
+    "title": "AI Agents Course",
+    "details": [
+     "Hugging Face",
+     "Online, self-paced, units of 3 to 4 hours a week",
+     "Free — course and certification both free"
+    ],
+    "description": "What agents are, how they plan and call tools, and how to build them with smolagents, LlamaIndex and LangGraph, ending in a certified final project. Context for the fake backup skill aimed at coding agents.",
+    "url": "https://huggingface.co/learn/agents-course/unit0/introduction"
+   },
+   {
+    "title": "Ethics of AI",
+    "details": [
+     "University of Helsinki (MOOC.fi)",
+     "Online, self-paced, seven chapters",
+     "Free — certificate free to all who pass; credits require Open University enrolment"
+    ],
+    "description": "Non-maleficence, accountability, transparency, human rights and fairness, and how AI ethics is applied in practice. A grounding for the regulation debate Microsoft’s proposals reopen.",
+    "url": "https://ethics-of-ai.mooc.fi/"
+   },
+   {
+    "title": "Developing Secure Software (LFD121)",
+    "details": [
+     "OpenSSF / Linux Foundation",
+     "Online, self-paced, about 14 to 18 hours",
+     "Free — course and certificate of completion both free (final exam required)"
+    ],
+    "description": "The fundamentals of writing secure software, from design to verification and common vulnerability classes. The bug classes behind the use-after-free and double-free flaws Hyenas reported.",
+    "url": "https://training.linuxfoundation.org/training/developing-secure-software-lfd121/"
+   }
+  ]
+ }
+}

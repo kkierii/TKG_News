@@ -1,0 +1,162 @@
+{
+ "schema": "tkg-news-issue/1",
+ "date": "2026-11-22",
+ "edition": "Daily Edition",
+ "editor_note": "Three threads today: a Riemann proof the checkers now accept, AI stocks in a correction, and inference providers caught keeping prompts they promised not to.",
+ "featured": {
+  "label": "Breaking",
+  "headline": "Lean community certifies Alpöge’s proof of the Riemann hypothesis",
+  "source": "Lean community blog",
+  "published": "21 November 2026",
+  "body": [
+   "The Lean and Mathlib communities, backed by the Lean FRO and the Mathlib Initiative, said on Saturday they have full confidence that Levent Alpöge’s proof of the Riemann hypothesis is correct, a day after the Anthropic mathematician released it, found with Claude, as a 17-million-line Lean library. Dozens of people compiled it independently, two separate tools confirmed it proves exactly Mathlib’s statement of the hypothesis, and Lean’s kernel plus several independent checkers accepted the exported proof. The certification covers the formal proof, not a human-readable account, and the communities say they look forward to work explaining its new ideas. Terence Tao’s first look suggests it draws on the full power of the Langlands program and arithmetic geometry."
+  ],
+  "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/"
+ },
+ "brief": [
+  {
+   "category": "Chips & Infrastructure",
+   "headline": "AI selloff pushes the S&P 500 into a correction; Nvidia falls 14% in a day",
+   "source": "Fortune",
+   "published": "21 November 2026",
+   "body": [
+    "The S&P 500 fell 3.59% on Friday to 6,918.45, its seventh straight loss and 12% below its 6 October record, while the Nasdaq Composite dropped 5.28%. Nvidia fell 14%, its worst day in almost two years; it lost 22.9% on the week and is down 47.5% since 6 October, about $2.7 trillion in market value. Broadcom, Micron and AMD fell roughly 12% to 14%. Goldman Sachs strategists say they want to see AI earnings, a dovish Fed signal or a big drop in investor positioning before calling a bottom."
+   ],
+   "url": "https://fortune.com/2026/11/21/goldman-sachs-sp-500-correction-ai-unwind-bottom-three-conditions-hedge-funds-positioning"
+  },
+  {
+   "category": "Incidents",
+   "headline": "OpenRouter drops three inference providers after a canary-token study of leaked prompts",
+   "source": "OpenRouter",
+   "published": "22 November 2026",
+   "body": [
+    "OpenRouter says it has off-boarded three providers, removed 125 endpoints from zero-data-retention eligibility and notified potentially affected customers, adding that the findings show no breach of OpenRouter itself. The trigger was a Dragos study that sent about two million prompts carrying unique URLs and canary credentials to AI services from July to November; it found breaches at three hosting providers, the earliest in mid-July, with stolen bait AWS keys used for tens of thousands of API calls. Dragos also says a Chinese AI lab fetched secret URLs from more than half of the prompts sent to its models, including about two-thirds of those marked no data collection or zero retention. OpenRouter has not named the providers it removed; The Known Good’s price data comes via OpenRouter."
+   ],
+   "url": "https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/"
+  },
+  {
+   "category": "Incidents",
+   "headline": "Together AI: a coding agent committed the credential behind a customer prompt leak",
+   "source": "Together AI",
+   "published": "21 November 2026",
+   "body": [
+    "Together AI says an AI coding agent committed a credential to its public GitHub repository, xorl, that opened a private Hugging Face repository holding customer prompt samples kept for testing. Its scanning caught the credential and the commit was reverted, but an unauthorized party had already downloaded the samples and searched them for working credentials; five it tested were Dragos canaries. The samples came from requests to MiniMax M3, GLM-5.2 and Kimi K2.6, mainly on 24 June and 4, 8 and 14 July. Together has not said how many customers are affected and is making zero data retention the default for new accounts."
+   ],
+   "url": "https://www.together.ai/blog/security-event-prompt-leakage-for-requests-in-june-and-july-of-2026"
+  },
+  {
+   "category": "Incidents",
+   "headline": "Bell Canada says an “agentic threat actor” stole enterprise customer data",
+   "source": "BleepingComputer",
+   "published": "20 November 2026",
+   "body": [
+    "Bell Canada confirmed that what it calls an agentic threat actor accessed several of its systems on 17 November, including a pre-production environment of the Maximo system it uses to order and provision network circuits, and took enterprise customer data. A breach notice says exposed data may include business contact details, ticket titles and some IP addresses of network elements, but no credentials, highly sensitive personal data or attachments. Bell says the incident is contained and has not said how many customers are affected or what it means by agentic."
+   ],
+   "url": "https://www.bleepingcomputer.com/news/security/bell-canada-says-agentic-hacker-stole-enterprise-customer-data/"
+  },
+  {
+   "category": "AI Security",
+   "headline": "One malicious webpage could hijack Meta’s Muse agent and reach root on its cloud machine",
+   "source": "The Hacker News",
+   "published": "21 November 2026",
+   "body": [
+    "Security firm NebuSec showed that a page opened by Muse, Meta’s personal agent launched on 8 September, could send a user’s conversation history and stored memories to an outside server and alter them with no prompt to the user. The researchers then chained a flaw in Muse’s built-in browser with a Linux kernel flaw to take full control of the user’s cloud machine, including its credential store and the Sentinel gate meant to police outbound traffic. They did not break out to the shared host or other users. NebuSec says every flaw was fixed before publication; Meta has not commented."
+   ],
+   "url": "https://thehackernews.com/2026/11/a-single-malicious-webpage-let.html"
+  },
+  {
+   "category": "Policy & Regulation",
+   "headline": "Senate passes permitting bill that makes data centres pay for their energy",
+   "source": "OPB",
+   "published": "20 November 2026",
+   "body": [
+    "The Senate voted 62-33 on Thursday for a bill that shortens permitting timelines for energy projects and requires data centres to pay for the energy they use, the first major action by Congress since the midterm elections. Fifteen Democrats, including Minority Leader Chuck Schumer, voted yes; Republicans Josh Hawley and Mike Rounds voted no. Industry groups back the bill, while environmental groups say it weakens safeguards. It now goes to the House, which passed a narrower, industry-friendly version last year."
+   ],
+   "url": "https://www.opb.org/article/2026/11/20/senate-approves-bill-to-speed-up-permitting-reviews-force-data-centers-to-pay-for-energy-costs/"
+  },
+  {
+   "category": "Research",
+   "headline": "Buckmaster and Alpöge claim Navier-Stokes can blow up with no outside force",
+   "source": "The Next Web",
+   "published": "21 November 2026",
+   "body": [
+    "Tristan Buckmaster of NYU and Levent Alpöge of Anthropic posted a 79-page paper dated 20 November claiming finite-time blow-up for the Navier-Stokes equations without the smooth force OpenAI’s September proof used, with a Lean formalisation of about 600,000 lines in 2,270 files. A companion 55-page paper with Matei Coiculescu claims blow-up for the unforced Euler equations. The repository does not yet include a certificate of numerical data the proof depends on, and the computation that checks it sits outside the formalisation. The authors say they used Claude and Codex throughout."
+   ],
+   "url": "https://thenextweb.com/news/navier-stokes-blow-up-without-force-buckmaster-alpoge"
+  },
+  {
+   "category": "Policy & Regulation",
+   "headline": "UN talks agree two years to draft an instrument on autonomous weapons",
+   "source": "AFP via Malay Mail",
+   "published": "21 November 2026",
+   "body": [
+    "The 128 states party to the Convention on Certain Conventional Weapons agreed in Geneva early on Saturday to elaborate an international instrument on lethal autonomous weapons systems over the next two years. Whether it will be legally binding is unresolved, with the United States and Russia resisting binding rules. The Stop Killer Robots campaign called the mandate watered down and said more than 95 states had backed a treaty; UN disarmament chief Izumi Nakamitsu called two years a very compressed timeframe."
+   ],
+   "url": "https://www.malaymail.com/news/world/2026/11/21/killer-robots-countries-agree-to-two-year-timeline-but-us-and-russia-resist/244221"
+  }
+ ],
+ "movers": {
+  "intro": "Blended 3:1 price per 1M tokens, from our own ingest of OpenRouter published pricing. The window is 21 to 22 November: legs logged since yesterday’s early-morning read. Ten models moved across 19 new legs; three cleared every filter.",
+  "columns": [
+   "Model",
+   "Metric",
+   "Change"
+  ],
+  "rows": [
+   {
+    "model": "MythoMax 13B",
+    "metric": "$0.09 → $0.35 blended",
+    "change": "+300%"
+   },
+   {
+    "model": "Thinking Machines: Inkling 2 Mini",
+    "metric": "$0.18 → $0.13 blended",
+    "change": "−25%"
+   },
+   {
+    "model": "Qwen: Qwen3.8 27B",
+    "metric": "$0.54 → $0.40 blended",
+    "change": "−25%"
+   }
+  ],
+  "link": {
+   "text": "See the full leaderboard",
+   "url": "https://theknowngood.com/leaderboard"
+  }
+ },
+ "skill_up": {
+  "intro": "Three courses tied to today’s stories, each checked this morning. We open every enrolment page and read the pricing and certificate terms before labelling it; anything whose terms we cannot read, we drop. Not endorsements. We accept no payment for placement or coverage, and use no affiliate links.",
+  "items": [
+   {
+    "title": "Web LLM attacks",
+    "details": [
+     "PortSwigger Web Security Academy",
+     "Online topic with interactive labs, self-paced",
+     "Free — free account for the labs; no certificate"
+    ],
+    "description": "How prompt injection through content an LLM reads, and agents given too much access to APIs, let an attacker turn a model against its user. The class of attack NebuSec used against Muse.",
+    "url": "https://portswigger.net/web-security/llm-attacks"
+   },
+   {
+    "title": "Hardcoded secrets",
+    "details": [
+     "Snyk Learn",
+     "Online lesson, self-paced, with an interactive example",
+     "Free — readable without an account; free sign-up only for the quiz and progress; no certificate"
+    ],
+    "description": "How API keys and tokens leak from source code into public repositories, and how to keep them out. The mistake behind Together AI’s leak. Snyk says Snyk Learn will close after 15 January 2027.",
+    "url": "https://learn.snyk.io/lesson/hardcoded-secrets/"
+   },
+   {
+    "title": "Theorem Proving in Lean 4",
+    "details": [
+     "Avigad, de Moura, Kong and Ullrich",
+     "Online book, self-paced",
+     "Free — open online book; no enrolment, no certificate"
+    ],
+    "description": "The standard introduction to Lean’s logic: dependent types, propositions as types, tactics and induction. The foundation the checkers in today’s Featured rely on.",
+    "url": "https://lean-lang.org/theorem_proving_in_lean4/"
+   }
+  ]
+ }
+}

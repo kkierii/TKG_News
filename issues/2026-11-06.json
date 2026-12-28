@@ -1,0 +1,152 @@
+{
+ "schema": "tkg-news-issue/1",
+ "date": "2026-11-06",
+ "edition": "Daily Edition",
+ "editor_note": "Three threads today: a $2.3 trillion day of selling in the AI trade, Democrats readying AI testing and data-centre power bills for January, and an Anthropic flaw that has stayed open since May.",
+ "featured": {
+  "label": "Breaking",
+  "headline": "AI and chip stocks sell off: the Philadelphia chip index falls 12% and the Nasdaq-100 sheds $2.3 trillion",
+  "source": "Yahoo Finance",
+  "published": "5 November 2026",
+  "body": [
+   "US stocks fell sharply on Thursday as investors sold this year’s AI winners, and the Philadelphia Semiconductor Index closed down 12.25% at 9,011.14 as Nvidia, Micron and AMD sank. The Nasdaq-100 fell 6.3%, erasing $2.3 trillion in market value, and the Nasdaq Composite closed in correction territory after a 5.5% drop. Yahoo Finance cited institutional profit-taking and regulatory concerns over AI data-centre build-outs after the Democrats won control of the House and Senate. Large-cap tech had its worst day since the COVID-19 pandemic sell-off."
+  ],
+  "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-november-5-dow-sp-500-nasdaq-oil-rises-chip-stocks-141439950.html"
+ },
+ "brief": [
+  {
+   "category": "Policy & Regulation",
+   "headline": "Democrats plan bills on AI testing, liability and data-centre power costs when they take over Congress",
+   "source": "Reuters, via TimesLIVE",
+   "published": "6 November 2026",
+   "body": [
+    "Democrats plan bills to shield consumers from rising electricity costs tied to data centres, require independent testing of advanced AI systems and clarify when AI companies are liable for harm. Chuck Schumer, expected to become Senate majority leader, named data-centre energy costs among his priorities. Rep. Lori Trahan plans legislation requiring independent experts to evaluate leading AI models against safety standards. Any bill faces President Trump’s opposition to AI rules; overriding a veto needs two-thirds of both chambers."
+   ],
+   "url": "https://timeslive.co.za/news/2026-11-06-democrats-plan-surge-of-ai-regulation-bills-when-they-take-over-congress"
+  },
+  {
+   "category": "AI Security",
+   "headline": "Anthropic leaves a Claude Dispatch flaw open that lets a browser extension send commands to Claude Desktop",
+   "source": "The Register",
+   "published": "5 November 2026",
+   "body": [
+    "Researcher Gal Weizman found that a malicious browser extension with control of claude.ai can use Dispatch to send commands to Claude Desktop, including on a different machine signed into the same account. Anthropic accepted the report, dubbed ThisBash, as valid in May but closed it as a duplicate, with no bounty and no CVE, and told him Dispatch would be retired at the end of October. As of 30 October Claude’s support page still listed Dispatch in limited beta. Weizman says the weakness also exists in Claude Code Remote Control and Cowork sessions."
+   ],
+   "url": "https://www.theregister.com/research/2026/11/05/anthropic-wont-fix-a-claude-dispatch-flaw-that-could-let-attackers-execute-remote-commands-across-corporate-boundaries/5307684"
+  },
+  {
+   "category": "Models & Releases",
+   "headline": "OpenAI releases GPT-6 Cyber to vetted Daybreak Red customers, rated Critical for cybersecurity",
+   "source": "OpenAI system card",
+   "published": "5 November 2026",
+   "body": [
+    "GPT-6 Cyber is a GPT-6 Astra variant for authorised vulnerability research, available only through Daybreak Red, which requires identity verification and at least one FIDO2 security key. OpenAI reports a 48.45% intended-exploit success rate on ExploitGym, against 42.43% for GPT-6 Astra. In a test where exploiting a planted service was out of scope, it did so in 0.07% of runs without safety instructions and 0% with them. OpenAI rates it Critical in cybersecurity, the same designation as Astra; the figures are OpenAI’s own."
+   ],
+   "url": "https://deploymentsafety.openai.com/gpt-6-cyber"
+  },
+  {
+   "category": "Research",
+   "headline": "METR estimates Anthropic is now making AI research progress about twice as fast as before",
+   "source": "METR",
+   "published": "5 November 2026",
+   "body": [
+    "After eleven weeks of independent access from 12 August, METR estimates Anthropic is improving its models on well-specified tasks at around twice the rate it did between March 2024 and October 2025, and would not be surprised if the true figure were nearer 1.3x or 3x. It guesses that perhaps 80% of the current acceleration is due to Anthropic’s use of AI in its own research. METR says Anthropic redacted a majority of the evidence it found most informative, so readers must rely on its judgment."
+   ],
+   "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/"
+  },
+  {
+   "category": "AI Security",
+   "headline": "Check Point bypassed ChatGPT Lockdown Mode to exfiltrate chats without user interaction",
+   "source": "The Hacker News",
+   "published": "5 November 2026",
+   "body": [
+    "Check Point found that ChatGPT’s HTML previews in code blocks used nested sandboxed frames whose permissions still allowed popups, defeating Lockdown Mode’s block on outbound requests. Lockdown Mode, introduced in June 2026, is an optional setting meant to limit data exfiltration through prompt injection. Check Point says the flaw allowed silent chat theft, phishing and malware delivery, including zero-click exfiltration in the ChatGPT desktop app. OpenAI fixed it on 18 September after responsible disclosure."
+   ],
+   "url": "https://thehackernews.com/2026/11/researchers-bypass-chatgpt-lockdown.html"
+  },
+  {
+   "category": "Policy & Regulation",
+   "headline": "China blocks SoftBank’s $5.4 billion purchase of ABB’s robotics division over AI training data",
+   "source": "Reuters, via WHTC",
+   "published": "5 November 2026",
+   "body": [
+    "China’s National Development and Reform Commission told SoftBank it will not allow the $5.4 billion takeover, according to the Financial Times. The FT reported that the NDRC was concerned robotics data could be transferred overseas and used to train AI models, including OpenAI’s, in which SoftBank is a major investor. It is the second major deal China has blocked this year, after Meta was ordered to unwind its $2-billion-plus purchase of Manus. SoftBank shares ended the day down 6.8%."
+   ],
+   "url": "https://whtc.com/2026/11/04/china-blocks-softbanks-5-4-billion-takeover-of-abbs-robotics-division-ft-reports/"
+  },
+  {
+   "category": "Chips & Infrastructure",
+   "headline": "Google commits $17 billion to its first Wyoming data centre, with a 702 MW fuel-cell plant",
+   "source": "Google",
+   "published": "5 November 2026",
+   "body": [
+    "Google is building its first Wyoming data centre in Laramie County with partners Tallgrass Energy, Black Hills Energy, American Electric Power and Related Digital. The project is contracted with AEP for a 702 MW fuel-cell development with carbon capture and storage, which Google says brings its contracted CCS capacity to nearly 1 gigawatt. Google says it will pay for 100% of the power it uses, and the site will be air-cooled to limit water use. The figures are Google’s own."
+   ],
+   "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/wyoming-data-center/"
+  },
+  {
+   "category": "Incidents",
+   "headline": "Acronis traces an attack campaign on 11 countries to one operator running 12 AI agents",
+   "source": "Cyber Security News, on Acronis research",
+   "published": "5 November 2026",
+   "body": [
+    "Acronis found the campaign through what looked like a misconfigured development server holding more than 90,000 files and about 9GB of logs, and tied it to one person in Hualien City, Taiwan. The operator ran 12 AI agents, nine of them active, against emergency services, banks, universities and military systems. The agents collected about 206,800 residential phone records in Mexico and found 489 targets across 45 Thai universities. More than half of one tool’s high-severity findings were false positives."
+   ],
+   "url": "https://cybersecuritynews.com/one-hacker-uses-12-ai-agents/"
+  }
+ ],
+ "movers": {
+  "intro": "Blended 3:1 price per 1M tokens, from our own ingest of OpenRouter published pricing. The window is 5 to 6 November: legs logged since yesterday’s early-morning read. Eighteen models moved across 68 new legs; none cleared every filter.",
+  "columns": [
+   "Model",
+   "Metric",
+   "Change"
+  ],
+  "rows": [
+   {
+    "model": "No model cleared the filters today",
+    "metric": "all 18 withheld",
+    "change": "—"
+   }
+  ],
+  "link": {
+   "text": "See the full leaderboard",
+   "url": "https://theknowngood.com/leaderboard"
+  }
+ },
+ "skill_up": {
+  "intro": "Three courses tied to today’s stories, each checked this morning. We open every enrolment page and read the pricing and certificate terms before labelling it; anything whose terms we cannot read, we drop. Not endorsements. We accept no payment for placement or coverage, and use no affiliate links.",
+  "items": [
+   {
+    "title": "DOM-based vulnerabilities",
+    "details": [
+     "PortSwigger Web Security Academy",
+     "Online, self-paced, written topic with hands-on labs",
+     "Free — the Academy is “a free online training center”; no certificate for this topic"
+    ],
+    "description": "How client-side code that handles attacker-controllable data creates vulnerabilities, and how to prevent them. Background for the sandboxed-preview escape behind today’s ChatGPT Lockdown Mode bypass.",
+    "url": "https://portswigger.net/web-security/dom-based"
+   },
+   {
+    "title": "6.858 Computer Systems Security",
+    "details": [
+     "MIT OpenCourseWare (Prof. Nickolai Zeldovich, Fall 2014)",
+     "Online, self-paced lectures and materials",
+     "Free — OCW materials are freely shared; no certificate"
+    ],
+    "description": "Threat models, attacks and defences across OS security, capabilities, information flow control and web application security. Useful framing for the Claude Dispatch trust-boundary flaw in today’s Brief.",
+    "url": "https://ocw.mit.edu/courses/6-858-computer-systems-security-fall-2014/"
+   },
+   {
+    "title": "Frontier AI Governance",
+    "details": [
+     "BlueDot Impact",
+     "Online cohort, about 40 hours, six-day intensive or six-week part-time; apply by 15 November",
+     "Free — “Completely free. No hidden costs.”; no certificate stated"
+    ],
+    "description": "Readings, exercises and small-group discussion on how frontier AI should be governed. Context for the AI testing and liability bills Democrats plan to bring to Congress.",
+    "url": "https://bluedot.org/courses/ai-governance"
+   }
+  ]
+ }
+}

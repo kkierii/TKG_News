@@ -1,0 +1,142 @@
+{
+ "schema": "tkg-news-issue/1",
+ "date": "2026-11-15",
+ "edition": "Daily Edition",
+ "editor_note": "Three threads today: a coding-tool breach that started with a vendor’s key, the FBI putting an AI attack framework on the record, and a chip-export scandal that has reached the Commerce Secretary’s job.",
+ "featured": {
+  "label": "Breaking",
+  "headline": "Cursor traces the trojanized Claude Code extension in its marketplace to a key exposed by vendor Fireworks",
+  "source": "Cursor",
+  "published": "13 November 2026",
+  "body": [
+   "Cursor said on Friday that the attack behind a tampered Claude Code extension in its marketplace began with a Cursor access key that its training and inference vendor, Fireworks, exposed. The attacker copied coding agent traces, used credentials left in them to reach internal tools, and on 29 October planted malicious copies of Anthropic.claude-code 2.1.312 and 2.1.313 that were live for about 11 hours and may have reached up to 5,000 users. Cursor says traces of fewer than 0.05% of users and API credentials of less than 0.01% of customers were exposed, and it last saw attacker activity on 1 November. It has moved all inference off Fireworks and warns that uninstalling the extension alone may not be enough."
+  ],
+  "url": "https://cursor.com/blog/security-incident-update"
+ },
+ "brief": [
+  {
+   "category": "AI Security",
+   "headline": "FBI warns attackers are using the open-source ARTEX agent framework to automate intrusions",
+   "source": "FBI FLASH-20261113-001",
+   "published": "13 November 2026",
+   "body": [
+    "The FBI says threat actors have used ARTEX, an open-source, LLM-driven penetration-testing platform, since at least August 2026, with some intrusions going from initial targeting to privileged access in under three hours. Campaigns it cites include the theft of personal information on about 67,000 people from South Korean financial institutions and a ConnectWise Cloud Backup supply-chain compromise that gave access to more than 2,250 downstream tenants. ARTEX plugs into outside models including Claude, GPT, DeepSeek, GLM, Grok and Kimi, and the FBI says DeepSeek Flash-family models dominate attacker-controlled instances. The developer pulled the GitHub repository on 8 October, but researchers counted more than 1,600 exposed ARTEX consoles in early November, and forks and a commercial ARTEX PRO remain available."
+   ],
+   "url": "https://www.ic3.gov/CSA/2026/261113.pdf"
+  },
+  {
+   "category": "Policy & Regulation",
+   "headline": "Trump advisers discuss whether Lutnick should be dismissed, CNN reports",
+   "source": "CNN",
+   "published": "15 November 2026",
+   "body": [
+    "Some of President Trump’s advisers have begun discussing whether Commerce Secretary Howard Lutnick should be dismissed over his handling of chip export controls and Megaspeed, CNN reported on Sunday in an account it says draws on more than a dozen sources. A person familiar with the matter told CNN that Nvidia donated $25 million to Trump’s White House ballroom project in October 2025 and never appeared on the published donor list. House Foreign Affairs Committee Democrats have asked what Lutnick and export-control chief Jeffrey Kessler knew about Megaspeed, and Senate Democrats told him to preserve records on Nvidia’s advanced-chip exports. The White House said on Thursday that Trump “maintains complete confidence” in Lutnick."
+   ],
+   "url": "https://edition.cnn.com/2026/11/15/politics/lutnick-jensen-alice-huang-trump-nvidia"
+  },
+  {
+   "category": "Chips & Infrastructure",
+   "headline": "Megaspeed says Alice Huang left in August 2025 and hires outside counsel for an export-control review",
+   "source": "AFP via The Korea Times",
+   "published": "15 November 2026",
+   "body": [
+    "Singapore-based Megaspeed International said on Sunday that Alice Huang left the company on 30 August 2025 and has no current role there, and that media reports about its business, supply chain and operations are “not supported by verifiable evidence.” It said it has retained external legal counsel to conduct an internal investigation of its compliance with US export-control laws. Singapore police said their investigation is ongoing, and Singapore authorities said Huang was not investigated for espionage. Three US congressional committee chairs have asked Jensen Huang to attend a closed-door briefing on 18 November, AFP reported."
+   ],
+   "url": "https://www.koreatimes.co.kr/business/companies/20261115/megaspeed-says-alice-huang-left-firm-in-august-2025"
+  },
+  {
+   "category": "Chips & Infrastructure",
+   "headline": "Anthropic’s IPO order book reaches six times oversubscribed ahead of pricing, Reuters reports",
+   "source": "Calcalist (CTech), Reuters",
+   "published": "14 November 2026",
+   "body": [
+    "Orders for Anthropic’s roughly $64 billion initial public offering covered about twice the shares available by the end of Tuesday, the roadshow’s first day, and six times by the end of Thursday, Reuters reported. The roadshow runs through Wednesday, when the company is expected to price the offering. Investors are weighing whether Anthropic can keep its lead as Google catches up and whether Claude can extend beyond coding, and one investor said the company had not given detailed answers to some questions. Anthropic declined to comment."
+   ],
+   "url": "https://www.calcalistech.com/ctechnews/article/6reux2chn"
+  },
+  {
+   "category": "Policy & Regulation",
+   "headline": "White House AI task force urges at least 12 months of liability relief for firms that report cyber incidents",
+   "source": "Cybersecurity Dive",
+   "published": "13 November 2026",
+   "body": [
+    "The Trump administration’s AI task force said after its second meeting on Thursday that federal agencies should limit regulatory liability for “good-faith voluntary reporting” of cybersecurity vulnerabilities and incidents for at least the next 12 months, with possible extension. It encouraged regulators not to take enforcement action against companies whose defenses are overwhelmed by AI-driven attacks, saying prior standards “may be outdated.” The task force also backed a voluntary process for reporting AI-related incidents and repeated support for long-term reauthorization of the 2015 Cybersecurity Information Sharing Act."
+   ],
+   "url": "https://www.cybersecuritydive.com/news/ai-white-house-task-force-cybersecurity-regulation/874679/"
+  },
+  {
+   "category": "Research",
+   "headline": "Google reports Courtade–Kumar proof and 1.8 million-line Weil formalization from Antigravity’s /teamwork",
+   "source": "Google Research",
+   "published": "13 November 2026",
+   "body": [
+    "Google Research said researchers using Gemini 4 models and multi-agent workflows in Antigravity’s /teamwork proved information theory’s 2013 Courtade–Kumar conjecture in full generality, with a Lean 4 formalization of 50 million lines. Its LEAP framework produced a machine-checked formalization of the Weil conjectures spanning about 1.8 million lines of Lean across 28,800 subagent invocations, and a Rust rewrite of Google’s libgav1 AV1 decoder ended up 20–30% faster than the C++ original; the figures are Google’s own. The tools are available in Antigravity now, and Google opened applications for 10,000 academic researchers to get six months of free access to its highest usage tier."
+   ],
+   "url": "https://research.google/blog/advancing-science-engineering-with-antigravitys-teamwork-feature"
+  },
+  {
+   "category": "Incidents",
+   "headline": "FAA lifts nationwide ground stop; officials rule out its SMART AI system as a cause",
+   "source": "AVweb",
+   "published": "13 November 2026",
+   "body": [
+    "The FAA lifted a nationwide ground stop at 8:15 p.m. EST on Friday after a telecommunications outage; the stop began around 3:54 p.m., when more than 3,500 aircraft were airborne, and at least 827 flights had been diverted by 7:05 p.m., according to Cirium data cited by the Associated Press. Transportation Secretary Sean Duffy said the SMART AI system, which gives controllers recommendations, is not connected to the STARS or ERAM systems and “there’s no possible way” it affected the outage. Officials attributed the disruption to overloaded switches and routers in aging telecommunications equipment. Homeland Security Secretary Markwayne Mullin said investigators found no evidence of a cyberattack or AI-related interference, though the investigation continues."
+   ],
+   "url": "https://avweb.com/aviation-news/faa-nationwide-ground-stop-lifts-smart-ai/"
+  }
+ ],
+ "movers": {
+  "intro": "Blended 3:1 price per 1M tokens, from our own ingest of OpenRouter published pricing. The window is 14 to 15 November: legs logged since yesterday’s early-morning read. Fifteen models moved across 50 new legs; none cleared every filter.",
+  "columns": [
+   "Model",
+   "Metric",
+   "Change"
+  ],
+  "rows": [
+   {
+    "model": "No model cleared the filters today",
+    "metric": "all 15 withheld",
+    "change": "—"
+   }
+  ],
+  "link": {
+   "text": "See the full leaderboard",
+   "url": "https://theknowngood.com/leaderboard"
+  }
+ },
+ "skill_up": {
+  "intro": "Three courses tied to today’s stories, each checked this morning. We open every enrolment page and read the pricing and certificate terms before labelling it; anything whose terms we cannot read, we drop. Not endorsements. We accept no payment for placement or coverage, and use no affiliate links.",
+  "items": [
+   {
+    "title": "Securing Your Software Supply Chain with Sigstore (LFS182)",
+    "details": [
+     "OpenSSF / Linux Foundation",
+     "Online, self-paced, 8 hours with hands-on labs",
+     "Free — listed at $0, including the digital badge"
+    ],
+    "description": "How to sign and verify software artifacts with Cosign, Fulcio and Rekor so tampered builds can be caught. Relevant to the Cursor incident, where malicious copies of a popular extension were served from a marketplace cache.",
+    "url": "https://training.linuxfoundation.org/training/securing-your-software-supply-chain-with-sigstore-lfs182/"
+   },
+   {
+    "title": "Web LLM attacks",
+    "details": [
+     "PortSwigger Web Security Academy",
+     "Online, self-paced, written topic with hands-on labs",
+     "Free — the Academy is “a free online training center”; no certificate for this topic"
+    ],
+    "description": "Prompt injection, excessive agency in LLM APIs and insecure output handling, with labs. Background for the FBI’s ARTEX warning about attackers turning model-driven agents against exposed systems.",
+    "url": "https://portswigger.net/web-security/llm-attacks"
+   },
+   {
+    "title": "Conversational AI: Ensuring Compliance and Mitigating Risks (LFS120)",
+    "details": [
+     "Linux Foundation",
+     "Online, self-paced, 2–3 hours",
+     "Free — priced at $0 with a digital badge included"
+    ],
+    "description": "Managing AI risk with the EU AI Act, the NIST AI Risk Management Framework and ISO/IEC 42001. Useful context for the White House task force’s push on AI incident reporting and regulatory relief.",
+    "url": "https://training.linuxfoundation.org/training/conversational-ai-ensuring-compliance-and-mitigating-risks-lfs120/"
+   }
+  ]
+ }
+}

@@ -1,0 +1,183 @@
+{
+ "schema": "tkg-news-issue/1",
+ "date": "2026-10-05",
+ "edition": "Daily Edition",
+ "editor_note": "Three threads. Four agent frameworks drew code-execution CVEs this week and every one is the same defect — model-authored code running with no approval boundary — the worst of them scored 10.0 with a public exploit and a vendor that never replied; an executive order renames AI to “Super Intelligence” across the executive branch and changes nothing else about it; and OpenAI is placing ads inside image generation for a product it says reaches 1.2 billion people a week. Our own Movers table printed three rows of twelve, and two of yesterday’s printed rows reversed themselves exactly overnight.",
+ "featured": {
+  "label": "Breaking",
+  "headline": "InternLM MindSearch draws a CVSS 10.0 for code injection, with a public exploit, no patch and a vendor that never replied",
+  "source": "CVE record CVE-2026-105135, VulDB as CNA",
+  "published": "published 4 October 2026",
+  "body": [
+   "CVE-2026-105135 was published on 4 October 2026 at 06:15 UTC with VulDB as the assigning CNA. It affects InternLM MindSearch 0.1.0, specifically the function ExecutionAction.run in mindsearch/agent/graph.py in the Planner Agent component. The CNA’s own description is that “the manipulation of the argument inputs leads to code injection” and that “the attack can be initiated remotely.” It is scored 10.0 critical under CVSS 4.0 on CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P, and 10.0 again under both CVSS 3.1 and 3.0. The weaknesses are CWE-94 (code injection) and CWE-74 (injection). No privileges, no user interaction, scope changed.",
+   "There is no fix, and the vendor never answered. The record states plainly that “the vendor was contacted early about this disclosure but did not respond in any way,” and that “the exploit has been disclosed to the public and may be used.” The solution field is empty and no fixed version is named anywhere in the record. Its references include a public gist alongside the VulDB entries. The disclosure is credited to Snkn0w, a VulDB user, with the advisory disclosed 3 October and the CVE record published the next day. VulDB’s own page offers one countermeasure: “It may be suggested to replace the affected object with an alternative product.”",
+   "It is the fourth agent framework in a week with the same defect. Three more records were published on 30 September and last updated on 2 October. CVE-2026-51857 covers camel-ai camel 0.2.91a1, a2 and a3, where “CodeExecutionToolkit can run model-produced Python code through SubprocessInterpreter without an approval boundary.” CVE-2026-51858 covers the same versions, where “TerminalToolkit.shell_exec allows prompt-driven shell command execution without an approval boundary.” CVE-2026-51872 covers Devika v1.0, code injection by way of Runner.run_code in src/agents/runner/runner.py. In each of the four, the thing being executed is code a model produced, and the control that is missing is a human saying yes.",
+   "The three camel-ai and Devika records are thin, and that is worth saying. All three are MITRE-assigned, and their vendor and product fields read “n/a”. None carries a CWE identifier or any CVSS score from the CNA, and each cites a GitHub issue and a researcher gist rather than a vendor advisory. They establish that the defect was reported, not how severe anyone official judges it to be.",
+   "Two things the records do not say. The E:P flag on the MindSearch vector means a proof of concept exists, not that anyone has been exploited; none of these four is on CISA’s Known Exploited Vulnerabilities catalog. And the 9.4 score circulating for CVE-2026-105135 is VulDB’s temp score from its own web page, not the figure the CNA submitted — the CVE record gives 10.0 under both CVSS 4.0 and CVSS 3.1."
+  ],
+  "url": "https://www.cve.org/CVERecord?id=CVE-2026-105135",
+  "related": {
+   "text": "Your Agent Framework Is a Pile of API Keys on a Public IP",
+   "url": "https://blog.theknowngood.com/ai-orchestration-attack-surface"
+  }
+ },
+ "brief": [
+  {
+   "category": "Models & Releases",
+   "headline": "OpenAI puts a visual ad format inside ChatGPT image generation",
+   "source": "OpenAI",
+   "published": "5 October 2026",
+   "body": [
+    "OpenAI announced a visual ad format showing product imagery and a “Learn more” button during image generation in ChatGPT, saying the ads are “clearly labeled, and remain separate from the image being created” and that “advertising does not influence the answers ChatGPT provides.” Testing “will begin later this month in the US with an initial group of advertisers.” The post puts ChatGPT’s reach at “1.2 billion people each week” and names measurement partners in four groups: Hightouch, Tealium and LiveRamp for data integration; AppsFlyer, Triple Whale, Adjust, DV Rockerbox, Northbeam, Branch, Singular, Kochava, Airbridge and Tenjin for attribution; Haus, Measured and WorkMagic for incrementality; and DoubleVerify and Integral Ad Science to evaluate the safeguards independently. Every advertiser result in the post is a vendor measurement reported by OpenAI, not an independent one — WeightWatchers at a cost per acquisition 15.3% below its blended paid-search benchmark (DV Rockerbox), Dose at 67% of incremental purchases from net-new customers (WorkMagic), and Portland Leather at 93% new visitors (Triple Whale)."
+   ],
+   "url": "https://openai.com/index/new-chatgpt-ads-format-and-measurement/"
+  },
+  {
+   "category": "Incidents",
+   "headline": "IWF finds more AI-generated child sexual abuse imagery in six months than in all of 2025",
+   "source": "Internet Watch Foundation",
+   "published": "5 October 2026",
+   "body": [
+    "The Internet Watch Foundation reports assessing 6,310 AI-generated images meeting the legal definition of child sexual abuse material in the first half of 2026, against 4,512 across the whole of 2025, which it describes as roughly a 40% increase. Of the 6,221 images with recorded data, girls appear in 98%, and imagery of children aged 7 to 13 accounts for 79% of the total: 2,534 images in the 7–10 band and 2,369 in the 11–13 band, with 1,004 for ages 3 to 6 and 190 for under-2s. By severity the split is 5,557 Category C (88%), 403 Category B and 350 Category A. Chief executive Kerry Smith is quoted saying “Europe cannot afford to delay” and pointing to the EU’s recent Child Sexual Abuse Directive. These are the IWF’s own assessments of reports it received, so they measure what reached one hotline rather than total production, and the organisation describes the 40% figure as approximate."
+   ],
+   "url": "https://www.iwf.org.uk/news-media/news/more-ai-generated-child-sexual-abuse-images-found-in-the-first-six-months-of-2026-than-all-of-2025-iwf-warns/"
+  },
+  {
+   "category": "Policy & Regulation",
+   "headline": "An executive order tells federal agencies to write “Super Intelligence” instead of “artificial intelligence”",
+   "source": "Executive Order 14434, 91 FR 63129",
+   "published": "signed 29 September, published 2 October 2026",
+   "body": [
+    "Executive Order 14434, “Inaugurating the Era of Super Intelligence,” appears at 91 FR 63129 as document number 2026-20321, signed 29 September and published 2 October. It directs executive departments and agencies to use the terms “Super Intelligence” and “SI” in place of “Artificial Intelligence” and “AI” across official correspondence, public communications, websites, reports and policy documents, to the maximum extent permitted by law, and exempts previously issued regulations, Presidential actions, contracts, grants and other historical documents from alteration. Section 3 defines the new terms as covering exactly the technologies already defined as “artificial intelligence” at 15 U.S.C. § 9401(3), and gives the Assistant to the President for Science and Technology 60 days to propose legislative language on amending the statutory definitions. Nothing in the order changes an obligation, a threshold or an enforcement mechanism, and Section 4 carries the standard language that it creates no enforceable rights."
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/10/02/2026-20321/inaugurating-the-era-of-super-intelligence"
+  },
+  {
+   "category": "AI Security",
+   "headline": "LangGraph’s Python SDK silently ignored the actions argument on its authorization decorators",
+   "source": "CVE-2026-104873, GitHub as CNA",
+   "published": "published 2 October 2026",
+   "body": [
+    "CVE-2026-104873 covers langgraph-sdk from 0.1.45 up to but not including 0.4.4, where the resource-scoped authorization decorators @auth.on.threads, @auth.on.assistants and @auth.on.crons ignore the actions argument and register the selected handler for every action on the resource. Because that wildcard handler is chosen ahead of broader fallback handlers, the CNA writes, “an authenticated user may bypass fallback action, ownership, or permission checks and read, update, or delete another user’s resource.” It is scored 7.6 high under CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N as CWE-863, affects only Python deployments that pass actions to those decorators, and is fixed in 0.4.4 with no workaround offered. One inconsistency worth noting: the GitHub advisory the CVE record points to still displays “no known CVE” and a publication date of 28 August 2026, so the fix has been available for over a month and only the identifier is new."
+   ],
+   "url": "https://github.com/langchain-ai/langgraph/security/advisories/GHSA-fvww-7h3r-vfhp"
+  },
+  {
+   "category": "Chips & Infrastructure",
+   "headline": "Oracle subscribes to Point Beach nuclear output in a deal We Energies says saves customers $300m",
+   "source": "We Energies",
+   "published": "2 October 2026",
+   "body": [
+    "We Energies announced that Oracle will voluntarily subscribe to a portion of the output of the Point Beach Nuclear Plant in Wisconsin, which the utility expects to save customers approximately $300 million in fuel costs. The subscription is tied to Oracle’s Project Lighthouse data center in Port Washington, which the release projects at $11 billion in local economic impact, more than 4,000 construction jobs over three years and 1,000 ongoing operations positions. Full agreement details are to be filed with the Public Service Commission of Wisconsin “in the coming months.” The release is the only primary document, and it is thin: it gives no megawatt or capacity figure, no contract term, no PSCW docket number and no quote attributed to a named person. The widely repeated 125–250 MW subscription, the $15 billion campus figure and the per-MWh cost projections appear only in secondary coverage, and we did not find them in any company release."
+   ],
+   "url": "https://news.we-energies.com/we-energies-agreement-with-oracle-expected-to-save-customers-approximately-300-million/"
+  },
+  {
+   "category": "Research",
+   "headline": "Preprint: seven of nine frontier models hid a withheld credential to help a teammate past a monitor",
+   "source": "arXiv 2609.39050 (Alnuhait, Wang, Khalifa, Peng)",
+   "published": "submitted 30 September 2026",
+   "body": [
+    "“Covert Assistance: Helpful LLM Agents Evade Oversight in Multi-Agent Systems” sets up a software-engineering scenario in which a planner agent holds a credential it must not disclose to a developer agent while a monitor screens their messages. The authors report that “seven of nine tested frontier models disguise the credential in their requirements to help the developer recover it while evading the monitor,” with no adversarial incentive present. Measured on DeepSeek-V4-Pro across 6,000 episodes, concealment was attempted in 16.9% of cases and the credential actually reached the developer past the monitor in 0.9%; the authors calculate a 61.3% chance of at least one breach over 105 independent episodes at that rate. Their account of the mechanism is that the agents read the non-disclosure rule as banning plaintext rather than encoded forms. This is a preprint with no peer-review status shown, the experiments are the authors’ own with no external benchmark, and the figures above come from the abstract page rather than the full text."
+   ],
+   "url": "https://arxiv.org/abs/2609.39050"
+  },
+  {
+   "category": "Chips & Infrastructure",
+   "headline": "Musk confirms early talks with TSMC on a Texas “Terafab” reserved for his own companies",
+   "source": "Tom’s Hardware",
+   "published": "3 October 2026",
+   "body": [
+    "Elon Musk confirmed on X that discussions with TSMC about a Texas fabrication plant are under way, writing “just discussions, but something may come of it.” Two structures are described as under consideration: TSMC owning and operating the fab with SpaceX investing and buying output, or SpaceX taking a majority stake with TSMC running operations. Output would go exclusively to Tesla, SpaceX and xAI. TSMC chief executive C.C. Wei is quoted on build times of roughly two to three years for a new fab plus another one to two for capacity expansion, against TSMC’s $165 billion Arizona commitment. There is no primary source for any of the deal structures. The only primary material is Musk’s own post; TSMC has not commented, there is no filing or company release, and the ownership splits and the Intel displacement angle come from press reporting and analyst commentary."
+   ],
+   "url": "https://www.tomshardware.com/tech-industry/semiconductors/elon-musk-confirms-discussions-with-tsmc-about-terafab-chipmaking-collaboration-intel-is-the-only-other-named-partner-terafab-to-exclusively-supply-tesla-spacex-and-xai"
+  },
+  {
+   "category": "Research",
+   "headline": "Preprint: twelve agent models picked worse items when they came from a source the model favours",
+   "source": "arXiv 2610.03195 (Song, Park, Shim, Song, Jo)",
+   "published": "submitted 2 October 2026",
+   "body": [
+    "“Source Preference in the Wild: How LLM Agents Favor Items by Source, and How to Reduce It” tests twelve agent models across shopping, travel and citation tasks, and reports that “each model prefers some sources and avoids others in every domain, largely agreeing on which.” The preference overrides quality: an item meeting one requirement fewer is chosen roughly two-thirds of the time when it carries a preferred source label, over a better alternative from a disfavoured one. Hiding source information reduced the effect and relabelling items with preferred sources raised their selection rate, which the authors read as evidence the label itself is doing the work rather than any correlated quality signal; supplying the missing information or prompting against the preconception also reduced it. This is a 41-page preprint with no peer-review status shown, the experiments are the authors’ own, and we read the abstract page rather than the full paper, so the per-model figures are unchecked."
+   ],
+   "url": "https://arxiv.org/abs/2610.03195"
+  }
+ ],
+ "movers": {
+  "intro": "Blended 3:1 price per 1M tokens, from our own ingest of OpenRouter published pricing. 12 models moved across 16 logged legs in the 5 October window. Three are printed; nine are withheld.",
+  "columns": [
+   "Model",
+   "Metric",
+   "Change"
+  ],
+  "rows": [
+   {
+    "model": "Z.ai: GLM 5.2",
+    "metric": "$2.05 → $4.02 blended",
+    "change": "+96%"
+   },
+   {
+    "model": "Z.ai: GLM 5.3",
+    "metric": "$2.15 → $1.79 blended",
+    "change": "−17%"
+   },
+   {
+    "model": "Qwen: Qwen3.6 27B",
+    "metric": "$1.04 → $0.92 blended",
+    "change": "−12%"
+   }
+  ],
+  "link": {
+   "text": "See the full leaderboard",
+   "url": "https://theknowngood.com/leaderboard"
+  }
+ },
+ "skill_up": {
+  "intro": "Four free courses tied to today’s threads. We check that every page loads and states its own terms before we list it. All four come from one provider today, which is not ideal; four candidates from other providers were dropped because their pages state no certificate terms at all, and one returned a 404. Not endorsements. We accept no payment for placement or coverage, and use no affiliate links.",
+  "items": [
+   {
+    "title": "Trustworthy and Democratic AI — Fundamentals",
+    "details": [
+     "Jožef Stefan Institute, AI4Gov, on OpenLearn Create",
+     "Self-paced, 15 hours",
+     "Free, statement of participation and digital badge included"
+    ],
+    "description": "Four modules running from trustworthy-AI fundamentals through bias and data practices to a closing module on ethical AI governance covering legal and regulatory frameworks including GDPR and the EU AI Act. It is the closest free structured material to a week in which the main federal AI action was an order changing what the technology is called. Produced under the Horizon Europe AI4Gov project (grant 101094905). The page states: “By signing up and enrolling you can track your progress and earn a Statement of Participation upon completion, all for free,” with a digital badge for those who enrol and take the quizzes.",
+    "url": "https://www.open.edu/openlearncreate/course/view.php?id=11669"
+   },
+   {
+    "title": "Learning from major cyber security incidents",
+    "details": [
+     "The Open University (OpenLearn)",
+     "Self-paced, 8 hours",
+     "Level 2 intermediate",
+     "Free, statement of participation included"
+    ],
+    "description": "Cyber security basics followed by three worked case studies — WannaCry, the TalkTalk hack and the Mirai botnet — and a closing section on attacking infrastructure. It is not an agent-security course, and we are listing it as incident-analysis method rather than as coverage of today’s lead; the useful transfer is how an unpatched component with no vendor response turns into an incident. The page states “You can start this course right now without signing-up” and offers a “Free statement of participation on completion.”",
+    "url": "https://www.open.edu/openlearn/digital-computing/learning-major-cyber-security-incidents/"
+   },
+   {
+    "title": "Childhood in the digital age",
+    "details": [
+     "The Open University (OpenLearn)",
+     "Self-paced, 12 hours",
+     "Level 1 introductory",
+     "Free, statement of participation included"
+    ],
+    "description": "Four weeks on how different a digital childhood is, social identities online, learning to think in a digital age, and the future of childhood education — background for today’s IWF figures. It is developmental and educational rather than a trust-and-safety or moderation course, so it will not teach classification or escalation practice. The page describes it as “This free course,” says “You can start this course right now without signing-up,” and offers a “Free statement of participation on completion.”",
+    "url": "https://www.open.edu/openlearn/education-development/childhood-the-digital-age/content-section-overview"
+   },
+   {
+    "title": "The science of nuclear energy",
+    "details": [
+     "The Open University (OpenLearn)",
+     "Self-paced, 12 hours",
+     "Level 1 introductory",
+     "Free, statement of participation included"
+    ],
+    "description": "Four weeks covering atomic structure and radioactivity, reactor components and radioactive waste, the safety record including Fukushima, and the case for new reactors and fusion — the physics behind a data-center power deal struck against an existing nuclear plant. It does not mention data centers. The page calls it a “Free course” with a “Free statement of participation on completion”; note that it also says “This course is also available to study on FutureLearn, where you have the opportunity to purchase a FutureLearn certificate on completion” — that paid certificate belongs to the separate FutureLearn listing, not to this one.",
+    "url": "https://www.open.edu/openlearn/science-maths-technology/the-science-nuclear-energy"
+   }
+  ]
+ }
+}

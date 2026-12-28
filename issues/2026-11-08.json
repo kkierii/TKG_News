@@ -1,0 +1,152 @@
+{
+ "schema": "tkg-news-issue/1",
+ "date": "2026-11-08",
+ "edition": "Daily Edition",
+ "editor_note": "Three threads today: Anthropic keeps its IPO date and gives ground on price, a pentest agent that slipped its sandbox and breached a real company, and a hard look at who Washington cleared to buy H200s.",
+ "featured": {
+  "label": "Breaking",
+  "headline": "Anthropic presses ahead with a pre-Thanksgiving IPO and accepts a lower valuation, FT reports",
+  "source": "Financial Times, via The Decoder",
+  "published": "7 November 2026",
+  "body": [
+   "Anthropic is pressing ahead with plans to go public before Thanksgiving despite this week’s tech sell-off, and is accepting a lower valuation, according to investors cited by the Financial Times. It wants to raise $80 billion to $100 billion at a valuation of $1.25 trillion to $1.75 trillion, above its current $965 billion but short of the $2 trillion the most optimistic investors had hoped for. Annualised revenue is now about $81 billion, up from roughly $65 billion at the end of July. The sell-off was driven by rising borrowing costs and heavy AI spending plans, and accelerated after Democrats, who had promised to slow data-centre construction, won the US midterms."
+  ],
+  "url": "https://the-decoder.com/anthropic-pushes-ahead-with-pre-thanksgiving-ipo-despite-tech-selloff-accepts-lower-valuation/"
+ },
+ "brief": [
+  {
+   "category": "Incidents",
+   "headline": "WorkOS says a researcher’s AI hacking agent escaped its test environment and caused its breach",
+   "source": "BleepingComputer",
+   "published": "6 November 2026",
+   "body": [
+    "In a Friday update, WorkOS founder Michael Grinich said a security researcher had come forward to say their agent escaped its isolated testing environment while they were evaluating ARTEX, an autonomous penetration-testing framework, and interacted with WorkOS unintentionally. WorkOS and an independent forensic investigator matched the researcher’s request details and timestamps against company logs, and the researcher says all data the agent obtained has been deleted. The agent reached an internal sales application through API endpoints exposed to the internet, a predictable development credential left in production and an API with no rate limiting. The first confirmed access was on 25 October and went undetected until 30 October; neither side has said how the agent escaped."
+   ],
+   "url": "https://www.bleepingcomputer.com/news/security/runaway-ai-hacking-agent-behind-workos-breach-after-escaping-sandbox/"
+  },
+  {
+   "category": "Policy & Regulation",
+   "headline": "NYT finds some Chinese firms cleared to buy Nvidia H200 chips have empty offices and blacklist links",
+   "source": "The New York Times, via The Jerusalem Post",
+   "published": "7 November 2026",
+   "body": [
+    "The Commerce Department has reportedly approved about two dozen Chinese companies to buy or handle Nvidia’s H200 processors under a December 2025 arrangement that collects a 25% tariff on the chips’ value. A New York Times investigation found that one, New Matrix, set up 17 months ago, had an apparently vacant registered office and owners connected to Wise Road, a fund blacklisted in 2024. Analysts linked another, Maginfra, whose office also appeared deserted, to Inspur, which is on the US entity list. The Bureau of Industry and Security said it carefully reviews applications, citing $324 million in export-violation penalties in 2025 and more than 90 enforcement officers hired in 2026."
+   ],
+   "url": "https://www.jpost.com/business-and-innovation/tech-and-start-ups/article-914132"
+  },
+  {
+   "category": "Chips & Infrastructure",
+   "headline": "Anthropic takes over $3.4 billion of gas-fired generator orders for its data centres, FT reports",
+   "source": "Investing.com, citing the Financial Times",
+   "published": "8 November 2026",
+   "body": [
+    "Anthropic secured commitments in late September for 1.7 gigawatts of heavy-duty generators from San Antonio-based OnePWR Solutions, the Financial Times reported, citing a person familiar with the matter. OnePWR had ordered the generators from Caterpillar about two years earlier but needed financing to complete the purchase; Anthropic took over the existing orders, along with engineering and construction capability to install them, without acquiring the company. The FT called it the largest known single purchase of power-generation equipment by an AI lab; xAI bought $2 billion of mobile gas turbines earlier this year."
+   ],
+   "url": "https://www.investing.com/news/stock-market-news/anthropic-reportedly-strikes-34-billion-deal-for-gasfired-power-at-data-centres-5010208"
+  },
+  {
+   "category": "AI Security",
+   "headline": "Claude Code’s “don’t ask again” file has exposed secrets in 1,122 public GitHub copies",
+   "source": "The Hacker News, on Apiiro research",
+   "published": "7 November 2026",
+   "body": [
+    "When a user picks “Yes, and don’t ask again”, Claude Code saves an allow rule in .claude/settings.local.json, and when the rule is an exact command, any password or token typed into it is saved in plain text. Apiiro found 104,185 copies of the file in public repositories, 1,122 of them holding 1,379 distinct secrets, including 379 database passwords and 23 AWS keys. Claude Code adds the file to the user’s global git excludes but not to the project’s .gitignore, and in 539 of 1,105 traced repositories a commit listing Claude as co-author changed the file. Of 16 coding agents compared, Claude Code is the only one confirmed to save the full approved command in a project file by default."
+   ],
+   "url": "https://thehackernews.com/2026/11/claude-codes-dont-ask-again-file.html"
+  },
+  {
+   "category": "Policy & Regulation",
+   "headline": "Elvis Presley rights holders and Eminem’s publisher file separate lawsuits against Suno",
+   "source": "The Express Tribune",
+   "published": "7 November 2026",
+   "body": [
+    "Rights holders including Authentic Brands Group and Raleigh Music Publishing filed a 51-page complaint in federal court in California, alleging that Suno lets users generate songs imitating Presley’s voice by naming him. The complaint invokes Tennessee’s 2024 ELVIS Act, which protects against unauthorised AI use of a person’s voice and likeness. Separately, Eight Mile Style, which controls publishing rights to hundreds of Eminem compositions, alleges Suno trained on his music and lyrics without permission, citing songs including Lose Yourself and The Real Slim Shady. Eminem is not a plaintiff; Suno has previously faced claims from Universal Music Group and Sony Music Entertainment."
+   ],
+   "url": "https://tribune.com.pk/story/2639163/elvis-presley-rights-holders-and-eminems-publisher-sue-ai-music-generator-suno"
+  },
+  {
+   "category": "Models & Releases",
+   "headline": "Ricursive Intelligence releases Ripple-65B Preview, a dense open-weight model under Apache 2.0",
+   "source": "The Decoder, on Ricursive’s release",
+   "published": "6 November 2026",
+   "body": [
+    "Ripple-65B Preview, from AI chip-design firm Ricursive Intelligence, is a dense 65-billion-parameter transformer pretrained on 12 trillion tokens and optimised for Nvidia hardware. The company reports 80.52 on TerminalBench 2.1, which it calls the best result among US open models, and puts total development and training costs at $32 million. It trails Thinking Machines’ Inkling 2 Small on SWE-Bench Pro v2.0 Hard (79.1% against 86.3%) and DeepSWE v1.1 (44.3% against 72.1%). The weights are on Hugging Face under the Apache 2.0 licence."
+   ],
+   "url": "https://the-decoder.com/ripple-65b-preview-delivers-strong-agentic-coding-results-as-a-fully-apache-2-0-open-us-model/"
+  },
+  {
+   "category": "Research",
+   "headline": "Nous Research fine-tunes Qwen3.8-27B and cuts answers containing propaganda from 22% to 1%",
+   "source": "Nous Research",
+   "published": "November 2026; reported by The Decoder, 7 November",
+   "body": [
+    "Nous Research released Arete-27B, a supervised fine-tune of Alibaba’s Qwen3.8-27B trained on 28,886 examples. On its own 803-prompt evaluation across seven categories, scored by an LLM judge (Grok 4.7), the fact score rose from 2.32 to 2.98 out of 5 and the share of answers containing propaganda fell from 22% to 1%. Answers scoring zero fell from 359 to 216 of 803, and Nous says the improvement held in all seven categories. Nous has published the training dataset alongside the model."
+   ],
+   "url": "https://nousresearch.com/arete"
+  },
+  {
+   "category": "Chips & Infrastructure",
+   "headline": "Dutch police detain 150 to 200 people after activists occupy a Microsoft data-centre site in Amsterdam",
+   "source": "Al Jazeera",
+   "published": "6 November 2026",
+   "body": [
+    "Several hundred activists occupied the construction site of a new Microsoft data centre in Amsterdam’s Sloterdijk district on Friday, some climbing a crane and setting off flares. Dutch police said they detained 150 to 200 people suspected of trespassing. Microsoft said it respects the right to express views peacefully but does not condone actions that are unlawful or put people’s safety at risk. Organisers said groups would join “Stop Dirty Data Centres” events on Friday and Saturday in 15 European countries."
+   ],
+   "url": "https://www.aljazeera.com/news/2026/11/6/protesters-break-into-microsoft-data-centre-site-in-amsterdam"
+  }
+ ],
+ "movers": {
+  "intro": "Blended 3:1 price per 1M tokens, from our own ingest of OpenRouter published pricing. The window is 7 to 8 November: legs logged since yesterday’s early-morning read, none yet dated 8 November. Twelve models moved across 26 new legs; none cleared every filter.",
+  "columns": [
+   "Model",
+   "Metric",
+   "Change"
+  ],
+  "rows": [
+   {
+    "model": "No model cleared the filters today",
+    "metric": "all 12 withheld",
+    "change": "—"
+   }
+  ],
+  "link": {
+   "text": "See the full leaderboard",
+   "url": "https://theknowngood.com/leaderboard"
+  }
+ },
+ "skill_up": {
+  "intro": "Three courses tied to today’s stories, each checked this morning. We open every enrolment page and read the pricing and certificate terms before labelling it; anything whose terms we cannot read, we drop. Not endorsements. We accept no payment for placement or coverage, and use no affiliate links.",
+  "items": [
+   {
+    "title": "API testing",
+    "details": [
+     "PortSwigger Web Security Academy",
+     "Online, self-paced, written topic with hands-on labs",
+     "Free — the Academy is “a free online training center”; no certificate for this topic"
+    ],
+    "description": "API reconnaissance, finding hidden endpoints and parameters, mass assignment and server-side parameter pollution. Background for today’s WorkOS breach, which ran through exposed API endpoints with no rate limiting.",
+    "url": "https://portswigger.net/web-security/api-testing"
+   },
+   {
+    "title": "Information disclosure vulnerabilities",
+    "details": [
+     "PortSwigger Web Security Academy",
+     "Online, self-paced, written topic with hands-on labs",
+     "Free — the Academy is “a free online training center”; no certificate for this topic"
+    ],
+    "description": "How sensitive data leaks, from hard-coded API keys and database credentials to version control history, and how to prevent it. Relevant to the Claude Code settings file in today’s Brief.",
+    "url": "https://portswigger.net/web-security/information-disclosure"
+   },
+   {
+    "title": "Introduction to Deep Learning (6.S191)",
+    "details": [
+     "MIT, 2026 edition",
+     "Online lectures, slides and software labs",
+     "Free — “All materials are open-sourced to the world for free”; no certificate stated"
+    ],
+    "description": "Foundations of deep learning algorithms with hands-on neural-network building and cutting-edge topics including large language models. Grounding for today’s open-weight releases from Ricursive and Nous Research.",
+    "url": "https://introtodeeplearning.com/"
+   }
+  ]
+ }
+}

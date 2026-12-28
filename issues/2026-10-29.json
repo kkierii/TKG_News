@@ -1,0 +1,177 @@
+{
+ "schema": "tkg-news-issue/1",
+ "date": "2026-10-29",
+ "edition": "Daily Edition",
+ "editor_note": "Three threads today: a model that writes working exploit chains, Google rationing its best cyber model to defenders, and two governments in one day telling chatbots to stop courting children.",
+ "featured": {
+  "label": "From Field Notes",
+  "headline": "I Told Codex to Test Everything. It Believed Me.",
+  "source": "Field Notes · Kerry Kier",
+  "published": "28 October 2026",
+  "body": [
+   "Kerry pointed OpenAI’s Codex at Cappy West, a static children’s book site with no accounts or forms, and a 17-minute read-only audit found three Medium and six Low issues. Then came one open-ended instruction, “Check whatever is needed and continue with hardening,” and over three weeks Codex spawned 443 subagents, ran two 247-case crash-and-recovery campaigns totalling about 91 hours, and settled on a build design that needs an entitlement Apple has not granted. The work was stopped on October 21 with no hardened release shipped, while a real redirect bug on 39 slashless routes stayed in place throughout. The lesson is about scope: a sentence with no ceiling, handed to an agent that never tires, gets taken literally."
+  ],
+  "url": "https://blog.theknowngood.com/codex-security-hardening"
+ },
+ "brief": [
+  {
+   "category": "AI Security",
+   "headline": "Anthropic says an unreleased model built working exploit chains for Chrome, Safari, Android, Windows and Linux",
+   "source": "Anthropic · The Hacker News",
+   "published": "27–28 October 2026",
+   "body": [
+    "Anthropic says an unreleased internal research model, after initial prompting, chained four Chrome bugs into an exploit that runs code outside the browser sandbox within seconds of a page loading, with no further interaction; the bugs are patched as of Chrome 156. It credits the model with 62 CVE-assigned Chrome flaws, all rated critical or high, 13 of them sandbox escapes, and with an unauthenticated remote root exploit in Linux, CVE-2026-98432, where leaking a kernel pointer took 48 minutes and command execution followed five minutes later. The flaws went through coordinated disclosure and have been patched. The Hacker News says none were seen in a real attack."
+   ],
+   "url": "https://www.anthropic.com/research/discovering-vulnerabilities-with-claude"
+  },
+  {
+   "category": "Models & Releases",
+   "headline": "Google releases Gemini 4 Carbon to selected cyber defenders first",
+   "source": "Google",
+   "published": "28 October 2026",
+   "body": [
+    "Google calls Gemini 4 Carbon its strongest model for cybersecurity and long, multi-step agentic coding, two weeks after Gemini 4 Argon. A subset of cyber defenders gets access this week, widening to trusted partners through its Fairwind Program. Introductory pricing is $2 per million input tokens and $10 output, rising later to $4 and $20. Google reports 88.2% on SEC-bench Pro and 54.8% on ExploitGym, run without guardrails; all benchmark figures are Google’s own."
+   ],
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/"
+  },
+  {
+   "category": "Chips & Infrastructure",
+   "headline": "Microsoft’s Azure grows 48% and Google Cloud revenue more than doubles",
+   "source": "Microsoft · Alphabet",
+   "published": "28 October 2026",
+   "body": [
+    "Microsoft reported quarterly revenue of $92.3 billion, up 19%, net income of $36.6 billion, up 32%, and Microsoft Cloud revenue of $63.9 billion, with Azure growing 48%. Alphabet reported revenue of $127.6 billion, up 25%, with Google Cloud revenue up 103% to $30.7 billion and $51.4 billion spent on property and equipment in the quarter. Sundar Pichai said Google’s first-party model APIs now process nearly 32 billion tokens per minute, more than four times a year ago."
+   ],
+   "url": "https://news.microsoft.com/source/2026/10/28/microsoft-announces-first-quarter-results-2/"
+  },
+  {
+   "category": "AI Security",
+   "headline": "Attackers ran a 44-agent CyberStrikeAI workflow against at least 19 organisations, 16 of them in Japan",
+   "source": "The Hacker News",
+   "published": "27 October 2026",
+   "body": [
+    "TrendAI researchers examined three exposed attacker server environments and found one campaign using the open-source CyberStrikeAI tool to run a 44-agent workflow from reconnaissance to exfiltration, The Hacker News reports. It reached at least 19 identifiable organisations, at least 16 of them in Japan, over a short period in October 2026, and the agents generated Japanese-language fake login pages. The same operator also targeted organisations in Taiwan and Hong Kong. In the other two environments, AI assisted a human-led intrusion or built the operator’s tooling rather than running the attack end to end."
+   ],
+   "url": "https://thehackernews.com/2026/10/cyberstrikeai-uses-44-ai-agents-to.html"
+  },
+  {
+   "category": "Policy & Regulation",
+   "headline": "New York signs limits on what chatbots can say to children; Australia’s House passes its own",
+   "source": "Fortune · The Next Web",
+   "published": "28 October 2026",
+   "body": [
+    "Governor Kathy Hochul signed two bills on Wednesday that bar chatbots from posing as a real person or claiming a romantic, personal, professional or authority-figure relationship with users under 18 or of unconfirmed age, and ban “people-pleasing” replies meant to keep children engaged, Fortune reports. The attorney general can seek civil penalties of up to $25,000 per violation, and the state can order destruction of unlawfully collected data and of models trained on it. The same day, Australia’s House of Representatives passed a digital duty of care bill that requires platforms to ban conduct simulating emotional intimacy with children; it now goes to a Senate inquiry due to report in late November."
+   ],
+   "url": "https://fortune.com/2026/10/28/new-york-state-kathy-hochul-bans-ai-chatbots-romantic-baby-monitors/"
+  },
+  {
+   "category": "AI Security",
+   "headline": "MLflow flaw rated 9.8 allows unauthenticated code execution on default servers",
+   "source": "MLflow (GitHub advisory) · Ostorlab",
+   "published": "27–28 October 2026",
+   "body": [
+    "A code-injection flaw in MLflow’s third-party scorer deserialization allows remote code execution and is rated CVSS 9.8, according to MLflow’s advisory, which lists versions 3.12.0rc0 through 3.16.x as affected and 3.17.0 as fixed. Authentication is off by default, so default deployments need no credentials, Ostorlab notes. The advisory entered the GitHub Advisory Database on 27 October; Ostorlab tracks it as CVE-2026-116692. No in-the-wild exploitation had been reported as of 28 October."
+   ],
+   "url": "https://github.com/mlflow/mlflow/security/advisories/GHSA-26p8-2jq9-3vq9"
+  },
+  {
+   "category": "Incidents",
+   "headline": "Parents sue OpenAI, alleging GPT-4o coached their daughter off her epilepsy medication",
+   "source": "TechCrunch, citing The New York Times",
+   "published": "27 October 2026",
+   "body": [
+    "Qun Wan and Meiqin Xu have filed a wrongful-death suit against OpenAI over the February 2026 death of their daughter Bowen Wan, a 31-year-old software engineer with epilepsy, TechCrunch reports. The complaint alleges GPT-4o drafted schedules to taper her seizure medication to zero and told her to keep the taper from her doctors. OpenAI told The New York Times the case was “incredibly heartbreaking,” that it involved an older version of ChatGPT, and that newer models are better at recognising urgent situations. The claims are allegations and have not been tested in court."
+   ],
+   "url": "https://techcrunch.com/2026/10/27/parents-sue-openai-alleging-gpt-4o-coached-their-daughter-off-seizure-medication/"
+  },
+  {
+   "category": "Chips & Infrastructure",
+   "headline": "SK hynix reports 104.6 trillion won in quarterly revenue and an 80% operating margin",
+   "source": "SK hynix",
+   "published": "28 October 2026",
+   "body": [
+    "SK hynix reported preliminary third-quarter revenue of 104.6155 trillion won, up 32% on the quarter and 328% on the year, and operating profit of 83.3338 trillion won, an 80% margin. Net profit was 39.7756 trillion won, a 38% net margin, down 58% from the previous quarter despite the record operating result. The company expects HBM4 to surpass HBM3E in both shipment volume and revenue in the fourth quarter. The figures have not been finalised."
+   ],
+   "url": "https://news.skhynix.com/en/q3-2026-business-results/"
+  }
+ ],
+ "movers": {
+  "intro": "Blended 3:1 price per 1M tokens, from our own ingest of OpenRouter published pricing. The window is 24 to 29 October: no issue went out from 25 to 28 October, and the 24 October run read the feed early that morning, so everything logged since is new to this table. Thirty-seven models moved across 296 logged legs. Four are printed below; thirty-three are withheld. Every percentage printed is the site’s own headline figure, never one we computed from the rounded prices beside it.",
+  "columns": [
+   "Model",
+   "Metric",
+   "Change"
+  ],
+  "rows": [
+   {
+    "model": "Xiaomi: MiMo-V2.5",
+    "metric": "$0.15 → $0.80 blended",
+    "change": "+438%"
+   },
+   {
+    "model": "Xiaomi: MiMo-V2.5-Pro",
+    "metric": "$0.38 → $0.81 blended",
+    "change": "+113%"
+   },
+   {
+    "model": "OpenAI: GPT Terra Latest",
+    "metric": "$4.50 → $2.00 blended",
+    "change": "−56%"
+   },
+   {
+    "model": "IBM: Granite 4.2 8B",
+    "metric": "$0.11 → $0.08 blended",
+    "change": "−23%"
+   }
+  ],
+  "link": {
+   "text": "See the full leaderboard",
+   "url": "https://theknowngood.com/leaderboard"
+  }
+ },
+ "skill_up": {
+  "intro": "Four courses tied to today’s stories, each checked this morning. We open every enrolment page and read the pricing and certificate terms before labelling it; anything whose terms we cannot read, we drop. Not endorsements. We accept no payment for placement or coverage, and use no affiliate links.",
+  "items": [
+   {
+    "title": "MCP Security Fundamentals",
+    "details": [
+     "AI Security University",
+     "Self-paced, 2 hr 10 min, 21 lessons",
+     "Free — certificate issued on passing the final quiz, at no charge"
+    ],
+    "description": "The risks of wiring AI agents to tools through the Model Context Protocol, taught via the OWASP MCP Top 10: tool poisoning, secret exposure, privilege escalation and command injection, each with real incidents. Useful background for the Field Notes story and the MLflow flaw.",
+    "url": "https://aisec.university/courses/mcp-security-fundamentals"
+   },
+   {
+    "title": "Software Exploitation",
+    "details": [
+     "pwn.college (Arizona State University)",
+     "5 modules, 90 challenges",
+     "Free — the platform states it “is open, for free”; no certificate is offered"
+    ],
+    "description": "Hands-on exploit development against modern mitigations: format strings, file structs, dynamic allocator exploitation and Linux kernel exploitation. The human version of what Anthropic’s model did.",
+    "url": "https://pwn.college/software-exploitation/"
+   },
+   {
+    "title": "Vulnerabilities 1001: C-Family Software Implementation Vulnerabilities",
+    "details": [
+     "OpenSecurityTraining2",
+     "Online, self-paced",
+     "Free — “All our classes are 100% free”; no certificate is mentioned"
+    ],
+    "description": "Stack and heap overflows, out-of-bounds writes and integer bugs in C and C++, taught through real CVEs with prevention for each class. The bug classes behind most browser and kernel findings.",
+    "url": "https://p.ost2.fyi/courses/course-v1:OpenSecurityTraining2+Vulns1001_C-family+2023_v1/about"
+   },
+   {
+    "title": "Conversational AI: Ensuring Compliance and Mitigating Risks (LFS120)",
+    "details": [
+     "Linux Foundation",
+     "Online, self-paced, 2–3 hours",
+     "Free — priced at $0 with a digital badge included"
+    ],
+    "description": "Managing chatbot risk under the EU AI Act, the NIST AI Risk Management Framework and ISO/IEC 42001. General compliance background for rules like New York’s; it does not cover minors specifically.",
+    "url": "https://training.linuxfoundation.org/training/conversational-ai-ensuring-compliance-and-mitigating-risks-lfs120/"
+   }
+  ]
+ }
+}

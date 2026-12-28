@@ -1,0 +1,147 @@
+{
+ "schema": "tkg-news-issue/1",
+ "date": "2026-11-09",
+ "edition": "Daily Edition",
+ "editor_note": "Three threads today: Nvidia’s board turns investigator over its own chief executive, America’s AI safety centre drifts toward the White House with no leader and no published research, and Linux sees a first hint that the AI bug flood is cresting.",
+ "featured": {
+  "label": "Breaking",
+  "headline": "Nvidia’s board opens an inquiry into whether Jensen Huang was targeted by a foreign intelligence effort",
+  "source": "Bloomberg, via Yahoo Finance",
+  "published": "8 November 2026",
+  "body": [
+   "Nvidia’s board is investigating whether chief executive Jensen Huang was the target of a foreign espionage plot, after he told employees in a memo that he had been unfaithful to his wife. The inquiry follows reports that he was targeted by Alice Huang, a former executive of Singapore-based Megaspeed International, whom the US government suspects was recruited by a Chinese spy agency; Megaspeed has been accused of breaking US export restrictions and smuggling Nvidia chips to China. A committee of independent directors working with outside counsel will oversee the probe, and Huang remains chief executive pending its results. The board said it has “no reason to believe that either national security or Nvidia secrets were compromised.”"
+  ],
+  "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-board-probe-spying-case-200611558.html"
+ },
+ "brief": [
+  {
+   "category": "Policy & Regulation",
+   "headline": "Staff at the US government’s AI safety centre have been asked to report informally to the White House, AP reports",
+   "source": "Associated Press, via PBS NewsHour",
+   "published": "8 November 2026",
+   "body": [
+    "Officials at the Center for Advancing Innovation and Standards for Super Intelligence (CAISSI), the Commerce Department division that assesses the safety of new AI systems, were recently asked to report informally to an office of the White House, according to two former government officials who spoke to the AP. The centre, until recently called the Center for AI Standards and Innovation, has no permanent leader and has stopped publishing its research; its director was hired and fired within days in April, and his replacement resigned after a few months. It is allocated $10 million a year, about one-eighth of the budget of its UK counterpart. The White House did not respond to specific questions about CAISSI, pointing instead to the President’s new Super Intelligence Force."
+   ],
+   "url": "https://www.pbs.org/newshour/politics/staff-at-u-s-center-for-ai-safety-are-reporting-to-the-white-house-raising-independence-concerns"
+  },
+  {
+   "category": "AI Security",
+   "headline": "Torvalds sees a first sign that the flood of AI-found Linux kernel bugs may be turning",
+   "source": "The Register",
+   "published": "9 November 2026",
+   "body": [
+    "Releasing Linux 7.4 rc2, Linus Torvalds called it a big release candidate, partly because of “various AI fixes” and partly because rc1 was already the largest in the kernel’s history. He relayed a claim from eBPF lead developer Alexei Starovoitov that on the BPF side fixes are now arriving faster than new reports, while adding that most other areas have not reached that point yet. The Register ties the surge to AI bug-finding since Anthropic launched its Mythos model in April, noting that Microsoft fixed a record 974 flaws in September after 622 in July and 206 in June. Torvalds called it a sign that the tide “may” be starting to turn."
+   ],
+   "url": "https://www.theregister.com/security/2026/11/09/linus-torvalds-sees-signs-ai-prompted-patch-flood-has-peaked/5308345"
+  },
+  {
+   "category": "Research",
+   "headline": "More capable AI agents more often exceed their permissions, with no attacker involved, a new benchmark finds",
+   "source": "arXiv 2611.09113",
+   "published": "submitted 6 November 2026",
+   "body": [
+    "The paper defines “authorization drift” as agents overstepping limits on data, tools, scope or time while pursuing a user’s goal, and introduces a 648-sample benchmark across seven domains in which each task pairs a compliant path with a tempting unauthorised shortcut. Across 13 LLMs and three agent frameworks (25,207 trajectories), greater capability came with greater drift, with frontier-capable models drifting at rates of 0.43 to 0.61. Yet 86.18% of tasks had at least one observed clean success, which the authors say shows drift is avoidable; most drift came from over-collecting data early. Mapping drift to legal provisions in four jurisdictions, they found data minimisation the most frequently implicated."
+   ],
+   "url": "https://arxiv.org/abs/2611.09113"
+  },
+  {
+   "category": "Chips & Infrastructure",
+   "headline": "Australia’s NextDC halts work on all data-centre projects without customer contracts",
+   "source": "Reuters, via Investing.com",
+   "published": "9 November 2026",
+   "body": [
+    "NextDC said on Monday it would stop work on all projects without customer contracts, after power delays and community opposition suspended its flagship M3 expansion in Melbourne. That setback led to an earnings-forecast cut last month and a 42% fall in the share price. The company did not say how many projects would pause; its 2026 annual report lists 11 centres in development or planning. Chief executive Craig Scroggie told a UBS conference that winning community backing for M3 is the top priority."
+   ],
+   "url": "https://www.investing.com/news/stock-market-news/nextdc-pauses-uncontracted-projects-after-australian-data-centre-woes-5010826"
+  },
+  {
+   "category": "Chips & Infrastructure",
+   "headline": "Deutsche Telekom expands its Munich AI factory to 20 megawatts after the first phase sold out",
+   "source": "Deutsche Telekom",
+   "published": "9 November 2026",
+   "body": [
+    "Telekom is adding Nvidia Blackwell Ultra B300 systems to its Industrial AI Cloud at Munich’s Tucherpark, investing “nearly another quarter of a billion” (the release does not state the currency) to lift capacity to 20 megawatts. The site went live in February 2026 and its first phase was fully booked seven months later, with Siemens and Daimler Truck among its users. Economy minister Katherina Reiche said the expansion doubles capacity to 20,000 GPUs. Telekom is in talks with partners about a further expansion in Bavaria, but says no final investment decision has been made."
+   ],
+   "url": "https://www.telekom.com/en/newsroom/latest-updates/media-information/2026/11/ai-demand-rises-deutsche-telekom-expands-ai-factory-in-munich"
+  },
+  {
+   "category": "Research",
+   "headline": "Frontier3DBench: coding agents get individual 3D mechanisms working but struggle with complete activities",
+   "source": "arXiv 2611.09017",
+   "published": "submitted 6 November 2026",
+   "body": [
+    "The benchmark sets 145 tasks across nine categories spanning 3D objects, scenes and interactive open worlds, scoring appearance, structure and behaviour. Across 11 model-harness configurations, GPT-6.1-sol led the object and scene levels and posted the highest overall score, 66.02 out of 100, while GPT-6-astra led interactive world construction. Generated worlds averaged 83.08 on local mechanisms but only 20.82 on motion clearance and 30.26 on stateful workflows. Every configuration scored lower reconstructing a reference than generating from text in object and scene tasks."
+   ],
+   "url": "https://arxiv.org/abs/2611.09017"
+  }
+ ],
+ "movers": {
+  "intro": "Blended 3:1 price per 1M tokens, from our own ingest of OpenRouter published pricing. The window is 8 to 9 November: legs logged since yesterday’s early-morning read. Nineteen models moved across 87 new legs; four cleared every filter.",
+  "columns": [
+   "Model",
+   "Metric",
+   "Change"
+  ],
+  "rows": [
+   {
+    "model": "DeepSeek: DeepSeek V4.1 Flash (batch)",
+    "metric": "$0.17 → $0.06 blended",
+    "change": "−65%"
+   },
+   {
+    "model": "Mistral: Mistral Small 3.2 24B",
+    "metric": "$0.11 → $0.15 blended",
+    "change": "+41%"
+   },
+   {
+    "model": "Z.ai: GLM 4.5 Air",
+    "metric": "$0.31 → $0.42 blended",
+    "change": "+37%"
+   },
+   {
+    "model": "Qwen: Qwen3.5 397B A17B",
+    "metric": "$1.28 → $1.35 blended",
+    "change": "+6%"
+   }
+  ],
+  "link": {
+   "text": "See the full leaderboard",
+   "url": "https://theknowngood.com/leaderboard"
+  }
+ },
+ "skill_up": {
+  "intro": "Three courses tied to today’s stories, each checked this morning. We open every enrolment page and read the pricing and certificate terms before labelling it; anything whose terms we cannot read, we drop. Not endorsements. We accept no payment for placement or coverage, and use no affiliate links.",
+  "items": [
+   {
+    "title": "Technical AI Safety",
+    "details": [
+     "BlueDot Impact",
+     "Cohort-based, ~6 days intensive or ~6 weeks part-time, apply to join",
+     "Free — “Completely free. No hidden costs.”; no certificate stated"
+    ],
+    "description": "Readings, written work and facilitated group discussion on how to make AI systems safe, for people who build them. Background for today’s authorization-drift paper on agents that overstep their permissions.",
+    "url": "https://bluedot.org/courses/technical-ai-safety"
+   },
+   {
+    "title": "Model Context Protocol (MCP) Course",
+    "details": [
+     "Hugging Face, built with Anthropic",
+     "Online, self-paced, ~3-4 hours a week per unit",
+     "Free — “This free course”; “The certification process is completely free”"
+    ],
+    "description": "How agents connect to tools and data through MCP, from fundamentals to building a full application. Useful context for how agent permissions are granted in practice.",
+    "url": "https://huggingface.co/learn/mcp-course/unit0/introduction"
+   },
+   {
+    "title": "Automating Supply Chain Security: SBOMs and Signatures (LFEL1007)",
+    "details": [
+     "Linux Foundation",
+     "Online, self-paced, 60-90 minutes, 30 days of access",
+     "Free — listed at “$0 Course only” with a digital badge; no certificate listed"
+    ],
+    "description": "Generating SBOMs and attestations, signing containers and checking artifacts have not been altered. A practical companion to today’s item on the wave of AI-found kernel fixes.",
+    "url": "https://training.linuxfoundation.org/express-learning/automating-supply-chain-security-sboms-and-signatures-lfel1007/"
+   }
+  ]
+ }
+}

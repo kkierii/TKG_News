@@ -1,0 +1,152 @@
+{
+ "schema": "tkg-news-issue/1",
+ "date": "2026-11-05",
+ "edition": "Daily Edition",
+ "editor_note": "Three threads today: Linux root exploits at $1,279 apiece from an unreleased OpenAI model, Claude finding a guest-to-host hole in Xen, and AI industry money that mostly failed to buy the midterms.",
+ "featured": {
+  "label": "Breaking",
+  "headline": "OpenAI says an unreleased cyber model produced 948 Linux root exploits for $1.2 million",
+  "source": "The Hacker News, citing OpenAI",
+  "published": "5 November 2026",
+  "body": [
+   "OpenAI said on Wednesday that a prototype pipeline running an upcoming cyber model analysed 2,308 candidate Linux kernel findings in a mid-October run, reproduced 1,724 of them within 30 hours and produced 948 working local privilege escalation exploits for a commonly used Linux distribution. The run cost $1,213,430 in API credits, or $1,279 per exploit, and also produced proofs of concept for 291 information leaks. OpenAI says the agents used at least 10 novel exploitation techniques, and that security researchers review each exploit, patch and proposed severity before it is reported to maintainers. The figures are OpenAI’s own."
+  ],
+  "url": "https://thehackernews.com/2026/11/openai-ai-pipeline-generates-948-linux.html"
+ },
+ "brief": [
+  {
+   "category": "AI Security",
+   "headline": "Xen credits Anthropic’s Claude with finding flaws that let one guest VM read and write another’s memory",
+   "source": "The Hacker News",
+   "published": "4 November 2026",
+   "body": [
+    "The Xen Project published advisory XSA-523 on 3 November for CVE-2026-102703 and CVE-2026-102704, which let a malicious guest VM read and write the memory of other VMs on the same host, including dom0. All Xen versions from 4.6 onward are affected; 4.5 and earlier are not. The project credited Anthropic, using its Claude model, with the find, validated by Stephan Lipp of Ada Logics. Patches are out and there is no known mitigation; as of 4 November Debian’s tracker still listed bookworm, trixie and forky as vulnerable."
+   ],
+   "url": "https://thehackernews.com/2026/11/xen-hypervisor-flaws-let-one-malicious.html"
+  },
+  {
+   "category": "Incidents",
+   "headline": "At least a dozen AI developer platforms breached in a month as WorkOS, Northflank and Trigger.dev disclose hacks",
+   "source": "SecurityWeek",
+   "published": "4 November 2026",
+   "body": [
+    "SecurityWeek counts at least a dozen AI developer platforms hit over the past month, most recently CommandCode, Northflank, Trigger.dev, Chainstack and WorkOS, with attackers hunting for AI access tokens they could resell. Chainstack and WorkOS linked their intrusions to Artex, an open-source AI penetration-testing framework that several companies tie to the Chinese group Storm-0940. Wiz attributes the surge to LLMjacking and LLM broker infrastructure, and found two cases with an identical first unauthorised action within 30 minutes of credential access."
+   ],
+   "url": "https://www.securityweek.com/ai-linked-breaches-mount-as-workos-northflank-trigger-dev-disclose-hacks/"
+  },
+  {
+   "category": "Policy & Regulation",
+   "headline": "AI industry super PACs spent millions on the midterms and most of their candidates lost",
+   "source": "TechCrunch",
+   "published": "4 November 2026",
+   "body": [
+    "American Mission and Building the Future together spent $4.8 million backing South Carolina Senate candidate Darline Graham, who lost. Their parent group Leading the Future spent $27.38 million in the primaries, including $8 million opposing Alex Bores, who lost his congressional bid in June. Public First, backed by Anthropic, gave $3 million to a PAC supporting California state Sen. Scott Wiener, who was leading at publication. Guardrails Alliance, which campaigns against AI company money, spent more than $1 million apiece opposing two candidates who lost."
+   ],
+   "url": "https://techcrunch.com/2026/11/04/ai-pacs-spent-millions-trying-to-shape-congress-heres-how-they-fared/"
+  },
+  {
+   "category": "AI Security",
+   "headline": "Meta has paid about $1.2 million in bug bounties for its Muse AI agent, topped by a $300,000 award",
+   "source": "SecurityWeek",
+   "published": "4 November 2026",
+   "body": [
+    "Meta says its Muse agent bounty, private from April and public since the agent’s 8 September launch, has received more than 630 reports, 64 of them valid. The top $300,000 award went to a pre-launch flaw that exposed conversations and tokens on internal Muse test VMs. Prompt injection affecting a single user can earn up to $130,000, and a fleetwide compromise up to $250,000."
+   ],
+   "url": "https://www.securityweek.com/meta-shares-top-muse-bug-bounty-findings-as-payouts-reach-1-2-million/"
+  },
+  {
+   "category": "Models & Releases",
+   "headline": "Tencent releases Hy4, its 770B model, adding image understanding and computer use",
+   "source": "ChainCatcher",
+   "published": "4 November 2026",
+   "body": [
+    "Tencent Hunyuan released Hy4 on 4 November, its first model in the series to support visual understanding and computer use, following an August preview. Tencent’s internal testing puts the hallucination rate at 7.2%, down from 12.95% in the preview. In a crowdsourced finance test of 579 tasks rated by 213 experts it scored 3.04, against 2.97 for DeepSeek-V4.1-Flash-1017 and 2.68 for Kimi K3.1 Pro. The figures are Tencent’s own."
+   ],
+   "url": "https://www.chaincatcher.com/en/article/2301648"
+  },
+  {
+   "category": "Policy & Regulation",
+   "headline": "EU court adviser says Gemini answers can infringe press publishers’ rights in some circumstances",
+   "source": "IPWatchdog",
+   "published": "4 November 2026",
+   "body": [
+    "Advocate General Maciej Szpunar of the Court of Justice of the EU issued an opinion on 3 November in a case Hungarian web portal operator Like Company brought against Google over Gemini in the Budapest Regional Court. He said whether a chatbot answer infringes the press publishers’ right depends on the circumstances, and that the right does not subsist in mere facts. On training, he said the EU text and data mining exception can in principle cover the copies made, including for commercial model development. The opinion is not binding on the court."
+   ],
+   "url": "https://ipwatchdog.com/2026/11/04/cjeu-advocate-general-outlines-copyright-limits-for-ai-news-summaries/"
+  },
+  {
+   "category": "Chips & Infrastructure",
+   "headline": "Qualcomm revenue falls 8% on weaker handsets as it holds a $5 billion data-centre target",
+   "source": "Securities.io, on Qualcomm’s results",
+   "published": "4 November 2026",
+   "body": [
+    "Qualcomm reported revenue of $10.322 billion for the quarter ended 27 September, down 8% year over year. Handset revenue fell 26% to $5.137 billion, while automotive rose 89% to a record $1.990 billion. The company reiterated a $5 billion data-centre revenue target for fiscal 2027 as it adds that business to its semiconductor segment."
+   ],
+   "url": "https://www.securities.io/qualcomm-keeps-5-billion-data-center-target-as-handset-revenue-falls/"
+  },
+  {
+   "category": "Models & Releases",
+   "headline": "OpenAI launches ChatGPT Images 2.6 with GIFs and two new API image models",
+   "source": "OpenAI Developer Community",
+   "published": "4 November 2026",
+   "body": [
+    "OpenAI introduced ChatGPT Images 2.6, which can turn a prompt or image into an animated GIF with adjustable speed and editable frames, and can reuse saved reference images of people, pets and characters. Two models, GPT-Image-2.6 Flare and Sunburst, are coming to the API with what OpenAI says is 50% faster image generation. Flare generates images in as little as six seconds; Sunburst targets higher quality and consistency across edits."
+   ],
+   "url": "https://community.openai.com/t/images-upgraded-introducing-chatgpt-images-2-6/1412901"
+  }
+ ],
+ "movers": {
+  "intro": "Blended 3:1 price per 1M tokens, from our own ingest of OpenRouter published pricing. The window is 4 to 5 November: legs logged since yesterday’s early-morning read. Eighteen models moved across 86 new legs; one cleared every filter.",
+  "columns": [
+   "Model",
+   "Metric",
+   "Change"
+  ],
+  "rows": [
+   {
+    "model": "Meta: Llama 4 Maverick",
+    "metric": "$0.30 → $0.51 blended",
+    "change": "+69%"
+   }
+  ],
+  "link": {
+   "text": "See the full leaderboard",
+   "url": "https://theknowngood.com/leaderboard"
+  }
+ },
+ "skill_up": {
+  "intro": "Three courses tied to today’s stories, each checked this morning. We open every enrolment page and read the pricing and certificate terms before labelling it; anything whose terms we cannot read, we drop. Not endorsements. We accept no payment for placement or coverage, and use no affiliate links.",
+  "items": [
+   {
+    "title": "Kernel Security",
+    "details": [
+     "pwn.college (Arizona State University)",
+     "Online, hands-on challenges in the System Security dojo",
+     "Free — “open, for free, to participation”; no certificate"
+    ],
+    "description": "Lectures and challenges on attacking the Linux kernel, “the core component of an operating system”. Background for the kernel privilege-escalation exploits in today’s Featured story.",
+    "url": "https://pwn.college/system-security/kernel-security"
+   },
+   {
+    "title": "AI, Justice, and the Rule of Law",
+    "details": [
+     "UNESCO with the University of Oxford",
+     "Online, self-paced, about 18 guided learning hours",
+     "Free — “free of charge for participants”, Oxford digital Certificate of Completion included"
+    ],
+    "description": "How AI affects justice systems, human rights and the rule of law, written for non-technical legal and policy readers, in English, French and Spanish. Context for the EU copyright opinion on Gemini.",
+    "url": "https://secure.sbs.ox.ac.uk/corporate/landingPage.do?method=load&corporateGroupId=7948447"
+   },
+   {
+    "title": "Hugging Face Diffusion Models Course",
+    "details": [
+     "Hugging Face",
+     "Online, self-paced, four units of about 6–8 hours a week",
+     "Free — “In this free course”; no certificate currently offered"
+    ],
+    "description": "The theory behind diffusion models, generating images and audio with the Diffusers library, fine-tuning and guidance. A grounding in how image models like the ones in today’s ChatGPT Images item work.",
+    "url": "https://huggingface.co/learn/diffusion-course/unit0/1"
+   }
+  ]
+ }
+}

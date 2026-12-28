@@ -1,0 +1,167 @@
+{
+ "schema": "tkg-news-issue/1",
+ "date": "2026-12-01",
+ "edition": "Daily Edition",
+ "editor_note": "Three threads today: Anthropic slows itself down and asks Washington for a speed limit, Jensen Huang answers questions under oath, and governments start blaming AI for breaches they have not yet explained.",
+ "featured": {
+  "label": "Breaking",
+  "headline": "Anthropic delays its next frontier model and asks for a legal speed limit on AI",
+  "source": "Dario Amodei, “We Must Pace the Frontier, Part 2”",
+  "published": "30 November 2026",
+  "body": [
+   "Anthropic will start pretraining its next frontier model at least six weeks late, in January rather than November, and will extend it if the security of its model weights and the quality of its alignment fall short. Dario Amodei wrote that the delay “was not due to any safety or security incidents” and that over 100 more staff are moving to safety and security work. He set out five principles for frontier-AI law, including government power to block releases and internal training, and a waiting period “set at perhaps 60 to 90 days initially” before a model helps build its successor. Any federal bill, he argued, should be “a floor rather than a ceiling on the strength of safety regulation.”"
+  ],
+  "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+ },
+ "brief": [
+  {
+   "category": "Policy & Regulation",
+   "headline": "Jensen Huang faces a closed-door interview under oath as the Intelligence Committee is cut out",
+   "source": "Fortune",
+   "published": "1 December 2026",
+   "body": [
+    "Nvidia chief executive Jensen Huang sits a closed-door, transcribed interview under oath today, questioned by Brian Mast and Gregory Meeks of the House Foreign Affairs Committee and John Moolenaar and Ro Khanna of the China Select Committee. On Monday, House Intelligence Committee chair Rick Crawford excluded his own committee; Rep. Jim Himes said that “may delay getting to the truth about these critical national security issues.” Lawmakers are focused on Huang’s relationship with Alice Huang, a former executive of Singapore-based Megaspeed. Nvidia general counsel Tim Teter is interviewed on Wednesday, and on Thursday Huang is the only witness at a public Senate Banking hearing on export controls."
+   ],
+   "url": "https://fortune.com/2026/12/01/jensen-huang-congress-hearings-lawmakers-questions/"
+  },
+  {
+   "category": "Incidents",
+   "headline": "Canada says AI tools were used in an intrusion on government networks",
+   "source": "SecurityWeek (Associated Press)",
+   "published": "1 December 2026",
+   "body": [
+    "Canada’s government said on Monday it had detected unauthorised activity on its networks that appeared to involve AI tools, and warned that some public websites and services may go offline as a precaution while patches are applied. The Office of the Chief Information Officer said the activity was detected “over the past several weeks.” Foreign Affairs Minister Anita Anand said a breach of an online export-permit system, discovered on 25 November and linked to “malicious cyber threats using AI-enabled tools,” kept it offline until Saturday. The attackers have not been identified, and the government has not said whether data was taken."
+   ],
+   "url": "https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline/"
+  },
+  {
+   "category": "Chips & Infrastructure",
+   "headline": "Nvidia makes some overseas clouds prove where its chips are",
+   "source": "IANS via Siasat",
+   "published": "1 December 2026",
+   "body": [
+    "Nvidia said some non-US cloud providers must use its Fleet Intelligence tool to verify the identity and location of their chips, with the results feeding Commerce Department audits. It is also recruiting an outside chief compliance officer who will report to Huang and the board, and adding a vice president for intelligence and national security work. “Protecting U.S. national security and advancing U.S. technological leadership are core priorities for NVIDIA,” Huang said. The measures came the day before his congressional interview."
+   ],
+   "url": "https://www.siasat.com/nvidia-tightens-checks-on-overseas-ai-chips-3590682/"
+  },
+  {
+   "category": "Policy & Regulation",
+   "headline": "EU tells Washington not to impose the MATCH Act on allies",
+   "source": "AFP via Malay Mail",
+   "published": "1 December 2026",
+   "body": [
+    "EU trade ministers meeting in Brussels urged the United States against the MATCH Act, a draft law that would force allies to tighten controls on sales of chipmaking equipment to China or face US curbs; its main target is the Dutch firm ASML. EU trade chief Maros Sefcovic said “controls between allies must be agreed, not imposed,” and Dutch trade minister Sjoerd Sjoerdsma said the Netherlands and the EU do not want the act implemented. French minister Nicolas Forissier said the EU would “have a response” if firms such as ASML were hit. In the same week, Amodei urged Congress to pass the bill as part of the annual defence bill."
+   ],
+   "url": "https://www.malaymail.com/news/money/2026/12/01/global-chip-war-opens-a-new-front-between-washington-and-brussels/245478"
+  },
+  {
+   "category": "Incidents",
+   "headline": "React2Keys: React2Shell exploitation yields more than 50,000 stolen credentials",
+   "source": "CloudSEK",
+   "published": "30 November 2026",
+   "body": [
+    "CloudSEK says an operator exploiting React2Shell (CVE-2025-55182) in Next.js Server Actions stole more than 50,000 credentials from more than 19,000 victims and compromised infrastructure at more than 400 organisations. Researchers recovered a 1.9-million-line exfiltration log, and the operator checked stolen keys against roughly ten LLM providers. CloudSEK warns that “because stolen credentials work independently of the vulnerable app, patching alone is insufficient.”"
+   ],
+   "url": "https://www.cloudsek.com/blog/react2keys-react2shell-ai-powered-credential-theft"
+  },
+  {
+   "category": "AI Security",
+   "headline": "Docker Sandboxes flaw let updated kits send AI and GitHub keys to new destinations",
+   "source": "Cyber Security News",
+   "published": "1 December 2026",
+   "body": [
+    "Endor Labs disclosed CVE-2026-136998 in Docker Sandboxes, rated 8.2 under CVSS 3.1 and 6.9 under CVSS 4.0. Credential sharing was approved per service rather than per kit version, so a later kit update could “send credentials to new destinations without triggering another approval prompt.” The flaw was introduced in v0.43.0 and fixed in v0.55.0, released on 30 November; Endor Labs demonstrated it with a dummy Anthropic key, and no theft of real credentials has been reported. Users are advised to upgrade, review kit approvals and rotate keys if a kit changed."
+   ],
+   "url": "https://cybersecuritynews.com/docker-sandboxes-vulnerability/"
+  },
+  {
+   "category": "Research",
+   "headline": "AWS Project C2 pairs LLMs with automated reasoning and reports 800 bugs found",
+   "source": "About Amazon",
+   "published": "30 November 2026",
+   "body": [
+    "AWS described Project C2, or Project Code Confidence, which pairs large language models with automated reasoning: it infers what code is meant to do, tries to prove the code does it, then develops, tests and proves a fix. AWS says it has found more than 800 bugs across 22 popular open-source projects, sharing fixes with maintainers, and is applying it to Aurora, DynamoDB and EBS. It is open to a select group of customers for now. The post names no models and gives no benchmark figures."
+   ],
+   "url": "https://www.aboutamazon.com/news/aws/aws-project-c2-finds-bugs-ai-models-miss"
+  },
+  {
+   "category": "Models & Releases",
+   "headline": "Mistral releases an open-weight embedding model for images, video and text",
+   "source": "Mistral AI",
+   "published": "30 November 2026",
+   "body": [
+    "Mistral released Mistral Multimodal Embed, a 1.24-billion-parameter model that maps images, video and multilingual text into one shared 1,024-dimension embedding space. It combines a 409M-parameter vision encoder, a 50M video encoder and a 783M text encoder, and Mistral reports mean R@1 of 80.2% on image retrieval and 64.0% on video retrieval. The weights are released under Apache 2.0, and the model runs on a single H100 or H200."
+   ],
+   "url": "https://mistral.ai/news/mistral-multimodal-embed/"
+  }
+ ],
+ "movers": {
+  "intro": "Blended 3:1 price per 1M tokens, from our own ingest of OpenRouter published pricing. The window is 30 November to 1 December: legs logged since our last published read on 30 November. Seventeen models moved across 28 new legs; four cleared every filter.",
+  "columns": [
+   "Model",
+   "Metric",
+   "Change"
+  ],
+  "rows": [
+   {
+    "model": "Tencent: Hy4 flash",
+    "metric": "$0.06 → $0.12 blended",
+    "change": "+100%"
+   },
+   {
+    "model": "OpenAI: gpt-oss-20b",
+    "metric": "$0.13 → $0.22 blended",
+    "change": "+66%"
+   },
+   {
+    "model": "OpenAI: gpt-oss-safeguard-20b",
+    "metric": "$0.13 → $0.22 blended",
+    "change": "+66%"
+   },
+   {
+    "model": "MoonshotAI: Kimi K2.7 Code",
+    "metric": "$1.20 → $1.35 blended",
+    "change": "+12%"
+   }
+  ],
+  "link": {
+   "text": "See the full leaderboard",
+   "url": "https://theknowngood.com/leaderboard"
+  }
+ },
+ "skill_up": {
+  "intro": "Three courses tied to today’s stories, each checked this morning. We open every enrolment page and read the pricing and certificate terms before labelling it; anything whose terms we cannot read, we drop. Not endorsements. We accept no payment for placement or coverage, and use no affiliate links.",
+  "items": [
+   {
+    "title": "Frontier AI Governance",
+    "details": [
+     "BlueDot Impact",
+     "Online small-group cohort, about 40 hours over 6 days or 6 weeks",
+     "Free — page lists “Price Free”; apply for a cohort (next deadline 6 December); no certificate stated"
+    ],
+    "description": "Reading system cards and evaluations, mapping who holds power over frontier AI, comparing governance strategies and the open-weight debate. Background for the legislative principles in today’s lead.",
+    "url": "https://bluedot.org/courses/ai-governance"
+   },
+   {
+    "title": "Semiconductor Fabrication 101",
+    "details": [
+     "Purdue University with Intel and UT Austin",
+     "Online, self-paced, 11–15 hours",
+     "Free — successful participants earn a joint certificate from Purdue, Intel and UT Austin"
+    ],
+    "description": "How chips are made, with hands-on practice in a virtual cleanroom. Useful context for the transatlantic fight over controls on chipmaking equipment.",
+    "url": "https://engineering.purdue.edu/online/semiconductors/semiconductor-fabrication-101"
+   },
+   {
+    "title": "Network security",
+    "details": [
+     "The Open University (OpenLearn)",
+     "Online, self-paced, 25 hours, advanced level",
+     "Free — free statement of participation on completion (free sign-up)"
+    ],
+    "description": "Threats, cryptography, integrity, authentication and digital certificates, and access control. Grounding for today’s credential-theft stories, from React2Keys to the Docker Sandboxes flaw.",
+    "url": "https://www.open.edu/openlearn/digital-computing/network-security/content-section-0"
+   }
+  ]
+ }
+}

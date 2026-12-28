@@ -1,0 +1,147 @@
+{
+ "schema": "tkg-news-issue/1",
+ "date": "2026-12-05",
+ "edition": "Daily Edition",
+ "editor_note": "Three threads today: DeepSeek draws red lines around its own open weights, DoorDash says attackers brought AI to a customer-data breach, and fake agent tools on GitHub planted a crypto stealer before the first tool call.",
+ "featured": {
+  "label": "Breaking",
+  "headline": "DeepSeek sets red lines for releasing its most capable models as open weights",
+  "source": "Reuters",
+  "published": "3 December 2026",
+  "body": [
+   "DeepSeek has published a document setting out three levels of risk, with safety requirements that tighten as its models grow more capable, Reuters reports. A model that matches or surpasses the world’s leading systems in any of four red-line areas (cyberattacks, chemical and biological threats, harmful manipulation and AI escaping human control) may not be released for public download unless its assessment ends with an internally documented margin of safety. Models meant for download will be tested without the extra filters DeepSeek runs on its own online services, and the company framed the choice this way: “The question is rarely whether to release, but through which channel and on what terms.”"
+  ],
+  "url": "https://www.933thedrive.com/2026/12/03/chinas-deepseek-sets-limits-on-open-source-models-as-global-ai-safety-fears-mount/"
+ },
+ "brief": [
+  {
+   "category": "Incidents",
+   "headline": "DoorDash says attackers used AI tools to reach customer contact details",
+   "source": "CNN via ABC7 News",
+   "published": "4 December 2026",
+   "body": [
+    "DoorDash disclosed on Thursday that apparent hackers used AI tools to access home addresses and contact details of users in the US, Canada, Australia and New Zealand; it found the breach in November. The company said no passwords or payment details were accessed and that “the vast majority of information impacted was contact information,” but did not say how many people were affected. It has found no evidence of who was behind the attack or why, and is working with law enforcement and an outside cybersecurity firm."
+   ],
+   "url": "https://abc7news.com/story/doordash-says-customer-information-exposed-ai-assisted-data-breach/20117914/"
+  },
+  {
+   "category": "Policy & Regulation",
+   "headline": "White House AI task force gives frontier labs until 31 December to set up safety teams and outside audits",
+   "source": "AI Affairs, citing Semafor",
+   "published": "4 December 2026",
+   "body": [
+    "The six signatories of the White House’s voluntary AI accord (SpaceX, Google, Meta, Nvidia, OpenAI and Anthropic) agreed at a 3 December meeting to create internal safety teams and engage outside auditors by 31 December. Independent compliance-review committees and standards for internal controls are due by the end of January. The task force now works through the Frontier Model Forum rather than with each company separately, and the accord remains voluntary with no clear penalty for missing a deadline."
+   ],
+   "url": "https://www.aiaffairs.com/government/white-house-ai-task-force-safety-teams-auditors-december-deadline/"
+  },
+  {
+   "category": "Chips & Infrastructure",
+   "headline": "TSMC adds $100 billion to its Arizona campus, taking its US commitment to $265 billion",
+   "source": "TechCrunch",
+   "published": "4 December 2026",
+   "body": [
+    "TSMC announced the additional $100 billion at the groundbreaking for the fifth wafer factory on its Arizona campus. The company’s US commitment, which began at $12 billion in 2020, now stands at $265 billion. Tim Cook, Lisa Su, Hock Tan and Cristiano Amon spoke at the event; TechCrunch, citing CNBC, notes that Jensen Huang did not attend."
+   ],
+   "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
+  },
+  {
+   "category": "AI Security",
+   "headline": "Fake MCP servers on GitHub installed a crypto stealer before the agent made its first tool call",
+   "source": "The Hacker News",
+   "published": "3 December 2026",
+   "body": [
+    "Apiiro found a campaign it calls MIOU that published malicious MCP servers posing as tools for the Lighter and Aster crypto exchanges, aimed at Claude, Cursor and Cline users. On Windows they installed the Beretta stealer and a clipboard hijacker that swaps copied wallet addresses for one of 23 attacker addresses; about $49,900 reached attacker-linked addresses at 16 November prices, a measure of money received rather than confirmed victim losses. One MIOU repository ranked first in 18 of 54 GitHub searches; of 36 repositories live when Apiiro reported, GitHub had removed 17 by publication."
+   ],
+   "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html"
+  },
+  {
+   "category": "Research",
+   "headline": "DeepMind posts AI-produced proofs of two Cohen–Lenstra predictions in number theory",
+   "source": "Google DeepMind (GitHub); Radar Digital",
+   "published": "3 December 2026",
+   "body": [
+    "DeepMind’s Superhuman Reasoning team, working with its Cogentic team, says an AI harness running an internal version of Gemini 4 and steered by mathematician Carlo Pagano produced two papers on the Cohen–Lenstra heuristics, posted on 2 December. One proves that the average size of the 5-torsion subgroup in class groups of imaginary quadratic fields equals 2, as the heuristics predict; the other bounds the second moment of 3-torsion in class groups of quadratic fields. The team says Lean 4 formalisations of both main theorems use no custom axioms, though the code is still to be posted, and Radar Digital notes the papers have not yet been peer reviewed."
+   ],
+   "url": "https://github.com/google-deepmind/superhuman/blob/main/cohen_lenstra/README.md"
+  },
+  {
+   "category": "Chips & Infrastructure",
+   "headline": "TrendForce cuts its 2027 AI server growth forecast to nearly 30%, citing export controls and the midterms",
+   "source": "TrendForce via GlobeNewswire",
+   "published": "4 December 2026",
+   "body": [
+    "TrendForce lowered its forecast for 2027 AI server shipment growth from 36% to nearly 30%, with growth slowing to about 10% in 2028. It expects custom ASIC shipments at the four largest North American cloud providers to rise 85% year on year, and by more than 66% at China’s four largest. Combined 2027 capital spending for the top nine cloud providers is revised down to about $1.46 trillion."
+   ],
+   "url": "https://www.globenewswire.com/news-release/2026/12/04/3415504/0/en/tighter-us-chip-export-controls-and-midterm-election-outcomes-introduce-uncertainties-in-data-center-construction-weighing-on-ai-supply-chain-growth-says-trendforce.html"
+  },
+  {
+   "category": "Models & Releases",
+   "headline": "Mistral introduces Crashtral, an open-weights physics model for car crash simulation",
+   "source": "SiliconANGLE",
+   "published": "3 December 2026",
+   "body": [
+    "Crashtral is trained on petabyte-scale simulation data and is meant to generalise across vehicle designs, materials and geometries. Mistral intends to release it as open weights so carmakers can run it on their own infrastructure and fine-tune it on their own data, and calls it the first of a family of models. The article gives no parameter count, pricing or release date."
+   ],
+   "url": "https://siliconangle.com/2026/12/03/mistral-introduces-crashtral-to-bring-physics-ai-simulations-to-automotive-engineering/"
+  }
+ ],
+ "movers": {
+  "intro": "Blended 3:1 price per 1M tokens, from our own ingest of OpenRouter published pricing. The window is 4 to 5 December: legs logged since our last published read on 4 December. Sixteen models moved across 26 new legs. Two cleared every filter.",
+  "columns": [
+   "Model",
+   "Metric",
+   "Change"
+  ],
+  "rows": [
+   {
+    "model": "Tencent: Hy4",
+    "metric": "$0.63 → $1.25 blended",
+    "change": "+100%"
+   },
+   {
+    "model": "Amazon: Nova 2 Lite",
+    "metric": "$0.85 → $0.94 blended",
+    "change": "+10%"
+   }
+  ],
+  "link": {
+   "text": "See the full leaderboard",
+   "url": "https://theknowngood.com/leaderboard"
+  }
+ },
+ "skill_up": {
+  "intro": "Three courses tied to today’s stories, each checked this morning. We open every enrolment page and read the pricing and certificate terms before labelling it; anything whose terms we cannot read, we drop. Not endorsements. We accept no payment for placement or coverage, and use no affiliate links.",
+  "items": [
+   {
+    "title": "Secure Your AI Agents: Model Context Protocol (MCP) Security",
+    "details": [
+     "freeCodeCamp.org",
+     "Online, about 2 hours of video",
+     "Free — the full course is free to watch; it offers no certificate"
+    ],
+    "description": "Why agents wired to tools through MCP are open to prompt-driven attacks, and how command injection, privilege escalation and token leakage happen in practice. Background for today’s fake MCP server story.",
+    "url": "https://www.freecodecamp.org/news/secure-your-ai-agents-free-model-context-protocol-mcp-security-course"
+   },
+   {
+    "title": "Frontier AI Governance",
+    "details": [
+     "BlueDot Impact",
+     "Online cohorts, about 40 hours (6-day intensive or 6 weeks part-time), application required",
+     "Free — the course lists its price as free; it offers no certificate"
+    ],
+    "description": "How frontier AI is governed and who shapes it, from lab safety frameworks to government oversight. The next intensive’s application deadline is 6 December; the following cohorts close on 27 December.",
+    "url": "https://bluedot.org/courses/governance"
+   },
+   {
+    "title": "CS50’s Introduction to Artificial Intelligence with Python",
+    "details": [
+     "Harvard University",
+     "Online, seven weeks, self-paced, Python projects",
+     "Free — including the CS50 certificate; edX separately sells an optional verified certificate"
+    ],
+    "description": "Search, optimisation, machine learning and neural networks, ending with a week on language and large language models. A hands-on foundation for the models behind every story above.",
+    "url": "https://cs50.harvard.edu/ai"
+   }
+  ]
+ }
+}

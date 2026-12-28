@@ -1,0 +1,168 @@
+{
+ "schema": "tkg-news-issue/1",
+ "date": "2026-10-22",
+ "edition": "Daily Edition",
+ "editor_note": "Three threads today: the AI gateway in your stack shipped a credential stealer, attackers of every grade are now running agent frameworks as standard kit, and the same models are finding the bugs faster than the patch notes can name versions.",
+ "featured": {
+  "label": "Breaking",
+  "headline": "A trojanised LiteLLM 1.107.0 was live on PyPI and Docker Hub for hours, built with stolen GitHub tokens",
+  "source": "LiteLLM security incident report",
+  "published": "21 October 2026",
+  "body": [
+   "LiteLLM says malicious 1.107.0 wheels were live on PyPI from 11:39:51 to 13:23 UTC on 21 October, and that four Docker Hub tags, including latest, pointed at a compromised image until 14:20 UTC. The artifacts were built from an attacker-controlled repository using stolen GitHub CLI OAuth tokens acting through three engineers’ accounts, and they drop cook.pth and sitecustomize.py so the payload runs every time Python starts. Wiz says the stealer harvests across 16 modules, including AI service keys, and that stolen AWS credentials were in use about 4.5 hours after exfiltration. LiteLLM’s advice is to pin to 1.106.2 and rotate every key the affected hosts could reach."
+  ],
+  "url": "https://docs.litellm.ai/blog/security-incident-oct-21-2026",
+  "related": {
+   "text": "Hugging Face Wasn’t the Target. It Was in the Way.",
+   "url": "https://blog.theknowngood.com/huggingface-breach-dataset-pipeline"
+  }
+ },
+ "brief": [
+  {
+   "category": "AI Security",
+   "headline": "Microsoft ties the ConnectWise Cloud Backup compromise to Storm-0940 and an open-source agentic pentest framework",
+   "source": "Microsoft Security Blog",
+   "published": "21 October 2026",
+   "body": [
+    "Microsoft attributes the ConnectWise Cloud Backup supply-chain compromise to Storm-0940, which it describes as a China-state aligned actor active since 2021, using ARTEX, an open-source multi-agent LLM penetration-testing framework. A password spray from 10 to 14 October hit 327 accounts at eight organisations with more than 151,000 failed logons, peaking at 2,900 a minute on 11 October, and Microsoft observed no successful authentication from it. The actor then used ConnectWise application credentials to attempt sign-ins to more than 2,250 tenants and modified application credentials to establish persistence. Microsoft says the activity did not result from a compromise of, or a vulnerability in, its own systems, products or services."
+   ],
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/"
+  },
+  {
+   "category": "AI Security",
+   "headline": "Wiz discloses two PHP use-after-free flaws reaching CVSS 9.2, found with AI models and patched on 21 October",
+   "source": "Wiz",
+   "published": "21 October 2026",
+   "body": [
+    "Wiz disclosed CVE-2026-109618, an upload-progress unserializer use-after-free, and CVE-2026-109619, a fatal-error backtrace use-after-free, with severity reaching CVSS 9.2 and affected versions going back to PHP 5.4. It says it found and validated them with its Atlas tool using Gemini 4 Argon and GPT-5.6 Sol, and demonstrated pre-authentication RCE on WordPress, Drupal and Joomla with the first flaw. OpenAI says Calif identified one of the flaws using GPT-5.6 Sol, that Wiz independently found both, and that it has committed $1 billion in subsidised Daybreak access for defenders. Neither page lists fixed version numbers; PHP released the patch on 21 October."
+   ],
+   "url": "https://www.wiz.io/blog/php2shell-php-rce"
+  },
+  {
+   "category": "Research",
+   "headline": "Microsoft Research says human-directed AI agents helped prove the 31-year-old KLS conjecture",
+   "source": "Microsoft Research Blog",
+   "published": "21 October 2026",
+   "body": [
+    "Xinzhi Zhang of Microsoft Research and co-author Zhao Song have proved the 1995 Kannan–Lovász–Simonovits conjecture in the preprint “An O(1) Bound for the KLS Constant” (arXiv 2610.01447). AI agents explored more than 100 candidate approaches while the researchers eliminated unpromising directions, assembled the final argument and verified it; repeated unguided attempts with several leading models on a similar token budget fell short. Two further independent proofs, arXiv 2610.05474 and 2610.07728, have since appeared. The authors say they have verified a streamlined argument in Lean and will release it after final review, and none of the papers is yet peer-reviewed."
+   ],
+   "url": "https://www.microsoft.com/en-us/research/blog/solving-a-31-year-old-grand-challenge-in-mathematics-the-kls-conjecture/"
+  },
+  {
+   "category": "Incidents",
+   "headline": "Exposed servers show ransomware affiliates ran 133 OpenCode agent sessions through OpenRouter",
+   "source": "SOCRadar",
+   "published": "20 October 2026",
+   "body": [
+    "SOCRadar found seven exposed servers tied to affiliates of the INC Ransomware and The Gentlemen operations, holding 8,257 messages across 133 OpenCode sessions routed through OpenRouter, using models including anthropic/claude-opus-4.6 and moonshotai/kimi-k3. The records include 46 INC encryptor builds prepared for six victims and name 62 organisations, 36 of them in the United States. SOCRadar puts the operators’ recorded AI spend above $23,000; its key takeaways give $23,920. Exploitation claims in the logs, including FortiClient EMS CVE-2026-35616, are the operators’ own and are reported rather than independently confirmed."
+   ],
+   "url": "https://socradar.io/blog/inc-gentlemen-ransomware-ai-infrastructure/"
+  },
+  {
+   "category": "Models & Releases",
+   "headline": "Anthropic opens a waitlisted research preview of Claude Duet, a background agent app built on Claude Opus 5.5",
+   "source": "Anthropic",
+   "published": "21 October 2026",
+   "body": [
+    "Claude Duet is a standalone app on iOS, Android and claude.ai that checks connected accounts every few hours and works in the background on a virtual machine with its own browser. Access is by waitlist, starting with US Pro and Max subscribers, and it can draw on more than 6,000 connectors and plugins. It waits for the user’s approval before sending messages, making payments, signing or deleting, and trading securities or moving money between accounts are off-limits even with approval. Anthropic describes it as an early version that may misjudge urgency."
+   ],
+   "url": "https://claude.com/resources/articles/claude-duet"
+  },
+  {
+   "category": "Chips & Infrastructure",
+   "headline": "Humain expands its Nvidia deployment to up to 84MW, about 27,000 GPUs, in two phases",
+   "source": "The National",
+   "published": "22 October 2026",
+   "body": [
+    "Saudi Arabia’s Humain, owned by the Public Investment Fund, widened its Nvidia partnership at GTC Berlin to up to 84 megawatts and about 27,000 GPUs. Phase one is 14MW of Blackwell HGX B300 systems, equivalent to 6,000 GPUs, deploying from the fourth quarter; phase two is 70MW of Vera Rubin, about 21,000 GPUs, planned from mid-2027, with 50MW for an unnamed US client and 20MW for Humain Cloud. It builds on a May 2025 agreement for up to 500MW over five years. Humain targets about 3GW of data-centre capacity by 2030 and more than 6GW by 2034."
+   ],
+   "url": "https://www.thenationalnews.com/future/technology/2026/10/22/saudi-arabias-humain-expands-nvidia-deal-with-84mw-ai-computing-plan/"
+  },
+  {
+   "category": "Policy & Regulation",
+   "headline": "Trump says data-centre developers should pay communities a “dividend” as a poll finds 72% opposition",
+   "source": "Al Jazeera",
+   "published": "21 October 2026",
+   "body": [
+    "In a Truth Social post on 21 October, President Trump said data-centre companies should pay the community, and/or individuals within it, a “dividend”, adding “MAKE DEALS, and get them built!!!”. The post comes ahead of the 3 November midterms, as several Republican Senate candidates call for tighter oversight of data centres. An ABC News/Washington Post/Ipsos poll released the same day found 72% of respondents opposed building new data centres in their communities. It is a statement of position, not an order or a rule."
+   ],
+   "url": "https://aljazeera.com/news/2026/10/21/trump-says-ai-data-centres-should-pay-dividends-in-pre-midterm-shift"
+  },
+  {
+   "category": "Models & Releases",
+   "headline": "Recursive releases Flint, an Apache 2.0 coding model with about 2.5B active parameters aimed at laptops",
+   "source": "Recursive model card on Hugging Face",
+   "published": "released 21 October 2026",
+   "body": [
+    "Flint is Recursive’s first model, a mixture-of-experts with 39.8 billion total parameters and about 2.5 billion active per token, released under Apache 2.0. The model card gives a 262,144-token context, while the launch blog says up to 512k with 256k recommended, and Recursive says it runs at more than 125 tokens a second on an M4 Pro MacBook Pro at short contexts. Its self-reported scores are 74.2% on SWE-bench Verified and 54.9% on Terminal-Bench 2.1, with no independent reproduction yet. Recursive’s blog carries no date; press coverage dates the release to 21 October."
+   ],
+   "url": "https://huggingface.co/RecursiveSI/flint"
+  }
+ ],
+ "movers": {
+  "intro": "Blended 3:1 price per 1M tokens, from our own ingest of OpenRouter published pricing. The window is 21 to 22 October: yesterday’s run read the feed at 07:41 Pacific, so legs logged later on 21 October were never reported. Twenty-three models moved across 104 logged legs, out of 360 in the whole feed. None cleared every filter today, so the table prints no rows.",
+  "columns": [
+   "Model",
+   "Metric",
+   "Change"
+  ],
+  "rows": [
+   {
+    "model": "No model cleared the filters today",
+    "metric": "all 23 withheld",
+    "change": "—"
+   }
+  ],
+  "link": {
+   "text": "See the full leaderboard",
+   "url": "https://theknowngood.com/leaderboard"
+  }
+ },
+ "skill_up": {
+  "intro": "Four courses tied to today’s stories, each checked this morning. We open every enrolment page and read the pricing and certificate terms before labelling it; anything whose terms we cannot read, we drop. Not endorsements. We accept no payment for placement or coverage, and use no affiliate links.",
+  "items": [
+   {
+    "title": "OWASP Top 10 risks for open source software",
+    "details": [
+     "Snyk Learn",
+     "Online, self-paced learning path",
+     "10 lessons, about 2.5 hours estimated",
+     "Free — the course data marks it free to access and awards a Snyk Learn Certificate, and the plan page lists quizzes and certificates in the Free plan"
+    ],
+    "description": "Lessons include compromise of a legitimate package, name confusion attacks and unapproved change, which is the category the LiteLLM incident falls into: a real package, a real publisher account, a malicious release. One caveat we would rather print: the Free label rests on the course’s structured data and the provider’s plan page together, because the course page itself does not spell out the certificate terms in prose.",
+    "url": "https://learn.snyk.io/learning-paths/owasp-top-10-open-source-software-risks/"
+   },
+   {
+    "title": "Web Security Academy",
+    "details": [
+     "PortSwigger",
+     "Online, self-paced, interactive labs",
+     "Free audit (certificate paid) — the academy is described as a free online training centre, while the Burp Suite Certified Practitioner exam requires a purchased exam credit and an active Burp Suite Professional subscription"
+    ],
+    "description": "Hands-on labs across the web vulnerability classes that turn a server-side flaw into a working exploit against a CMS-style application, the shape of today’s PHP2Shell disclosure on WordPress, Drupal and Joomla. It teaches web-application attack surface rather than PHP memory internals, so it frames the disclosure rather than reproducing it.",
+    "url": "https://portswigger.net/web-security"
+   },
+   {
+    "title": "Model Context Protocol (MCP) Course",
+    "details": [
+     "Hugging Face",
+     "Online, self-paced, about 3–4 hours a week",
+     "Assumes basic LLM concepts and Python or TypeScript",
+     "Free — the course calls itself free and its certification page states “The certification process is completely free”"
+    ],
+    "description": "MCP fundamentals and architecture, then building and deploying an end-to-end MCP application: the plumbing that lets agents such as Claude Duet reach thousands of connectors, and the trust boundary every one of those connectors adds. Two free certificates are offered, one for the fundamentals unit and one for completion; the page mentions a certificate deadline without giving the date.",
+    "url": "https://huggingface.co/learn/mcp-course/unit0/introduction"
+   },
+   {
+    "title": "18.S997 High-Dimensional Statistics",
+    "details": [
+     "MIT OpenCourseWare",
+     "Graduate level, lecture notes and problem sets",
+     "Free — openly licensed under CC BY-NC-SA 4.0 and downloadable; no certificate is offered"
+    ],
+    "description": "Opens with sub-Gaussian random variables and concentration before moving to regression, matrix estimation and minimax lower bounds, which is the probabilistic toolkit behind the KLS result. It does not cover convex geometry or KLS itself, and it assumes real analysis, linear algebra and probability, so it is the serious entry point rather than a gentle one.",
+    "url": "https://ocw.mit.edu/courses/18-s997-high-dimensional-statistics-spring-2015/"
+   }
+  ]
+ }
+}

@@ -1,0 +1,163 @@
+{
+ "schema": "tkg-news-issue/1",
+ "date": "2026-12-11",
+ "edition": "Daily Edition",
+ "editor_note": "Three threads today: AI models find holes in a Python library its maintainer will not patch, Nvidia offers to own the hardware it ships so chips stop going astray, and a UK court rules model weights are not copies.",
+ "archive_edit": "the name of a third-party benchmark publisher was removed.",
+ "featured": {
+  "label": "Breaking",
+  "headline": "Trail of Bits and OpenAI disclose unpatched critical flaws in orjson, found with OpenAI models",
+  "source": "Trail of Bits",
+  "published": "10 December 2026",
+  "body": [
+   "Trail of Bits and OpenAI have disclosed five vulnerabilities in orjson, a Python JSON library downloaded about eight million times a day, that can allow arbitrary code execution when serialising untrusted data. The teams say they found them with GPT-5.6, GPT-6 and GPT-6 Cyber, and that the maintainer never acknowledged or fixed reports first sent on 6 August. The latest release, 3.13.0, and releases back to at least 3.10.6 are affected, under CVE-2026-111182, -111186, -111189, -120505 and -120506. Trail of Bits advises moving to the standard json module or pydantic_core, or to its temporary fork meteorjson, maintained through 31 May 2027."
+  ],
+  "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/"
+ },
+ "brief": [
+  {
+   "category": "Chips & Infrastructure",
+   "headline": "Nvidia will keep ownership of the AI systems it supplies to cloud providers, Huang tells lawmakers",
+   "source": "TechCrunch",
+   "published": "10 December 2026",
+   "body": [
+    "In an opening statement for a closed-door congressional briefing, Nvidia chief executive Jensen Huang said the company will sell complete systems rather than parts to cloud providers and keep ownership of them throughout their use. Providers must disclose all end users and obtain Commerce Department licences where required, Nvidia will physically inspect the systems, and non-US neocloud customers must run its Fleet Intelligence GPU-monitoring software. Huang said the measures would have helped prevent potential diversion through Megaspeed, the Singapore neocloud the US suspects of sending chips to China, and acknowledged poor judgment about the security of his own devices. Sen. Mark Warner said he wants Huang back to testify in January."
+   ],
+   "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
+  },
+  {
+   "category": "Policy & Regulation",
+   "headline": "UK Court of Appeal rules imported model weights are not infringing copies, dismissing Getty’s claim against Stability AI",
+   "source": "Pinsent Masons Out-Law",
+   "published": "10 December 2026",
+   "body": [
+    "The Court of Appeal of England and Wales rejected Getty Images’ secondary copyright infringement claim over Stable Diffusion, in a leading judgment by Lord Justice Arnold. Disagreeing with the High Court, it held that an “article” under sections 22 and 23 of the Copyright, Designs and Patents Act 1988 means a tangible object, so model weights downloaded into the UK cannot be infringing copies. It added that an article is an infringing copy only if it contains a copy of the whole or a substantial part of a work; Getty had accepted that Stable Diffusion does not store its training data. Getty said it was disappointed and is continuing its US litigation."
+   ],
+   "url": "https://www.pinsentmasons.com/out-law/news/getty-loses-appeal-over-ai-copyright-claims"
+  },
+  {
+   "category": "AI Security",
+   "headline": "GitLab has served hidden instructions to AI coding agents on work-item pages since July",
+   "source": "The Hacker News",
+   "published": "11 December 2026",
+   "body": [
+    "Since the 19.2 release cycle in July, GitLab issue and task pages have carried hidden markup telling AI agents to read README, CONTRIBUTING.md and AGENTS.md, and listing the glab CLI as “required tooling” with a link to a README that can change at any time. Researcher Mubelotix disclosed it on 10 December after testing Community Edition 19.2.9, reporting that the block appears whether GitLab Duo is on or off and that no setting removes it. GitLab says the block is deliberate; the same day it merged MR !280416, which recasts the text as “Available tools”, but no released version includes the change yet. Administrators can check a page by searching its source for data-testid=\"ai-context\"."
+   ],
+   "url": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html"
+  },
+  {
+   "category": "Policy & Regulation",
+   "headline": "UK competition regulator investigates Meta for blocking rival AI agents on WhatsApp",
+   "source": "Competition and Markets Authority",
+   "published": "9 December 2026",
+   "body": [
+    "The CMA has opened a Competition Act 1998 investigation into whether Meta abused a dominant position by blocking third-party AI agents from WhatsApp, including withdrawing access some already had, while placing its own agent, Muse, prominently in the app. Muse launched in the UK on 23 November. The CMA says it is minded to impose interim measures restoring the previous terms so rival agents can operate during the investigation, once it has considered Meta’s representations and third-party evidence. The European Commission is investigating similar concerns and has already imposed its own interim measures."
+   ],
+   "url": "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp"
+  },
+  {
+   "category": "Policy & Regulation",
+   "headline": "Virginia governor seeks emergency power to restrict compute for dangerous AI models",
+   "source": "Office of the Governor of Virginia",
+   "published": "10 December 2026",
+   "body": [
+    "Gov. Spanberger proposed an AI package for the 2027 General Assembly session that would let the governor restrict computing power to dangerous AI models during a declared state of emergency, with fines of $1 million a day for companies that do not comply. Frontier developers would have to maintain reasonable safety controls, and new criminal penalties would apply to people who strip safeguards from open-weight models to commit crimes. Creating AI child sexual abuse material would become a crime, with platforms strictly liable and the Attorney General able to seek up to $1,000,000 per penalty. The release gives no bill numbers."
+   ],
+   "url": "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131019-en.html"
+  },
+  {
+   "category": "AI Security",
+   "headline": "CISA adds a Linux kernel flaw targeted in an LLM-assisted campaign to its exploited list",
+   "source": "SecurityWeek",
+   "published": "10 December 2026",
+   "body": [
+    "CISA added CVE-2026-52910 (CVSS 7.8), a race condition in the Linux kernel’s BPF reuseport mechanism that can cause a use-after-free, to its Known Exploited Vulnerabilities catalog and told federal agencies to patch within three days under BOD 26-04. A local attacker could use it to cause denial of service, escalate privileges or possibly run code as root; it was disclosed in June and is fixed in the stable kernel trees. The NVD entry cites a 7 December CrowdStrike report of October attempts to exploit it on Ubuntu 24.04 systems in an LLM-assisted campaign against Apereo CAS deployments, attempts CrowdStrike said likely failed."
+   ],
+   "url": "https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev/"
+  },
+  {
+   "category": "Models & Releases",
+   "headline": "Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1",
+   "source": "Google",
+   "published": "10 December 2026",
+   "body": [
+    "Gemini Transcribe 1 handles batch audio of up to eight hours in 93 languages, and Gemini Transcribe Live 1 handles real-time streaming in 88 languages; they succeed the Gemini 3.5 Transcribe models. Both accept up to 1,000 custom terms per request, and Transcribe 1 separates up to eight speakers on recordings under 15 minutes. Google cites third-party word error rates of 2.2% for Transcribe 1 (non-streaming) and 2.6% for Live 1 (streaming, ranked third), and says Transcribe 1 is about 30% faster than its predecessor on pre-recorded audio. Both are available now in the Gemini API and AI Studio; the announcement gives no pricing."
+   ],
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+  },
+  {
+   "category": "Research",
+   "headline": "Google DeepMind releases more than 150 million kinase predictions with AlphaFold Kinome",
+   "source": "Google DeepMind",
+   "published": "10 December 2026",
+   "body": [
+    "AlphaFold Kinome, built on AlphaFold 3, predicts which kinases add phosphate tags to which protein sites; DeepMind has put more than 150 million predictions across humans and five model organisms into the AlphaFold Database with EMBL-EBI. Tested on unseen human sites against all 372 active human serine/threonine kinases, it typically ranks a known kinase in the top 12, against the top 33 for wet-lab peptide screens. Trained only on human and mouse data, it placed the true kinase at a median rank of 4 among 109 fission-yeast kinases. The predictions are free for non-commercial research, and the paper is a preprint."
+   ],
+   "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+  }
+ ],
+ "movers": {
+  "intro": "Blended 3:1 price per 1M tokens, from our own ingest of OpenRouter published pricing. The window is 10 to 11 December: legs logged since our last published read on 10 December. Sixteen models moved across 31 new legs. None cleared every filter today, so the table prints no rows.",
+  "columns": [
+   "Model",
+   "Metric",
+   "Change"
+  ],
+  "rows": [
+   {
+    "model": "No model cleared the filters today",
+    "metric": "all 16 withheld",
+    "change": "—"
+   }
+  ],
+  "link": {
+   "text": "See the full leaderboard",
+   "url": "https://theknowngood.com/leaderboard"
+  }
+ },
+ "skill_up": {
+  "intro": "Four courses tied to today’s stories, each checked this morning. We open every enrolment page and read the pricing and certificate terms before labelling it; anything whose terms we cannot read, we drop. Not endorsements. We accept no payment for placement or coverage, and use no affiliate links.",
+  "items": [
+   {
+    "title": "Automating Supply Chain Security: SBOMs and Signatures (LFEL1007)",
+    "details": [
+     "Linux Foundation",
+     "Online, self-paced, 60 to 90 minutes, 30 days of access",
+     "Free — $0, digital badge included; no certificate"
+    ],
+    "description": "Software provenance, dependency tracking, SBOMs and signing with cosign and SLSA workflows. A start on knowing whether orjson sits somewhere in your dependency tree.",
+    "url": "https://training.linuxfoundation.org/express-learning/automating-supply-chain-security-sboms-and-signatures-lfel1007/"
+   },
+   {
+    "title": "Intro to Prompt Hacking",
+    "details": [
+     "Learn Prompting",
+     "Online, self-paced, about 1 hour, 11 lessons",
+     "Free audit (certificate paid) — lessons free with an account; certificate requires Learn Prompting Plus, from $39 a month"
+    ],
+    "description": "Prompt injection, jailbreaking and prompt leaking, with a module on defences. Background for instructions planted where coding agents will read them, as in the GitLab story.",
+    "url": "https://learnprompting.org/courses/intro-to-prompt-hacking"
+   },
+   {
+    "title": "The Laws of Digital Data, Content and Artificial Intelligence",
+    "details": [
+     "The University of Law on FutureLearn",
+     "3 weeks, about 1 hour a week",
+     "Free audit (certificate paid) — free limited access for 3 weeks; certificate with a $54 upgrade"
+    ],
+    "description": "GDPR, digital copyright and platform liability, and the law of AI, one week each. Context for the Getty v Stability AI ruling.",
+    "url": "https://www.futurelearn.com/courses/the-laws-of-digital-data-content-and-artificial-intelligence"
+   },
+   {
+    "title": "Understanding legal regulation and compliance",
+    "details": [
+     "The Open University, OpenLearn Create",
+     "Online, self-paced, about 3 hours",
+     "Free — badge and course certificate on passing the quiz, statement of participation free"
+    ],
+    "description": "Legal and compliance steps for organisations using generative AI, and the regulatory frameworks that apply to GenAI providers. Relevant to Virginia’s package and the CMA’s WhatsApp case.",
+    "url": "https://www.open.edu/openlearncreate/course/view.php?id=15373"
+   }
+  ]
+ }
+}

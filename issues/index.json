@@ -2,6 +2,374 @@
   "schema": "tkg-news-index/1",
   "issues": [
     {
+      "date": "2026-08-23",
+      "sha256": "d41f59c9efe31745a3d326972def0d703bc195ac98cc666bb3fe26d79fb18ead"
+    },
+    {
+      "date": "2026-08-25",
+      "sha256": "fb9a4aab79aec737d504fd1034e45399981c0ce1c6d614e22735d66cabfa0b94"
+    },
+    {
+      "date": "2026-08-26",
+      "sha256": "64f27f00194e866e4af8993fbff9aece0136bb533898c1f5bc2521898b44bfb0"
+    },
+    {
+      "date": "2026-08-27",
+      "sha256": "750a16a74dc874169833f46c325b9a31945b311a2376beadab755f2cf8b115e7"
+    },
+    {
+      "date": "2026-08-28",
+      "sha256": "b26a4622730ccdcf322c234d9a766b9356724b8f7953ac5afd0e76e8fb13affb"
+    },
+    {
+      "date": "2026-08-29",
+      "sha256": "c02b704c9dbc351af4d2ab67f432de649643c0bad2da442f4960311442bbd605"
+    },
+    {
+      "date": "2026-08-30",
+      "sha256": "aa55f910e1c932d0f7558aa8094149bc7c1a8973940591d15ad8e60ba401c063"
+    },
+    {
+      "date": "2026-08-31",
+      "sha256": "fc25c90da6f726c76d7010820a96ade7502b1d35e5bd4c151925ae12f21a6823"
+    },
+    {
+      "date": "2026-09-01",
+      "sha256": "d11b9d32dd8245574e233b4ff5de4eb6cff1c2f9bea17ea1229ef9e0b2c567d5"
+    },
+    {
+      "date": "2026-09-02",
+      "sha256": "9418d65fa070b0192abdea6950fc45bbc7fb18964cf8af40a6d666245ce16199"
+    },
+    {
+      "date": "2026-09-03",
+      "sha256": "57fec98fbb20f1b54bf9ce331141edfde41eaf2e4c912653b3efe67fc392223e"
+    },
+    {
+      "date": "2026-09-04",
+      "sha256": "51de3218ae0a02defe93c3916860e12d4f537731ac2923b5bd6f39add39240c3"
+    },
+    {
+      "date": "2026-09-06",
+      "sha256": "5b010b4f37bcfd0a9109ead25e1b3ee5cdaa54afeaee740c32cf34090862ace2"
+    },
+    {
+      "date": "2026-09-09",
+      "sha256": "09d7fce86dc816af957a57d5ce5eb0cf773d59878c6895c9f4c997623e6ec1d1"
+    },
+    {
+      "date": "2026-09-10",
+      "sha256": "6791aee43418e85ef5e89828561f213a84a4ed51ae9e7e5d25de407fece72e4e"
+    },
+    {
+      "date": "2026-09-11",
+      "sha256": "89285d910d0f6f4661707e16b8cacfcb4142396df42b043202c27e300a306b2e"
+    },
+    {
+      "date": "2026-09-12",
+      "sha256": "ca9cf85c95bc7a33e92a37b9aaabfe3bde22d94b8630e90d6c9ad5a1cd81422f"
+    },
+    {
+      "date": "2026-09-13",
+      "sha256": "14774d592b5a2ca32b57b055b00114bec5aed3dc9ba69696753d7dd2ca7aed28"
+    },
+    {
+      "date": "2026-09-14",
+      "sha256": "5b48dcf315d36a2f2e6ed44e3e1f26757c7947be38400872caf32a119277864a"
+    },
+    {
+      "date": "2026-09-15",
+      "sha256": "03c8279fee9050699f1055e869e29ecf4dd447409fb06338ec5e76430be072ef"
+    },
+    {
+      "date": "2026-09-16",
+      "sha256": "b79d31febe79cca799fa3a98caa033967369cd98da0cc9c1af0a0a447235366e"
+    },
+    {
+      "date": "2026-09-17",
+      "sha256": "b21042e7a285df5a527c0397f35e52aa520d303b36b99467d46ca74b14418700"
+    },
+    {
+      "date": "2026-09-18",
+      "sha256": "de8b7e63511ffd8f0059e135c2508b8ff7c82caaaed00fb8963ac5b2a8171665"
+    },
+    {
+      "date": "2026-09-19",
+      "sha256": "9e11974b1bd381fbf37cbd40239fda5e70fa62a436fee6ad6112eb1cac6013ed"
+    },
+    {
+      "date": "2026-09-20",
+      "sha256": "141209b5e0414cc0971ec079f9428efc5899dd9ef799312e0294ac467254c11a"
+    },
+    {
+      "date": "2026-09-26",
+      "sha256": "b57d0a2f71e1dc7429ce5d92f9d7d644f2f9a10b147cca3b291da2e391af8967"
+    },
+    {
+      "date": "2026-09-27",
+      "sha256": "c7eb7983a76a492fa1d6a1121ae07a31b069805fd7021bccfd1573b3725114bc"
+    },
+    {
+      "date": "2026-09-28",
+      "sha256": "753d38192fc64a695fddf70349be775ff58debc37b3fd96f77eb03dac78ef2aa"
+    },
+    {
+      "date": "2026-09-29",
+      "sha256": "9a8fd59fe910af1fd814cc08f7a49601cbe599690d58dc0f99f2cdc070b8d35f"
+    },
+    {
+      "date": "2026-09-30",
+      "sha256": "54ec35c4d1c37695cbdd79f57f6f6615f02d2e165280f5c8dfda98c2261c91b5"
+    },
+    {
+      "date": "2026-10-01",
+      "sha256": "8bcf49ad6356cf885adcc4a183b225cea8fe84b4528cf1ba9537feca3f9b09ce"
+    },
+    {
+      "date": "2026-10-02",
+      "sha256": "6a26d8e35e74a295d1498c6baf7aace391351268b15afc0441243b6eb46856e4"
+    },
+    {
+      "date": "2026-10-03",
+      "sha256": "7e91524155573772683cdd5ecee7831f9934b10fed40b4c4d6c51b5cdab79614"
+    },
+    {
+      "date": "2026-10-04",
+      "sha256": "5d67b13ee3a68dd4547ab5a4e47b8be52a99def04d382606741bc1b419ca0adc"
+    },
+    {
+      "date": "2026-10-05",
+      "sha256": "a1cfaaeded48521be2bac904638cc6f6d95c33c7a463ba183352fc62aa221a79"
+    },
+    {
+      "date": "2026-10-06",
+      "sha256": "9a576d048691fd2e2d333210a6e8bd397cda4c0b333410be63d8054d7e148930"
+    },
+    {
+      "date": "2026-10-07",
+      "sha256": "3bb4d6df0bd9f7c5b6a68369dc3ad0530b61e00d1050f285874d5b063b3dc90b"
+    },
+    {
+      "date": "2026-10-08",
+      "sha256": "ec2ba2c2b91da1118b415c604f09c50a3bf24692e61fea9085d738922c483b93"
+    },
+    {
+      "date": "2026-10-09",
+      "sha256": "dd47f03bed42f4b76d5e4c5c622751935738719f94f50fcb66b2cc4bb7ee0a20"
+    },
+    {
+      "date": "2026-10-10",
+      "sha256": "bbfaa5a6658d3ad9cc0252ee6830565f937fa2bbdc076a09d5b3cd4dc8e60f52"
+    },
+    {
+      "date": "2026-10-11",
+      "sha256": "db2cc51df9c69256312373cefc13f8d77560d7b6b0c7ff467cd75414f0888954"
+    },
+    {
+      "date": "2026-10-12",
+      "sha256": "31adc331b0e0f1970016a244f04b93e91a37dc9de00df2b0769dea0435e2110c"
+    },
+    {
+      "date": "2026-10-14",
+      "sha256": "2085ddd4a1847437b38a204e629b7c1a86c5e9f39c60f5d6a6767eb1872c88af"
+    },
+    {
+      "date": "2026-10-16",
+      "sha256": "c64e6b814ca3f153d9e3c81aafab20f7b1e14e2f1b288c02d04d1c449dd97793"
+    },
+    {
+      "date": "2026-10-17",
+      "sha256": "0d5acd2f482e58a9453b73bbacf92888d8b1472c6ce4732edb47e155f0c873eb"
+    },
+    {
+      "date": "2026-10-19",
+      "sha256": "5e0a885ed56b57c08c18dac3c081c9158abcf8cb93f93b5579370e1024079bbe"
+    },
+    {
+      "date": "2026-10-20",
+      "sha256": "32f10527051339106a092dd421c93f4f0eb8a773122694d6ccfffd955bea4ef0"
+    },
+    {
+      "date": "2026-10-21",
+      "sha256": "92d7fe17d7eb9eb7a3b9e12f7a3a1d6f2bba1ebb0a00118489dde9583401ae86"
+    },
+    {
+      "date": "2026-10-22",
+      "sha256": "13714ff6627f38a17599aae7ccd579910a8c72daca1bad3262c0ec54636ce320"
+    },
+    {
+      "date": "2026-10-23",
+      "sha256": "36c5266e2bd043c6acc4e16dd07d2d93fa9717260eb912e608ea80cc486421d4"
+    },
+    {
+      "date": "2026-10-24",
+      "sha256": "de21b191b425961e6dee451de29ecd8b230f69a7fe209a6b0d82be562adeb962"
+    },
+    {
+      "date": "2026-10-29",
+      "sha256": "131df368db9613c23aeb3f08c92499d526871fc32bd0bcad49d8667e90ce6401"
+    },
+    {
+      "date": "2026-10-30",
+      "sha256": "7e544ab25a58a0e8558452b97bb9ce927a098a8248ecbc468609cb6bf4fbd904"
+    },
+    {
+      "date": "2026-10-31",
+      "sha256": "7bdc95c6cebd2a1da591874410a342d509167a48ae434466fc3cd67521600366"
+    },
+    {
+      "date": "2026-11-01",
+      "sha256": "7c7b85d507b22ed580da1d42fb4f8c5436cdbc9a4ff1438445c43ad1b89e98f5"
+    },
+    {
+      "date": "2026-11-02",
+      "sha256": "ebf186891f81937a897464365ac3a39c801d6d73acd5af92ac853596ac21207c"
+    },
+    {
+      "date": "2026-11-03",
+      "sha256": "cdddcb56885d2ce316651b7825426e8f81caa064a56a8609ebeaccc0966be914"
+    },
+    {
+      "date": "2026-11-04",
+      "sha256": "97f1856626b89d66973e9780ec8cdddff97ac86c4fa7d86eb8bb8c986259bf57"
+    },
+    {
+      "date": "2026-11-05",
+      "sha256": "4131014354989998b94d3e1a32189936470f3a08f5f763cfcae1629059419bf1"
+    },
+    {
+      "date": "2026-11-06",
+      "sha256": "9fe898edd13f9a6f802efaf100ec89c7b12c8b94c370726af25883f485239ba3"
+    },
+    {
+      "date": "2026-11-07",
+      "sha256": "7f75440bfd18c452ac33d9f2f9a35153fb4722f82bd4d4e2f376621c01b1cdf3"
+    },
+    {
+      "date": "2026-11-08",
+      "sha256": "aa44d0d9b9e47c8314d4128a4f584048c357f2bb3089d075afbfd20eda63cd9c"
+    },
+    {
+      "date": "2026-11-09",
+      "sha256": "31cd2cc35838e85cd800111cc90716475196f3f059d36df33708e1aeeae9308f"
+    },
+    {
+      "date": "2026-11-10",
+      "sha256": "bbfb9bea14d726f4355aa306ff347807c688e31c812698745367e6e4c0aa90d7"
+    },
+    {
+      "date": "2026-11-11",
+      "sha256": "761dd82269cb650f37ba4105bf81aeeeac6c004bc411737f6edb8a7d575d9eab"
+    },
+    {
+      "date": "2026-11-12",
+      "sha256": "b8f8eda4311eda6c558dcd01ebde0783cda6a1fca92e7c8000e6eb829854d093"
+    },
+    {
+      "date": "2026-11-14",
+      "sha256": "54b8ac44c8d34e7d4716ae19243b864399cc64e3228cf04e00976673d6664ed7"
+    },
+    {
+      "date": "2026-11-15",
+      "sha256": "9f393b30ab125ed3c03f643f5a63f58e69a8f3af9d29287423456c1cae5419c8"
+    },
+    {
+      "date": "2026-11-16",
+      "sha256": "896214dfe2afc019136ebcb23e440b6a1309c95ff254cd349591898447771f4c"
+    },
+    {
+      "date": "2026-11-17",
+      "sha256": "cfcfba93f8d7a718097c86be1a01c2ba4745d9d0081745ef3bc728451cb5a43e"
+    },
+    {
+      "date": "2026-11-18",
+      "sha256": "af5bf7ded639233f63e1837d62a5a48fa58216baa0c9800dd61b75961386ebad"
+    },
+    {
+      "date": "2026-11-19",
+      "sha256": "1587648b5ef11e46b9fcc02fe2c9ee73d9578c6ce3dd96b97967d755c73c0502"
+    },
+    {
+      "date": "2026-11-20",
+      "sha256": "0f5a82a7da677ec17712947344595a71b0d0116a10934ba6f908c5ba38d5a226"
+    },
+    {
+      "date": "2026-11-21",
+      "sha256": "23a9cfb507f1386990732b12d07612edf1bfd00e5648ebb3db519a3f9b5bbaec"
+    },
+    {
+      "date": "2026-11-22",
+      "sha256": "bd5e8a0602271e7304b8ca0e354682d9e1b9cc117582560cc94832f2c00c75b6"
+    },
+    {
+      "date": "2026-11-23",
+      "sha256": "f02f89abffd32658fc8f6bb27a38203d8fa60041e4a2c034fd710d843da8d070"
+    },
+    {
+      "date": "2026-11-24",
+      "sha256": "901b3dac7fd63ea93e91a1942839e4f7ecb00a9b0b1c45c420f6bc6a0b186841"
+    },
+    {
+      "date": "2026-11-26",
+      "sha256": "c480faecbe7157dd44b8b04a93d7154a920d72a99c2a5274bbbb5db50eb9c2a0"
+    },
+    {
+      "date": "2026-11-27",
+      "sha256": "e8f2bc369b2f0c0a11aa58770f19a5bf405082be8fa869f60b5c3cbddc53fe66"
+    },
+    {
+      "date": "2026-11-29",
+      "sha256": "dd2370ed8af36acfb52dfba9a144f3784cce3c3c81a4759862c501e138084515"
+    },
+    {
+      "date": "2026-11-30",
+      "sha256": "3dd1d59c9035441f48324a1e2b619814a55cd6cbba6785f0ee0dc71a98665c88"
+    },
+    {
+      "date": "2026-12-01",
+      "sha256": "dee92a67821f87bc4e7dffccb43e13ebd3a32d58676b5c0afcab2ac9229628be"
+    },
+    {
+      "date": "2026-12-02",
+      "sha256": "27c20a826bc1e98d8e45380233b3f44f4cad67e25d382395f5d7b082e3d650f9"
+    },
+    {
+      "date": "2026-12-03",
+      "sha256": "0fff164d8f61368b8cd5398c7645e22d3fd19d9a5b33d574da3cef52670581ed"
+    },
+    {
+      "date": "2026-12-04",
+      "sha256": "be048446ec3152107f155dc7bdf4c32b7765f07e5f6b6e91da500bce3504e395"
+    },
+    {
+      "date": "2026-12-05",
+      "sha256": "a08145a490132bdd94fbadbb459c350f138d4c9249d18c269a64eb32207c57ae"
+    },
+    {
+      "date": "2026-12-06",
+      "sha256": "de424f674dc896c3ba2572610ae006876732d2b6af76ebc5c6b066b8634c6ca4"
+    },
+    {
+      "date": "2026-12-07",
+      "sha256": "5e7a75c99fa931bf624ebee4634ee28a64a14aa7731b23753ebd7b996d3a47e3"
+    },
+    {
+      "date": "2026-12-08",
+      "sha256": "9587878ed47b0b4d412e7e0f3989566f905bffef985d14d8e1f30005a2cdc6b4"
+    },
+    {
+      "date": "2026-12-09",
+      "sha256": "9fd279b92fa29e48326d5d98fec46af988f11ba6ffe7212fe320fdad5e222663"
+    },
+    {
+      "date": "2026-12-10",
+      "sha256": "ee3d74bccdce1f789e4c9d5501a938ec515bbd4392289080d3578404041ed0e7"
+    },
+    {
+      "date": "2026-12-11",
+      "sha256": "e7880a4d18749e272cedda0e1aa18b2f46413f3ece4e8f93c49580e4efdb39b8"
+    },
+    {
       "date": "2026-12-12",
       "sha256": "7a0d2df8cf1d8ca3827a89be4d3af3eedbd279d55a463926b637039948f3802d"
     },

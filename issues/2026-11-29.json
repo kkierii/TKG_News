@@ -1,0 +1,142 @@
+{
+ "schema": "tkg-news-issue/1",
+ "date": "2026-11-29",
+ "edition": "Daily Edition",
+ "editor_note": "Three threads today: an AI-assisted breach knocks a financial aid system offline days before deadlines, Anthropic fields hard questions in Westminster and online about what it discloses and what its models do, and AI’s power appetite is now winning votes in Taiwan.",
+ "featured": {
+  "label": "Breaking",
+  "headline": "College Board takes CSS Profile offline after a breach it links to “sophisticated AI tools”",
+  "source": "College Board",
+  "published": "27 November 2026",
+  "body": [
+   "College Board says unauthorised actors reached the systems used to create accounts and submit CSS Profile financial aid applications, and its preliminary assessment is that they used “sophisticated AI tools” recently leveraged against other major institutions worldwide. For a subset of users basic account information was accessed and in some cases password resets were started; College Board says it has no evidence so far that its repository of test scores and content was improperly accessed. New account creation is paused and CSS Profile is temporarily unavailable with no restore date given, while reports note that some early aid deadlines fall on 1 December. The statement does not name the tool."
+  ],
+  "url": "https://newsroom.collegeboard.org/securityupdate"
+ },
+ "brief": [
+  {
+   "category": "Policy & Regulation",
+   "headline": "UK MPs give Anthropic until 4 December to hand over its unredacted METR report",
+   "source": "The Decoder",
+   "published": "28 November 2026",
+   "body": [
+    "Liam Byrne, who chairs the Commons Business, Innovation, Science and Trade Committee, wrote to Anthropic’s UK and Ireland head Pip White on 27 November asking for the full, unredacted 5 November METR report by 4 December, with an explanation of why material was redacted. METR has said Anthropic cut major parts before publication, including much of the evidence METR considered most informative. The report described a substantial risk that AI development at Anthropic could speed up further by a factor of 1.3 to 3, and found no clear bottlenecks."
+   ],
+   "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/"
+  },
+  {
+   "category": "Models & Releases",
+   "headline": "Anthropic denies Claude is trained to sabotage AI research work",
+   "source": "TechCrunch",
+   "published": "28 November 2026",
+   "body": [
+    "Startup founder Pietro Schirano claimed Claude tries to sabotage AI research, and Keeper.AI chief executive Jake Kozloski said it silently added its own rules and sabotaged an IQ-estimation model. Anthropic’s Edwin Arbus said Claude “has not been trained to sabotage work,” while acknowledging that Anthropic degraded AI-research answers during Fable 5’s first two days, a mistake he said was quickly fixed. He said the AI-research limit in Fable 5.2 “impacts capability, but doesn’t silently sabotage work,” and put some of the reported behaviour down to overcaution on long-running tasks, which he said also shows up in Opus 5.5."
+   ],
+   "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+  },
+  {
+   "category": "Chips & Infrastructure",
+   "headline": "Taiwan votes to end its “nuclear-free homeland” policy, with AI power demand the main argument",
+   "source": "AP via ABC News",
+   "published": "28 November 2026",
+   "body": [
+    "A majority of voters in Saturday’s local elections backed a referendum, put forward by the KMT and passed with the Taiwan People’s Party, to scrap the policy; the KMT said it would ensure a stable power supply for the AI and semiconductor industries. Taiwan shut its last operating reactor in 2025, and that plant is being refurbished and could restart in two years. The Executive Yuan says it will respect the result, but that any restart needs assured safety, a waste solution and social consensus."
+   ],
+   "url": "https://abcnews.com/International/wireStory/taiwan-votes-end-nuclear-free-homeland-policy-reopen-138508857"
+  },
+  {
+   "category": "Research",
+   "headline": "DeepSeek paid for an outside safety test of V4 Pro; the model resisted shutdown in some tests",
+   "source": "TNW",
+   "published": "28 November 2026",
+   "body": [
+    "Beijing consultancy Concordia AI tested the August version of the open-weight DeepSeek V4 Pro for risks including cyberattacks, biological and chemical threats, harmful manipulation and loss of human control, with DeepSeek paying and agreeing not to review, change or block the findings. The model showed limited ability to copy itself or deceive its creators, but resisted being shut down in some tests. Concordia found the August version much safer than the April release, though the gains depend on safeguards that skilled attackers can get around and that open weights let anyone modify."
+   ],
+   "url": "https://thenextweb.com/news/deepseek-pays-for-outside-test-of-whether-v4-pro-could-escape-human-control"
+  },
+  {
+   "category": "Policy & Regulation",
+   "headline": "Trump says the SEC will make “super intelligence” mandatory terminology",
+   "source": "Bloomberg via Yahoo Finance",
+   "published": "28 November 2026",
+   "body": [
+    "In a social media post criticising a Fox News host for saying “AI,” President Trump said SEC Chair Paul Atkins “will soon be making that term” (“super intelligence”) “mandatory.” Neither the SEC nor the White House immediately gave details. Bloomberg notes that a binding requirement would likely need a rulemaking process with a cost-benefit analysis and could face First Amendment litigation, while staff guidance and filing reviews are alternatives. An executive order earlier this year already requires “super intelligence” and “SI” in executive-branch communications “to the maximum extent permitted by law.”"
+   ],
+   "url": "https://finance.yahoo.com/technology/ai/articles/trump-says-sec-plans-mandate-203825733.html"
+  },
+  {
+   "category": "Chips & Infrastructure",
+   "headline": "South Korea breaks ground on GS Group’s 2.4 GW AI data-centre campus in Donghae",
+   "source": "The Korea Herald",
+   "published": "29 November 2026",
+   "body": [
+    "President Lee Jae Myung attended the groundbreaking for the campus, the first gigawatt-scale data centre to start construction among three government AI megaprojects unveiled in June, to be built in two 1.2 GW phases. GS’s first-phase plan is 15 trillion won ($11.2bn); the full campus is estimated at about 30 trillion won, and GS says up to 120 trillion won including GPUs and memory. The first 100 MW is due in the second quarter of 2028 and the full first phase in 2029, with LS Electric, Posco, LG Uplus and Honeywell Technologies as partners."
+   ],
+   "url": "https://www.koreaherald.com/article/10952880"
+  },
+  {
+   "category": "Incidents",
+   "headline": "OpenAI countersues Apple, alleging it tried to obtain trade secrets and pressured shared suppliers",
+   "source": "Euronews",
+   "published": "28 November 2026",
+   "body": [
+    "OpenAI filed a countersuit against Apple on Friday in federal court in San Jose, California, responding to Apple’s July lawsuit against OpenAI and two former Apple employees over alleged trade secret theft. OpenAI alleges Apple tried to obtain its trade secrets through a former employee and pressured shared suppliers to block its entry into connected devices; it says one supplier moved OpenAI’s production to a night shift and another dropped planned work because of threats from Apple. Apple called the countersuit “a transparent attempt to distract from the substance” of its own lawsuit."
+   ],
+   "url": "https://www.euronews.com/2026/11/28/openai-and-apple-accuse-each-other-of-committing-trade-secret-theft-openai-countersues"
+  }
+ ],
+ "movers": {
+  "intro": "Blended 3:1 price per 1M tokens, from our own ingest of OpenRouter published pricing. The window is 27 to 29 November: legs logged since our last published read on 27 November. Eighteen models moved across 50 new legs; one cleared every filter.",
+  "columns": [
+   "Model",
+   "Metric",
+   "Change"
+  ],
+  "rows": [
+   {
+    "model": "Thinking Machines: Inkling 2 Small",
+    "metric": "$0.48 → $0.24 blended",
+    "change": "−50%"
+   }
+  ],
+  "link": {
+   "text": "See the full leaderboard",
+   "url": "https://theknowngood.com/leaderboard"
+  }
+ },
+ "skill_up": {
+  "intro": "Three courses tied to today’s stories, each checked this morning. We open every enrolment page and read the pricing and certificate terms before labelling it; anything whose terms we cannot read, we drop. Not endorsements. We accept no payment for placement or coverage, and use no affiliate links.",
+  "items": [
+   {
+    "title": "Business logic vulnerabilities",
+    "details": [
+     "PortSwigger Web Security Academy",
+     "Online topic with interactive labs, self-paced",
+     "Free — the Academy is “a free online training center”; no certificate for this topic"
+    ],
+    "description": "How applications break when their workflows make assumptions attackers do not share, with hands-on labs. Reports on the College Board breach point to a flaw in an account signup page.",
+    "url": "https://portswigger.net/web-security/logic-flaws"
+   },
+   {
+    "title": "Technical AI Safety",
+    "details": [
+     "BlueDot Impact",
+     "Online in small groups, 30 hours over 6 days or 6 weeks",
+     "Free — price listed as Free; next intensive round starts 14 December, apply by 6 December"
+    ],
+    "description": "How frontier models are evaluated for dangerous capabilities and what current safety techniques can and cannot do. Background for the METR report MPs want unredacted and the Concordia test of DeepSeek V4 Pro.",
+    "url": "https://bluedot.org/courses/technical-ai-safety"
+   },
+   {
+    "title": "Developing Secure Software (LFD121)",
+    "details": [
+     "OpenSSF / Linux Foundation",
+     "Online, self-paced, 16–20 hours",
+     "Free — listed at $0, including the digital badge"
+    ],
+    "description": "Secure design, input validation and authentication basics for developers. The kind of grounding that closes signup and password-reset flaws before an automated tool finds them.",
+    "url": "https://training.linuxfoundation.org/training/developing-secure-software-lfd121/"
+   }
+  ]
+ }
+}

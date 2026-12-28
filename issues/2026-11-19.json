@@ -1,0 +1,148 @@
+{
+ "schema": "tkg-news-issue/1",
+ "date": "2026-11-19",
+ "edition": "Daily Edition",
+ "editor_note": "Three threads today: Anthropic goes public above its own range, Google pitches frontier results at mid-tier prices, and one lapsed domain shows how thin the trust layer under open models still is.",
+ "archive_edit": "the name of a third-party benchmark publisher was removed.",
+ "featured": {
+  "label": "Breaking",
+  "headline": "Anthropic prices its IPO at $83 a share, raising $81.3 billion ahead of today’s Nasdaq debut",
+  "source": "CNBC",
+  "published": "18 November 2026",
+  "body": [
+   "Anthropic priced its initial public offering at $83 a share on Wednesday, above its $70 to $78 range, and upsized the deal to about 980 million shares, raising $81.3 billion, more than the $75 billion SpaceX raised initially in June. The stock is expected to begin trading on Nasdaq today under the ticker “ANT”, at a fully diluted market value of around $1.5 trillion. Its prospectus shows revenue of $33.24 billion for the nine months to 30 September, up roughly 1,200%, and a $104 billion net loss, mostly from fair-value changes on convertible notes and derivatives. Google, Microsoft, Nvidia and AMD are among companies that agreed to invest a combined $26 billion at the IPO price."
+  ],
+  "url": "https://www.cnbc.com/2026/11/18/anthropic-ipo-ai-offering-price.html"
+ },
+ "brief": [
+  {
+   "category": "Models & Releases",
+   "headline": "Google releases Gemini 4 Neon at $3 input and $15 output per million tokens",
+   "source": "Google",
+   "published": "18 November 2026",
+   "body": [
+    "Gemini 4 Neon is rolling out in the Gemini API and Google AI Studio, Gemini for business, Google Antigravity, and the Gemini app for AI Pro and Ultra subscribers. It costs $3 per million input tokens ($0.15 cached) and $15 per million output tokens, with a 1 million-token context window. Google says Neon scores 61 on a third-party intelligence index at its xhigh setting, third overall, with a 32% lower cost per task than Gemini 4 Carbon; the benchmark and cost figures are Google’s own. A cyber-defence version is rolling out to members of Google’s Fairwind Program over the coming days."
+   ],
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
+  },
+  {
+   "category": "Policy & Regulation",
+   "headline": "Oregon sues OpenAI for $2.035 billion over ChatGPT’s safety for children",
+   "source": "Oregon Department of Justice",
+   "published": "17 November 2026",
+   "body": [
+    "Attorney General Dan Rayfield filed the complaint in Multnomah County Circuit Court as part of a new “Keeping Kids Safe” initiative. The state alleges OpenAI broke Oregon’s Unlawful Trade Practices Act by misleading the public about how safe ChatGPT is for children, selling a product with undisclosed safety problems and marketing it unfairly to minors, and also claims negligence, unjust profit and public nuisance. Oregon is asking the court to order OpenAI to stop the alleged misstatements and put working protections in place. The claims are allegations; the release carries no response from OpenAI."
+   ],
+   "url": "https://www.doj.state.or.us/media-home/news-media-releases/ag-rayfield-files-2b-lawsuit-against-open-ai-launches-keeping-kids-safe-initiative/"
+  },
+  {
+   "category": "AI Security",
+   "headline": "Researchers take over the Hugging Face account behind the Kokoro text-to-speech model",
+   "source": "BleepingComputer",
+   "published": "17 November 2026",
+   "body": [
+    "Kokoro has nearly 13 million monthly downloads on Hugging Face and is supported in tools from Google, NVIDIA and Intel, though its developer has not pushed an update since April 2025. Researchers led by Alon Hertz registered the lapsed hexgrad.com domain listed in the project’s DONATE.md file and used it to reset the publisher account’s password. They then altered the model’s weights in 87 seconds on a gaming GPU so it spoke text different from its input, testing only locally and uploading nothing. Hertz says such an update would look like a legitimate release and contain no code for malware scanners to catch."
+   ],
+   "url": "https://www.bleepingcomputer.com/news/security/researchers-hijack-hugging-face-account-for-popular-kokoro-ai-model/"
+  },
+  {
+   "category": "Policy & Regulation",
+   "headline": "Senator Ricketts introduces the MEGA Act to force a decision on blacklisting Megaspeed",
+   "source": "Office of Sen. Pete Ricketts",
+   "published": "17 November 2026",
+   "body": [
+    "The bill would give the Commerce Department 30 days to decide whether to add Megaspeed, a Singapore-based buyer of advanced Nvidia chips, to the Entity List, with 30-day extensions if the Attorney General certifies that the deadline would jeopardise a federal criminal investigation. It would immediately require export licences for transactions involving Megaspeed, with a presumption of denial, and allow restrictions on related companies. The release says Commerce’s 16 November chip rules do not resolve Megaspeed’s status, and that State, War, Energy and Treasury have supported the listing, citing press reports."
+   ],
+   "url": "https://www.ricketts.senate.gov/news/press-releases/ricketts-leads-effort-to-force-a-decision-on-megaspeed-entity-listing/"
+  },
+  {
+   "category": "AI Security",
+   "headline": "Canonical offers Ubuntu Pro customers AI-written security patches before human review",
+   "source": "Help Net Security",
+   "published": "18 November 2026",
+   "body": [
+    "The patches come from Surge, a Canonical system that fixes known vulnerabilities in Ubuntu’s userspace packages, and ship through a new opt-in channel called the Edge archive. Several competing models each write a backport, a panel of judge models must reach consensus, and deadlocked or low-confidence cases go to a human on the security team. Kernel fixes are excluded, and Ubuntu’s regular security updates still get human validation. Canonical says its security teams have shipped twice as many fixes as last year."
+   ],
+   "url": "https://www.helpnetsecurity.com/2026/11/18/ubuntu-ai-security-patches-edge-archive/"
+  },
+  {
+   "category": "Policy & Regulation",
+   "headline": "Senators Cantwell and Rounds urge the White House to speed up AI cyber defence",
+   "source": "The Record",
+   "published": "18 November 2026",
+   "body": [
+    "In a letter on Tuesday to Director of National Intelligence Jay Clayton, who chairs the White House AI task force, Sens. Maria Cantwell (D-Wash.) and Mike Rounds (R-S.D.) warned that AI is “rapidly increasing the ability to discover and exploit weaknesses in software”. They asked the task force to speed up defensive AI tools, set security standards for autonomous AI agents and convene AI developers, security firms, critical infrastructure operators, NIST and CISA. The letter cites AI-assisted intrusions in Japan and banks’ concerns that they cannot tell rogue AI agents from ones acting for customers."
+   ],
+   "url": "https://therecord.media/ai-cyber-white-house"
+  },
+  {
+   "category": "Research",
+   "headline": "RoboBuilder: coding agents design robots, and most simulated passes fail on a real course at first",
+   "source": "arXiv",
+   "published": "18 November 2026",
+   "body": [
+    "The benchmark has coding agents co-design a robot’s hardware and control program, and every design that passes in simulation is built and tested physically. Across four frontier coding agents, the authors ran 16,427 simulations of 12,774 robots and built 135 physical robots in an estimated 240 hours. Using public part data, none of the first 15 designs that passed in simulation crossed the real course, and 66% of simulated passes held up in the real world across all levels. Showing an agent video of its real failure removed 72% of level-1 and level-2 failures."
+   ],
+   "url": "https://arxiv.org/abs/2611.23855"
+  }
+ ],
+ "movers": {
+  "intro": "Blended 3:1 price per 1M tokens, from our own ingest of OpenRouter published pricing. The window is 18 to 19 November: legs logged since yesterday’s early-morning read. Seventeen models moved across 38 new legs; two cleared every filter.",
+  "columns": [
+   "Model",
+   "Metric",
+   "Change"
+  ],
+  "rows": [
+   {
+    "model": "Google: Gemma 3 27B",
+    "metric": "$0.17 → $0.10 blended",
+    "change": "−42%"
+   },
+   {
+    "model": "Z.ai: GLM 5.1",
+    "metric": "$2.15 → $1.83 blended",
+    "change": "−15%"
+   }
+  ],
+  "link": {
+   "text": "See the full leaderboard",
+   "url": "https://theknowngood.com/leaderboard"
+  }
+ },
+ "skill_up": {
+  "intro": "Three courses tied to today’s stories, each checked this morning. We open every enrolment page and read the pricing and certificate terms before labelling it; anything whose terms we cannot read, we drop. Not endorsements. We accept no payment for placement or coverage, and use no affiliate links.",
+  "items": [
+   {
+    "title": "Hugging Face Audio Course",
+    "details": [
+     "Hugging Face",
+     "Online, self-paced, eight units with hands-on assignments",
+     "Free — materials 100% free; certification “completely free”"
+    ],
+    "description": "Working with audio models on the Hugging Face Hub, including a unit on generating speech from text: the class of model, and the distribution route, at the centre of today’s Kokoro account takeover.",
+    "url": "https://huggingface.co/learn/audio-course/chapter0/introduction"
+   },
+   {
+    "title": "Hugging Face AI Agents Course",
+    "details": [
+     "Hugging Face",
+     "Online, self-paced",
+     "Free — course free; certification process “completely free”"
+    ],
+    "description": "How AI agents work and how to build them with smolagents, LlamaIndex and LangGraph, ending in a certified final project. Useful context for agent-first releases like Gemini 4 Neon and for Canonical’s chain of patch-writing agents.",
+    "url": "https://huggingface.co/learn/agents-course/unit0/introduction"
+   },
+   {
+    "title": "Securing Your Software Supply Chain with Sigstore (LFS182)",
+    "details": [
+     "OpenSSF / Linux Foundation",
+     "Online, self-paced, 8 hours with labs",
+     "Free — listed at $0, digital badge included"
+    ],
+    "description": "Signing and verifying software artifacts with cosign, fulcio and rekor. The same provenance checks are what would let a downstream user tell a poisoned model update from a real one.",
+    "url": "https://training.linuxfoundation.org/training/securing-your-software-supply-chain-with-sigstore-lfs182/"
+   }
+  ]
+ }
+}
