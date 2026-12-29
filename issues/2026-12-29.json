@@ -1,0 +1,152 @@
+{
+  "schema": "tkg-news-issue/1",
+  "date": "2026-12-29",
+  "edition": "Daily Edition",
+  "editor_note": "Three threads today: Beijing tables its first comprehensive AI law with the text still unpublished; Anthropic switches off a fingerprinting test that an outside developer had to find; and attackers go after the keys that pay for AI, from LiteLLM gateways to a backdoored PyPI library.",
+  "featured": {
+    "label": "Breaking",
+    "headline": "China sends its first comprehensive AI law to legislators for a first reading",
+    "source": "The Next Web",
+    "published": "28 December 2026",
+    "body": [
+      "China’s draft AI law, an 81-article bill, went to the Standing Committee of the National People’s Congress on Monday for its first reading, The Next Web reports, citing Xinhua. It would set up a national coordination mechanism, a tiered governance system with special rules for what it calls “key AI”, and legal liability for those who cause safety risks or serious harm. The full text is not public, so what counts as key AI, the size of penalties and the start date are unknown. Bills normally pass three readings, and NPC Observer expects this one to pass by the end of 2027 after two rounds of public comment."
+    ],
+    "url": "https://thenextweb.com/news/china-ai-law-draft-first-reading-key-ai"
+  },
+  "brief": [
+    {
+      "category": "AI Security",
+      "headline": "Anthropic switches off a device-fingerprinting test in its Claude apps after a developer exposes it",
+      "source": "Cybernews",
+      "published": "28 December 2026",
+      "body": [
+        "A developer posting as WildVariable reverse-engineered an encrypted 256 KB file in Claude Desktop, umber-finch.bin, that runs 153 system queries and builds a 136-field report including the Windows username, the TPM endorsement public key, hardware details and keyboard and mouse action counts. Anthropic’s Addy Osmani said the test was meant to “catch account farms and people who resell access to Claude”, adding: “It didn’t read your chats, and we’ve turned off the test.” According to Cybernews, Anthropic’s support page says the test ran from 15 to 27 December on fewer than 10% of Free, Pro, Max and Ultra accounts, not Team or Enterprise, and that the collected data is being deleted. The same code is in the iOS and Android apps, which Anthropic says will drop it in upcoming releases."
+      ],
+      "url": "https://cybernews.com/security/anthropic-claude-desktop-umber-finch-tracking/"
+    },
+    {
+      "category": "AI Security",
+      "headline": "Attackers stole a LiteLLM gateway’s master key and minted a virtual key with a $1 million budget",
+      "source": "The Hacker News",
+      "published": "28 December 2026",
+      "body": [
+        "Lupovis reports that one crew exploited React2Shell (CVE-2025-55182) in a Turkish company’s Next.js front end, took its LiteLLM master key, created a virtual key with a $1,000,000 budget and validated nine live AI provider keys, including Anthropic, OpenAI and Gemini keys. A second crew used the now-patched SQL injection flaw CVE-2026-42208 to pull encrypted provider credentials, and Lupovis logged an attempt on 21 December on CVE-2026-42271 (CVSS 8.7), a command injection flaw The Hacker News says is under active exploitation. Shodan data pulled on 21 December showed 7,795 internet-facing hosts with “LiteLLM” in the page title, 1,891 of them in the US."
+      ],
+      "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html"
+    },
+    {
+      "category": "Incidents",
+      "headline": "Chinese police warn that hackers are using AI to drain company accounts through bank-transfer systems",
+      "source": "ARY News (AFP)",
+      "published": "29 December 2026",
+      "body": [
+        "The criminal investigations department of China’s Ministry of Public Security said on 29 December that hackers use AI tools to scan corporate information for weak spots, then take over systems to steal funds, and set out seven measures including patching, payment limits and two-step verification for online banking. “Any firm — large or small — that utilises automated direct bank-enterprise transfer systems is potentially at risk,” it said, adding that attacks tend to come at weekends, on holidays or at night. A company in Urumqi reported “hundreds of abnormal transactions” over 17 hours on 22 and 23 December, and at least one company in China lost “tens of millions” of yuan. The warning follows Caixin’s 27 December report of AI-assisted breaches at more than 50 non-bank payment providers."
+      ],
+      "url": "https://arynews.tv/china-tells-firms-to-boost-cybersecurity-after-ai-hacking"
+    },
+    {
+      "category": "Chips & Infrastructure",
+      "headline": "Singapore charges Megaspeed over 576 servers of Nvidia chips worth about $162 million",
+      "source": "TechCrunch",
+      "published": "28 December 2026",
+      "body": [
+        "Singapore charged Megaspeed on Monday with conspiring to illegally transfer 576 servers containing Nvidia chips, worth about $162 million, to another Singapore company, TechCrunch reports. A local company, Aperia, is accused of lying to obtain the servers, and police say Superphi knew they had been obtained through fraud. Megaspeed is due back in court in late February. The case is separate from the continuing US export investigation into the company, which the Commerce Department has put on its trade blacklist."
+      ],
+      "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/"
+    },
+    {
+      "category": "Incidents",
+      "headline": "Nine backdoored AdalFlow releases on PyPI steal AI and cloud credentials and survive uninstalling",
+      "source": "The Hacker News",
+      "published": "28 December 2026",
+      "body": [
+        "On 24 December attackers pushed adalflow 1.1.5 through 1.1.13 to PyPI within about two hours, along with tainted adalflow-runtime and adalflow-common releases, none of which exist in the project’s GitHub repository, according to StepSecurity’s findings. Importing the package fetches a payload that harvests environment variables matching patterns such as openai, anthropic and aws_, plus cloud, SSH and registry credentials, browser data, crypto wallets and Discord tokens. A zzzz_adlrt.pth file keeps it running after uninstall, and on Linux as root it adds a systemd service, a cron job every two minutes and a PAM hook. The packages are quarantined; users are told to pin 1.1.4, the last clean version, and rotate every reachable credential."
+      ],
+      "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html"
+    },
+    {
+      "category": "Policy & Regulation",
+      "headline": "Pentagon removes Chinese memory maker CXMT from its list of Chinese military companies",
+      "source": "Federal Register",
+      "published": "29 December 2026",
+      "body": [
+        "The Defense Department is removing ChangXin Memory Technologies from its Section 1260H list of Chinese military companies, in a notice signed on 23 December and published on 29 December. The notice says the removal follows the D.C. Circuit’s 18 August 2026 decision in Hesai Technology v. Department of Defense and is “without prejudice to relisting the company on additional or supplementary grounds.” CXMT had been on the list announced in the Federal Register on 10 June 2026."
+      ],
+      "url": "https://public-inspection.federalregister.gov/2026-26493.pdf"
+    },
+    {
+      "category": "Models & Releases",
+      "headline": "Sand AI publishes MAGI-2 weights, a 482B-parameter model that generates video and sound together",
+      "source": "RuntimeWire",
+      "published": "28 December 2026",
+      "body": [
+        "Sand AI released the weights and inference code for MAGI-2 on 28 December, RuntimeWire reports: a mixture-of-experts model with 482B total parameters and about 27B active per token that produces 540p or 720p video at 12.5 or 25 fps, with 44.1 kHz stereo audio generated alongside it. The main checkpoint is about 965 GB in 16-bit precision, and the documented setup calls for eight GPUs with about 240 GB of memory each. Non-commercial use is free under the MAGI Model Community License, but any commercial use, including internal evaluation at a for-profit company, needs written permission. A 114B Apache 2.0 preview came out in August and the hosted flagship on 24 November."
+      ],
+      "url": "https://runtimewire.com/article/sand-ai-magi-2-base-model-weights-license"
+    },
+    {
+      "category": "Research",
+      "headline": "ReDAPT turns trained reasoning models into looped models, with reported double-digit gains in maths and code",
+      "source": "arXiv",
+      "published": "28 December 2026",
+      "body": [
+        "A paper by Yecheng Wu, Song Han and Han Cai describes ReDAPT, a two-stage recipe that makes a fully post-trained Transformer pass three times through its middle layers, adapting it first with supervised fine-tuning and then with on-policy distillation. The authors applied it to six models from the Qwen3, OLMo 3 and Ministral 3 families, from a 1.7B dense model to a 30B mixture-of-experts model. They report average gains of 13.4 points on competition maths and 19.3 points on code generation across all six, and 17.1 points on multi-turn tool use for the four Qwen3 models. The code is public; the paper has not been peer reviewed."
+      ],
+      "url": "https://arxiv.org/abs/2612.44397"
+    }
+  ],
+  "movers": {
+    "intro": "Blended 3:1 price per 1M tokens, from our own ingest of OpenRouter published pricing. The window is 28 to 29 December: legs logged since our last published read on 28 December. Ten models moved across 20 new legs, and one cleared every filter, a price rise.",
+    "columns": [
+      "Model",
+      "Metric",
+      "Change"
+    ],
+    "rows": [
+      {
+        "model": "Thinking Machines: Inkling 2 Small",
+        "metric": "$0.24 → $0.52 blended",
+        "change": "+118%"
+      }
+    ],
+    "link": {
+      "text": "See the full leaderboard",
+      "url": "https://theknowngood.com/leaderboard"
+    }
+  },
+  "skill_up": {
+    "intro": "Three courses tied to today’s stories, each checked today. We open every enrolment page and read the pricing and certificate terms before labelling it; anything whose terms we cannot read, we drop. Not endorsements. We accept no payment for placement or coverage, and use no affiliate links.",
+    "items": [
+      {
+        "title": "Developing Secure Software (LFD121)",
+        "details": [
+          "The Linux Foundation",
+          "Online, self-paced, 16–20 hours, beginner",
+          "Free — $0, digital badge included"
+        ],
+        "description": "Secure design, input validation, safely calling other programs, threat modelling and reusing external software with care. The basics behind both of today’s gateway and package attacks.",
+        "url": "https://training.linuxfoundation.org/training/developing-secure-software-lfd121/"
+      },
+      {
+        "title": "Secure your repository’s supply chain",
+        "details": [
+          "GitHub Skills",
+          "Hands-on exercise in your own repository, under an hour",
+          "Free — MIT-licensed exercise, no certificate"
+        ],
+        "description": "Viewing a project’s dependencies, Dependabot alerts, and Dependabot security and version updates: the routine that catches a poisoned release like the AdalFlow builds. A private copy uses GitHub Actions minutes.",
+        "url": "https://github.com/skills/secure-repository-supply-chain"
+      },
+      {
+        "title": "Hugging Face Audio Course",
+        "details": [
+          "Hugging Face",
+          "Online, self-paced, nine units",
+          "Free — course and certificate free"
+        ],
+        "description": "Working with audio data, speech recognition, text-to-speech and audio transformer architectures, with hands-on assignments. Background for models like MAGI-2 that generate sound alongside video.",
+        "url": "https://huggingface.co/learn/audio-course/chapter0/introduction"
+      }
+    ]
+  }
+}
