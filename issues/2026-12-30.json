@@ -1,0 +1,142 @@
+{
+  "schema": "tkg-news-issue/1",
+  "date": "2026-12-30",
+  "edition": "Daily Edition",
+  "editor_note": "Three threads today: Google loses Gemini 4 code to one employee credential and files an 8-K; an archived AI agent ships a CVSS 10.0 hole that npm never got the fix for, and attackers found it; and states stop issuing guidance, with Wyoming calling in the Guard and two frontier AI safety laws starting on Friday.",
+  "featured": {
+    "label": "Breaking",
+    "headline": "Google says an attacker stole code for two Gemini 4 models from a cloud testing environment",
+    "source": "SecurityWeek",
+    "published": "29 December 2026",
+    "body": [
+      "Google says an unknown attacker got into a cloud testing environment hosting Gemini models on 24 and 25 December, exploiting a “vulnerability involving an employee credential”, and took copies of code for its Gemini 4 Hydrogen and Gemini 4 Carbon models. Google says it has blocked the access and found no sign of model tampering, insider involvement, or access to customer, user or training data or to its other models, including unreleased ones. Alphabet reported the breach to the SEC in an 8-K under the heading for material cybersecurity incidents, with no estimate of financial impact. Google has not said how much code was taken, whether model weights were included or who was responsible, and is working with law enforcement."
+    ],
+    "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/"
+  },
+  "brief": [
+    {
+      "category": "AI Security",
+      "headline": "Attackers exploit a CVSS 10.0 flaw in ByteDance’s archived UI-TARS agent, still unpatched in three npm packages",
+      "source": "The Hacker News",
+      "published": "29 December 2026",
+      "body": [
+        "CVE-2026-81735 (CVSS 10.0) is a missing-authentication flaw in ByteDance’s open-source UI-TARS agent that lets an attacker run arbitrary commands as the user running the server; Pluto Security reported it in June 2026, and VulnCheck has added it to its Known Exploited Vulnerabilities database. ByteDance merged a fix on GitHub but never published it to npm, and archived the project on 9 November 2026. mcp-http-server 1.2.4, @agent-infra/mcp-server-commands 1.2.29 and @agent-infra/mcp-server-filesystem 1.2.29 still ship the vulnerable code; npm logged 11,481 downloads of the commands server and 12,721 of the filesystem server between 27 August and 26 December. A related DNS-rebinding flaw, GHSA-h392-jwjc-v348 (CVSS 9.6), is also unpatched."
+      ],
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html"
+    },
+    {
+      "category": "Incidents",
+      "headline": "Wyoming declares a state of emergency after cyberattacks its CIO says were AI-assisted",
+      "source": "The Next Web",
+      "published": "29 December 2026",
+      "body": [
+        "Governor Mark Gordon signed an executive order on Monday after four incidents, beginning on 8 December when CGI, which runs the state’s financial system, took systems offline, followed by attacks on 20 and 25 December. State CIO Jeff Clines said AI helped the attackers on both later dates, and personal information about state employees and members of the public was taken, mainly in the Christmas Day attack; officials do not yet know how much. Five National Guard members started on Monday and about six CISA staff are helping. Wyoming is the fourth US state this month to declare a cyber emergency, after Maryland, Missouri and Kansas."
+      ],
+      "url": "https://thenextweb.com/news/wyoming-cyberattacks-state-of-emergency-national-guard"
+    },
+    {
+      "category": "Policy & Regulation",
+      "headline": "Illinois and New York frontier AI safety laws take effect on 1 January",
+      "source": "Associated Press via The Washington Times",
+      "published": "28 December 2026",
+      "body": [
+        "From 1 January, laws in Illinois and New York require developers of large advanced AI models to create protocols “intended to prevent their systems from causing a catastrophe,” the AP reports. The Illinois measure also requires developers to get “an independent auditor to review whether they are complying with their own policies.” Other AI rules starting the same day include California’s four-year ban on selling toys that contain chatbots, and a Colorado requirement that companies tell people when AI is being used to influence a decision about them."
+      ],
+      "url": "https://www.washingtontimes.com/news/2026/dec/28/new-ai-guardrails-pet-custody-disputes-topping-list-new-laws-taking/"
+    },
+    {
+      "category": "Chips & Infrastructure",
+      "headline": "Utah port authority approves up to $6.1 billion in tax rebates for a Google data centre campus",
+      "source": "The Salt Lake Tribune",
+      "published": "29 December 2026",
+      "body": [
+        "The Utah Inland Port Authority board voted unanimously in Milford on 28 December to rebate Google’s personal property taxes, such as on servers, capped at $6.1 billion over 73 years. Port officials put Google’s investment at about $626 billion over the project’s life, on 3,950 acres in Beaver County at full buildout. About 80% of the power would come from Fervo’s Cape Station geothermal plant, and Google would pay the port 4% of its electricity costs, capped at $30 million a year for ten years and $60 million a year after. The Tribune reports about 800 permanent jobs and under 360 acre-feet of water a year with closed-loop cooling."
+      ],
+      "url": "https://www.sltrib.com/news/environment/2026/12/29/utah-inland-port-authority/"
+    },
+    {
+      "category": "Chips & Infrastructure",
+      "headline": "Moore Threads launches its MTT S6000 AI chip and tells the exchange it has no sales revenue yet",
+      "source": "The Next Web",
+      "published": "29 December 2026",
+      "body": [
+        "The US-blacklisted Chinese chipmaker says the S6000 has three times the AI computing power of its previous model, without naming a benchmark. A stock exchange filing says the new products have no sales revenue and that the company is still discussing technical needs and orders with key customers, with no prices or delivery dates. Chief executive Zhang Jianzhong was quoted by Yicai as saying the US leads China by seven to one in AI computing power, without explaining the figure. JD.com is testing the S6000 and, according to ICsmart, plans a 100,000-chip cluster with Moore Threads in 2027."
+      ],
+      "url": "https://thenextweb.com/news/moore-threads-ai-chip-s6000-us-china-computing-gap"
+    },
+    {
+      "category": "Models & Releases",
+      "headline": "ModelBest posts MiniCPM-o 5.5, a full-duplex omni-modal model with 3B active parameters, under Apache 2.0",
+      "source": "Hugging Face (OpenBMB)",
+      "published": "30 December 2026",
+      "body": [
+        "MiniCPM-o 5.5 is a 35B-total, 3B-active mixture-of-experts model that keeps taking in live video and audio while it speaks, reasons and calls tools, with weights under Apache 2.0 in BF16, GGUF, GPTQ and AWQ versions. On its model card ModelBest reports 76.6 on Omni-StreamingEval and 86.4 on FDB v1.5, against 61.5 for Doubao-Seed-Realtime-1.0 and 80.1 for GPT-Live-1. It says on-device work cut memory from 42.4 to 7.58 GiB and P95 decision latency from 2.28 to 0.88 seconds, and highlights running on an M4 iPad."
+      ],
+      "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5"
+    },
+    {
+      "category": "Research",
+      "headline": "Coding agents can steer a model by editing its weights directly, but rarely make it reason better, a paper finds",
+      "source": "arXiv",
+      "published": "28 December 2026",
+      "body": [
+        "In “When Agents Can Rewrite Model Weights”, Yutao Sun, Yue Xu, Mingshuai Chen and Tiancheng Zhao test whether LLM agents can improve a model by editing its weights without gradient training. They find reasoning gains hard to get, and say fixing a repetition bug explained much of a previously reported MATH-500 gain. The authors report 95.6% mean compliance across five output-format rules and recovery of 78.2% of the lost score across 12 deliberately damaged RL runs, against 23.5% for a fixed script. They say an earlier frontier model, GPT-5.6, almost completely failed at the task; the paper has not been peer reviewed."
+      ],
+      "url": "https://arxiv.org/abs/2612.44245"
+    }
+  ],
+  "movers": {
+    "intro": "Blended 3:1 price per 1M tokens, from our own ingest of OpenRouter published pricing. The window is 29 to 30 December: legs logged since our last published read on 29 December. Twelve models moved across 22 new legs, and one cleared every filter, a price rise.",
+    "columns": [
+      "Model",
+      "Metric",
+      "Change"
+    ],
+    "rows": [
+      {
+        "model": "Tencent: Hy4 flash",
+        "metric": "$0.06 → $0.09 blended",
+        "change": "+43%"
+      }
+    ],
+    "link": {
+      "text": "See the full leaderboard",
+      "url": "https://theknowngood.com/leaderboard"
+    }
+  },
+  "skill_up": {
+    "intro": "Three courses tied to today’s stories, each checked today. We open every enrolment page and read the pricing and certificate terms before labelling it; anything whose terms we cannot read, we drop. Not endorsements. We accept no payment for placement or coverage, and use no affiliate links.",
+    "items": [
+      {
+        "title": "MCP Course",
+        "details": [
+          "Hugging Face",
+          "Online, self-paced, four units at about 3–4 hours a week",
+          "Free — course and certificates free"
+        ],
+        "description": "Model Context Protocol fundamentals and architecture, then hands-on builds with the MCP SDKs. Useful context for the unpatched UI-TARS MCP servers: what an MCP server exposes, and why it needs authentication.",
+        "url": "https://huggingface.co/learn/mcp-course/unit0/introduction"
+      },
+      {
+        "title": "Secure Code Game",
+        "details": [
+          "GitHub Security Lab",
+          "In-editor exercises, about 6 hours per season",
+          "Free — MIT-licensed exercise, no certificate"
+        ],
+        "description": "Find and fix vulnerable code across web apps, backend services and CI/CD in seasons 1 and 2; the AI and agent seasons are read-only for now. Running it in Codespaces uses the free monthly allowance.",
+        "url": "https://github.com/skills/secure-code-game"
+      },
+      {
+        "title": "Gamified Intelligent Cyber Aptitude and Skills Training (GICAST)",
+        "details": [
+          "The Open University, OpenLearn",
+          "Online, 24 hours, introductory",
+          "Free — statement of participation free"
+        ],
+        "description": "Malware, phishing, passwords and two-factor authentication, network security and identity theft. The basics behind a breach that started, as Google’s did, with one employee credential.",
+        "url": "https://www.open.edu/openlearn/digital-computing/gamified-intelligent-cyber-aptitude-and-skills-training-gicast/content-section-overview"
+      }
+    ]
+  }
+}
