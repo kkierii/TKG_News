@@ -1,0 +1,157 @@
+{
+  "schema": "tkg-news-issue/1",
+  "date": "2026-12-31",
+  "edition": "Daily Edition",
+  "editor_note": "Three threads to close the year: Anthropic says it was targeted too while Google lost Gemini code, and its CEO admits defence “can involve a lot of luck”; AI agents build a glibc root exploit for pennies while MCP tooling ships unauthenticated by default; and the compute bill keeps finding lenders, from Broadcom’s $15.7 billion for Oracle to a new 1.2 GW gas plant in Texas.",
+  "featured": {
+    "label": "Breaking",
+    "headline": "Anthropic fended off hacking attempts around the time Google lost Gemini code, Reuters source says",
+    "source": "Digital Trends",
+    "published": "31 December 2026",
+    "body": [
+      "Anthropic detected and fended off hacking attempts at roughly the same time an attacker took code for two Google Gemini models over the holidays, a source told Reuters, and found no evidence that its codebase, models or user information were compromised. Reuters could not establish whether the same attacker was behind both. In a 30 December post on X, CEO Dario Amodei acknowledged the company was targeted, said successful defence “can involve a lot of luck” and wrote that “Anthropic is making security its top priority in the new year.” He said it has been moving some of its best capabilities staff to security, and urged other labs to invest even if it slows their releases."
+    ],
+    "url": "https://www.digitaltrends.com/computing/anthropic-reportedly-had-hackers-at-its-own-doors-around-the-time-google-was-being-robbed-of-geminis-code/"
+  },
+  "brief": [
+    {
+      "category": "AI Security",
+      "headline": "AI agents built a working root exploit for a glibc flaw dating back to version 2.2, Wakefield says",
+      "source": "Vector Wire",
+      "published": "31 December 2026",
+      "body": [
+        "Patching startup Wakefield says its AI agents found and exploited CVE-2026-136270 (CVSS 7.8), a local privilege escalation in glibc 2.2 through 2.44: the OUTPUT_CHARSET environment variable was missing from the list glibc scrubs for setuid programs. Wakefield says the agents had a root shell on Debian 12 about two hours in, succeeding on roughly one in two attempts against su, for “a couple of cents”; Vector Wire marks those figures as single-source. glibc 2.45, released on 8 December with advisory GLIBC-SA-2026-0033, fixes it, but an Ubuntu record updated on 16 December still listed 16.04, 18.04 and 20.04 LTS as vulnerable. Exploit code has not been released, and Wakefield does not claim exploitation in the wild."
+      ],
+      "url": "https://vectorwire.ai/article/wakefield-says-ai-agents-built-a-linux-glibc-root-exploit-for-a-couple-of-cents-c00374"
+    },
+    {
+      "category": "Chips & Infrastructure",
+      "headline": "Broadcom to lend Oracle up to $15.7 billion to buy OpenAI’s Jalapeño chips, The Information reports",
+      "source": "Reuters via Business Recorder",
+      "published": "30 December 2026",
+      "body": [
+        "Broadcom has agreed to lend Oracle up to $15.7 billion to buy OpenAI’s custom Jalapeño inference chips, Reuters reports, citing The Information; Reuters said it could not immediately verify the report. It would be the first such financing for OpenAI’s chips, and Oracle could own them outright and lease them back to OpenAI, with total purchases possibly exceeding the loan. Earlier in December Oracle disclosed a loan agreement of up to $15.7 billion without naming the lender, and Broadcom disclosed a loan of the same size to finance a customer’s AI equipment without naming the customer. OpenAI unveiled Jalapeño, designed with Broadcom, in June; Oracle declined to comment."
+      ],
+      "url": "https://www.brecorder.com/news/40456037/oracle-borrowing-up-to-16-billion-to-buy-openais-jalapeno-chips-reports"
+    },
+    {
+      "category": "AI Security",
+      "headline": "Two CVSS 9.8 flaws published for Pulumi’s MCP server and Cohere’s archived terrarium sandbox",
+      "source": "CVE Brief",
+      "published": "30 December 2026",
+      "body": [
+        "CVE-2026-82515 (CVSS 9.8): the HTTP transport of Pulumi MCP Server (@pulumi/mcp-server) from 0.1.6 up to 0.3.0 performs no authentication and binds to all network interfaces by default, so an unauthenticated attacker can inject a provider name that makes the server load and run malicious code, reaching the operator’s Pulumi tokens and cloud credentials; 0.3.0 fixes it. CVE-2026-61522 (CVSS 9.8): Cohere’s cohere-terrarium, a Pyodide-based Python sandbox, fails to restrict the ctypes module, letting code escape into the host Node.js process. Versions through 1.0.1 are affected, the repository is archived with no patch, and a public exploit exists based on Cyera’s research. Both CVE records were published on 29 December."
+      ],
+      "url": "https://cvebrief.com/cve/cve-2026-82515/"
+    },
+    {
+      "category": "Chips & Infrastructure",
+      "headline": "NRG signs a 15-year deal to power about 1 GW of hyperscaler data-centre load from a new $3.2 billion Texas gas plant",
+      "source": "Securities.io",
+      "published": "30 December 2026",
+      "body": [
+        "NRG Energy said on 30 December it has signed a long-term power purchase agreement with an unnamed “investment-grade global cloud and artificial-intelligence hyperscaler” for about 1 gigawatt of new data-centre load in Texas. The power comes from a planned two-unit, 1.2-gigawatt combined-cycle plant near Donie, with the other 200 megawatts available to the ERCOT grid; the first unit is due in late 2029 and full capacity by early 2030. NRG expects about $500 million a year in adjusted EBITDA and $375 million in free cash flow before growth investments at full operation, for 15 years from commercial operation. It is in talks with the same customer on another 2.4 gigawatts at a separate Texas site, which is not part of this agreement."
+      ],
+      "url": "https://www.securities.io/texas-data-center-pact-underpins-nrgs-planned-3-2b-gas-plant/"
+    },
+    {
+      "category": "Policy & Regulation",
+      "headline": "Federal judge upholds Vermont’s disclosure law for AI-generated election media",
+      "source": "VTDigger",
+      "published": "30 December 2026",
+      "body": [
+        "U.S. District Judge William K. Sessions III dismissed all seven claims brought by content creator Hank Poitras (“Planet Hank”) against Attorney General Charity Clark and Assistant Attorney General Leslie Welts, in a 51-page decision dated 22 December. Act 75 requires synthetic media that “injures the reputation of a political candidate” to carry a disclosure if published within 90 days of an election, with exemptions for parody and news reporting. Sessions had granted a preliminary injunction in September that blocked further investigation of Poitras, without ruling on the constitutional claims. Thirty-one states have enacted laws on AI in political media; Poitras’s lawyer said they are evaluating next steps, including an appeal."
+      ],
+      "url": "https://vtdigger.org/2026/12/30/federal-judge-upholds-vermonts-ai-political-media-regulation-law/"
+    },
+    {
+      "category": "Policy & Regulation",
+      "headline": "Delhi High Court sets rules for judges’ use of AI and voids a verdict it says used AI without proper checks",
+      "source": "India TV News",
+      "published": "30 December 2026",
+      "body": [
+        "A bench of Justices Prathiba M Singh and Dinesh Bhatt set a “Judge-in-the-Loop” principle: judges may use AI for initial research and drafting under supervision, must verify its output, may not rest a judgment on algorithmic decision-making alone and must not upload case documents to public AI platforms. The bench cited regulation 20 of the Supreme Court’s draft regulations on AI in courts. It set aside a commercial court ruling for ABS Tour and Travels, which had booked 640 Delhi–Goa tickets, that allowed a claim of more than Rs 1 crore against Akasa Air operator SNV Aviation, saying the order showed AI “has been adopted and that too without proper application of mind.” The case goes back to a new commercial court."
+      ],
+      "url": "https://www.indiatvnews.com/news/india/delhi-high-court-lays-down-first-guidelines-on-ai-use-by-judges-stresses-need-for-human-oversight-2026-12-30-1063186"
+    },
+    {
+      "category": "Models & Releases",
+      "headline": "Meta releases Stem Fission, MIT-licensed open models that split songs into four stems",
+      "source": "AI Weekly",
+      "published": "29 December 2026",
+      "body": [
+        "Meta has published Stem Fission on Hugging Face: models that separate a track into vocals, drums, bass and “other” instruments, with code and weights under the MIT licence. v1-Large has 1,034M parameters and needs about 7 GB of VRAM in bf16, v1-Small has 444M and needs 4 GB, and dereverb-v1-Large (909M) splits an isolated vocal into vocals and reverb. The model card’s authors say human listeners rate its outputs “as highly as ground truth stems on average”, a claim AI Weekly notes is not independently verified. The paper is arXiv 2612.27694, by Reuben Dunn and four co-authors."
+      ],
+      "url": "https://aiweekly.co/alerts/meta-open-sources-stem-fission-four-stem-music-separator"
+    },
+    {
+      "category": "Research",
+      "headline": "Re-injecting the token embedding keeps transformer training stable at higher learning rates, preprint finds",
+      "source": "arXiv",
+      "published": "29 December 2026",
+      "body": [
+        "Guilherme Dallmann Lima and three co-authors propose X0R, which re-injects the normalised token embedding, and test it on decoder-only models of 102M to 760M parameters trained on FineWeb-Edu. Across learning-rate sweeps over four width and depth configurations, X0R moves the optimal learning rate 1.7 to 4 times higher, and gradient-norm spikes appeared in 2 of 38 X0R runs against 10 of 33 baseline runs. In a 48-layer narrow model it lowered loss by 0.29 nats in 3 of 3 seeds, at a throughput cost of 1 to 5%. The paper is arXiv 2612.45945."
+      ],
+      "url": "https://arxiv.org/abs/2612.45945"
+    }
+  ],
+  "movers": {
+    "intro": "Blended 3:1 price per 1M tokens, from our own ingest of OpenRouter published pricing. The window is 30 to 31 December: legs logged since our last published read on 30 December. Fourteen models moved across 27 new legs, and two cleared every filter, both price rises.",
+    "columns": [
+      "Model",
+      "Metric",
+      "Change"
+    ],
+    "rows": [
+      {
+        "model": "DeepSeek: DeepSeek V4 Pro 0423",
+        "metric": "$1.10 → $1.62 blended",
+        "change": "+48%"
+      },
+      {
+        "model": "Qwen: Qwen3 30B A3B Instruct 2507",
+        "metric": "$0.14 → $0.16 blended",
+        "change": "+9%"
+      }
+    ],
+    "link": {
+      "text": "See the full leaderboard",
+      "url": "https://theknowngood.com/leaderboard"
+    }
+  },
+  "skill_up": {
+    "intro": "Three courses tied to today’s stories, each checked today. We open every enrolment page and read the pricing and certificate terms before labelling it; anything whose terms we cannot read, we drop. Not endorsements. We accept no payment for placement or coverage, and use no affiliate links.",
+    "items": [
+      {
+        "title": "Finding and Fixing Vulnerabilities Using AI (LFD126)",
+        "details": [
+          "The Linux Foundation",
+          "Online, self-paced, 4 hours, intermediate",
+          "Free — $0, digital badge included"
+        ],
+        "description": "Using AI to find, validate, triage and fix vulnerabilities, and running repeated analyses because AI output varies. The defensive side of agents that can now turn a glibc bug into a root shell.",
+        "url": "https://training.linuxfoundation.org/training/finding-and-fixing-vulnerabilities-using-ai-lfd126/"
+      },
+      {
+        "title": "Secure Your AI Agents: Model Context Protocol (MCP) Security",
+        "details": [
+          "freeCodeCamp",
+          "Online video, about 2 hours",
+          "Free — the full course is free to watch; no certificate offered"
+        ],
+        "description": "Command injection, privilege escalation and token leakage in agent setups, and how architectural boundaries limit what a compromised tool can reach. Context for an MCP server that listened on every interface with no authentication.",
+        "url": "https://www.freecodecamp.org/news/secure-your-ai-agents-free-model-context-protocol-mcp-security-course"
+      },
+      {
+        "title": "Learning from major cyber security incidents",
+        "details": [
+          "The Open University on OpenLearn",
+          "Online, about 8 hours, intermediate",
+          "Free — free Statement of Participation with a free account"
+        ],
+        "description": "Case studies of WannaCry, the TalkTalk hack and the Mirai botnet, and how attacks on infrastructure unfold. Background for a holiday season in which two frontier labs say they were targeted.",
+        "url": "https://www.open.edu/openlearn/digital-computing/learning-major-cyber-security-incidents"
+      }
+    ]
+  }
+}
