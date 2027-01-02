@@ -1,0 +1,152 @@
+{
+  "schema": "tkg-news-issue/1",
+  "date": "2027-01-02",
+  "edition": "Daily Edition",
+  "editor_note": "Three threads today: a US chip export law takes effect without a presidential signature, frontier AI safety rules go live in New York and Illinois, and Virginia joins the states calling in the National Guard against AI-speed attacks.",
+  "featured": {
+    "label": "From The Known Good",
+    "headline": "The new theknowngood.com is live",
+    "source": "The Known Good",
+    "published": "1 January 2027",
+    "body": [
+      "The Known Good has a new website, and this newsletter has a new look to match. The homepage is built for comparing models, most of the charts have moved to an Explore charts page with a CSV download for each, and model pages open with summary cards. Every issue of this newsletter, back to the first on 23 August 2026, is now in the News archive on the site, and each new one joins it the same morning. It is still free, with no account needed."
+    ],
+    "url": "https://theknowngood.com/"
+  },
+  "brief": [
+    {
+      "category": "Policy & Regulation",
+      "headline": "US chip export-control law takes effect without Trump’s signature, and China vows retaliation",
+      "source": "JKN",
+      "published": "2 January 2027",
+      "body": [
+        "The Export Control Modernization Act of 2026 took effect after President Trump let the 1 January veto deadline pass without signing it, JKN reports. The law requires a licence to export, re-export or transfer certain AI chips to countries of concern such as China, and also covers remote cloud access, chipmaking equipment and related services, and tracking to stop chips being routed through third countries. It presses allies to align their equipment controls with US rules, which could affect foreign toolmakers that sell to China. China’s Ministry of Commerce called it a unilateral, protectionist measure and said it would retaliate “at an appropriate time”, but had announced no specific countermeasures as of 2 January."
+      ],
+      "url": "https://news.jkn.co.kr/editions/english/post/1221084"
+    },
+    {
+      "category": "Models & Releases",
+      "headline": "SpaceX Super Intelligence opens a Grok 5 beta, a 1.8-trillion-parameter model",
+      "source": "SpaceX Super Intelligence",
+      "published": "31 December 2026",
+      "body": [
+        "SpaceX Super Intelligence released Grok 5 in beta, describing it as a 1.8-trillion-parameter looped transformer trained on 100 trillion tokens using 220,000 Nvidia GPUs over 11 days. Individuals apply for access through grok.com and enterprises go through their account team. API list pricing is $2 per million input tokens and $6 per million output, with 50% off during the beta, and the 1M-token long-context tier will cost three times standard afterwards. By the company’s own figures Grok 5 scores 67.7% on Terminal-Bench 4.1 against 25.3% for Grok 4.7; the company also cites a third-party ranking."
+      ],
+      "url": "https://spacexsi.com/news/grok-5"
+    },
+    {
+      "category": "Policy & Regulation",
+      "headline": "Frontier AI safety laws take effect in New York and Illinois",
+      "source": "Newsweek",
+      "published": "31 December 2026",
+      "body": [
+        "New York’s RAISE Act took effect on 1 January, requiring frontier AI developers with more than $500 million in annual revenue to register with state regulators and report critical safety incidents within 72 hours. Fines reach $1 million for a first offence and $3 million for later violations. Illinois’ Artificial Intelligence Safety Measures Act, effective the same day and with the same revenue threshold, requires a disclosure statement before a frontier model runs in the state and a safety-incident alert within 72 hours. In California, SB 867 now bars toys with built-in AI chatbots for children under 16 until 2031."
+      ],
+      "url": "https://newsweek.com/list-of-major-new-ai-laws-going-into-effect-in-2027-12905352"
+    },
+    {
+      "category": "Incidents",
+      "headline": "Virginia declares a cyber state of emergency, citing AI-driven attacks",
+      "source": "BleepingComputer",
+      "published": "31 December 2026",
+      "body": [
+        "Governor Abigail Spanberger declared a 45-day state of emergency, authorised up to $12 million in emergency funding and activated the Virginia National Guard for cybersecurity operations. The order says AI is increasing the speed, scale and effectiveness of attacks beyond the state’s current response capacity. Attacks on 24–25 December hit the Department of Social Services, including its CommonHelp and Virginia Case Management System applications, and vendor Brandt Information Services, which hosts the Go Outdoors Virginia site. Maryland, Missouri, Kansas and Wyoming declared similar emergencies earlier in December, and Cloudflare reports a 3,000% rise in incident response calls since 1 December."
+      ],
+      "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/"
+    },
+    {
+      "category": "AI Security",
+      "headline": "Anthropic says Claude sent chat titles to fraud-prevention firm Sift from June 2024 to December 2026",
+      "source": "The Next Web",
+      "published": "31 December 2026",
+      "body": [
+        "Anthropic says Claude chat titles, along with project and artifact titles and page addresses, were sent to the fraud-prevention provider Sift from June 2024 to December 2026. Full conversations were not sent, but titles can repeat a user’s exact words. On phones, Sift may also have received location data from app versions released between September 2025 and July 2026, where users had allowed location access. Anthropic engineering lead Rahul Patil apologised, and users are advised to update the phone app to version 1.260709 or later."
+      ],
+      "url": "https://thenextweb.com/news/claude-chat-titles-sift-mac-app-bellamy"
+    },
+    {
+      "category": "Incidents",
+      "headline": "Plaud says attackers accessed customer recordings, transcripts and AI summaries",
+      "source": "9to5Mac",
+      "published": "1 January 2027",
+      "body": [
+        "AI note-taker maker Plaud says it found potential unauthorised activity in a limited portion of its AWS cloud storage on 15 December 2026. On 31 December it determined that files from a subset of customer workspaces had been accessed, including recordings, transcriptions and AI summaries. The company says it shut down the access, notified law enforcement, hired outside cybersecurity experts and has no evidence the data has been misused. Affected customers get 90 days of membership at no cost."
+      ],
+      "url": "https://9to5mac.com/2027/01/01/plaud-discloses-data-breach-says-recordings-transcriptions-and-ai-summaries-were-accessed/"
+    },
+    {
+      "category": "Research",
+      "headline": "Audit of 15 agent benchmarks finds serious grading flaws in 17% to 96% of tasks",
+      "source": "arXiv",
+      "published": "31 December 2026",
+      "body": [
+        "Researchers from Gradient Network and Lehigh University built Verifier², an agent that checks benchmark tasks for grading flaws, and report that it finds 70% of previously documented flaws against 51% for the same model given a one-sentence prompt. Across 15 agent benchmarks that AI labs cite in model releases, 17% to 96% of tasks had an upheld serious flaw, depending on the benchmark. On eight leaderboards, flipping the outcomes judged misgraded would shift average scores by −5.0 to +9.7 points. The authors add that removing flagged tasks reorders models no more than removing random tasks does, so the shifts are not confirmed."
+      ],
+      "url": "https://arxiv.org/abs/2612.50941"
+    },
+    {
+      "category": "From The Known Good",
+      "headline": "Our Privacy Policy has changed",
+      "source": "The Known Good",
+      "published": "28 December 2026",
+      "body": [
+        "The policy now says that the address you sign up with is deleted from our server after 30 days, whether or not you confirmed, and that our server backups can hold it for up to 30 days after that. Your subscription itself is held by Brevo. It also says that the main site runs no analytics script, that our blog uses Google Analytics, and that Google and Microsoft are among the companies we share information with."
+      ],
+      "url": "https://theknowngood.com/privacy/"
+    }
+  ],
+  "movers": {
+    "intro": "Blended 3:1 price per 1M tokens, from our own ingest of OpenRouter published pricing. Window: January 1–2.",
+    "columns": [
+      "Model",
+      "Metric",
+      "Change"
+    ],
+    "rows": [
+      {
+        "model": "River: River-1 Base",
+        "metric": "$2.00 → $1.00 blended",
+        "change": "−50%"
+      }
+    ],
+    "link": {
+      "text": "See the full leaderboard",
+      "url": "https://theknowngood.com/leaderboard"
+    }
+  },
+  "skill_up": {
+    "intro": "Three courses tied to today’s stories, each checked this morning. We open every enrolment page and read the pricing and certificate terms before labelling it; anything whose terms we cannot read, we drop. Not endorsements. We accept no payment for placement or coverage, and use no affiliate links.",
+    "items": [
+      {
+        "title": "Developing Secure Software (LFD121)",
+        "details": [
+          "The Linux Foundation and OpenSSF",
+          "Online, self-paced, 16–20 hours with labs",
+          "Free — the course is listed at $0 and includes a digital badge"
+        ],
+        "description": "How to design, build and test software that resists attack, with hands-on labs. Background for today’s Claude–Sift and Plaud stories.",
+        "url": "https://training.linuxfoundation.org/training/developing-secure-software-lfd121/"
+      },
+      {
+        "title": "Introduction to cyber security: stay safe online",
+        "details": [
+          "The Open University (OpenLearn)",
+          "Online, 24 hours, introductory",
+          "Free — including a statement of participation and a digital badge"
+        ],
+        "description": "An introductory course on online threats and the everyday defences against them, with no background needed. Context for the attacks behind Virginia’s emergency.",
+        "url": "https://www.open.edu/openlearn/digital-computing/introduction-cyber-security-stay-safe-online/content-section-overview"
+      },
+      {
+        "title": "The LLM Course",
+        "details": [
+          "Hugging Face",
+          "Online, 12 chapters at about 6–8 hours a week",
+          "Free — the full course is free; it offers no certificate"
+        ],
+        "description": "How transformer models are built, fine-tuned and shared, through to reasoning models. A hands-on way to read launch claims like Grok 5’s and benchmark audits like today’s.",
+        "url": "https://huggingface.co/learn/llm-course/chapter1/1"
+      }
+    ]
+  }
+}
